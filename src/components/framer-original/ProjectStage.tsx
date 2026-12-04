@@ -31,6 +31,20 @@ type Crop = { src?: string; w: number; h: number; x: number; y: number; cw: numb
 
 function CroppedMedia({ m, play }: { m: Crop; play: boolean }) {
     const ref = useRef<HTMLVideoElement>(null)
+    const [active, setActive] = React.useState(false)
+    useEffect(() => {
+        if (!isVideo(m.src)) return
+        const video = ref.current
+        if (!video || typeof IntersectionObserver === "undefined") { setActive(true); return }
+        const observer = new IntersectionObserver(entries => {
+            if (entries.some(entry => entry.isIntersecting)) {
+                setActive(true)
+                observer.disconnect()
+            }
+        }, { rootMargin: "200px" })
+        observer.observe(video)
+        return () => observer.disconnect()
+    }, [m.src])
     const cw = m.cw || m.w, ch = m.ch || m.h
     const style: React.CSSProperties = {
         position: "absolute", display: "block", maxWidth: "none",
@@ -47,8 +61,8 @@ function CroppedMedia({ m, play }: { m: Crop; play: boolean }) {
     return (
         <div style={{ position: "relative", width: "100%", aspectRatio: cw + " / " + ch, overflow: "hidden" }}>
             {isVideo(m.src) ? (
-                <video ref={ref} key={m.src} src={m.start ? `${m.src}#t=${m.start}` : m.src} aria-label={m.alt} muted playsInline preload="metadata"
-                    autoPlay={play && !m.start} loop={play && !m.start} disablePictureInPicture style={style} />
+                <video ref={ref} key={m.src} src={active ? (m.start ? `${m.src}#t=${m.start}` : m.src) : undefined} aria-label={m.alt} muted playsInline preload="none"
+                    autoPlay={active && play && !m.start} loop={play && !m.start} disablePictureInPicture style={style} />
             ) : (
                 <img src={m.src} alt={m.alt || ""} loading="lazy" style={style} />
             )}

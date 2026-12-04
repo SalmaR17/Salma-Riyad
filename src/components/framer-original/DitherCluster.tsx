@@ -654,7 +654,9 @@ export default function DitherCluster(props: Partial<Props>) {
                 last = now
                 return
             }
-            if (now - last < 16) return
+            // Keep full pointer responsiveness, but reduce costly idle canvas redraws.
+            // Framer's ambient pattern continues at the same time-based speed.
+            if (now - last < (raw.inside ? 16 : 33)) return
             const dt = last ? Math.min(0.1, (now - last) / 1000) : 0.016
             last = now
             const t = performance.now()

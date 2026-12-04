@@ -53,3 +53,13 @@
 @media(min-width:1200px){.hero .hero-content{min-height:760px}.project{grid-template-columns:minmax(0,3fr) minmax(0,7fr)}}
 @media(max-width:1199px){.hero-content{padding-top:78px;padding-bottom:150px}.hero h1{font-size:clamp(42px,8vw,82px)}.about-strip{grid-template-columns:1fr;gap:24px;padding-top:90px;padding-bottom:105px}.home-contact-grid{grid-template-columns:1fr}.home-contact-info{text-align:left}}
 @media(max-width:700px){.hero-content{padding-top:78px;padding-bottom:150px}.hero h1{font-size:clamp(40px,8vw,54px);letter-spacing:-.055em}.hero .lede{font-size:19px;line-height:1.45}.hero .scroll-cue{font-size:19px}.hero{min-height:745px}.nav-links a{font-size:13px}.brand{font-size:15px}.project .text-link{font-size:14px}.project h3{font-size:34px}.about-strip h2{font-size:25px}.home-contact{padding-top:85px}.home-contact h2{font-size:42px}.home-contact-info{margin-top:42px}.home-contact-info nav{margin-top:45px}.home-bottom{margin-top:115px}.social-links{gap:15px}}
+
+/* Framer's organic dotted canvas, with an always-visible CSS fallback for
+   screen-capture browsers and devices that throttle canvas animations. */
+.hero::before,.home-contact::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle,#858585 1px,transparent 1.5px);background-size:5px 5px;background-position:2px 2px;opacity:.62;mask-image:radial-gradient(ellipse 75% 76% at 73% 41%,#000 10%,transparent 88%),radial-gradient(ellipse 42% 60% at 25% 51%,#000 6%,transparent 90%);mask-composite:add}
+.hero .dither,.home-contact .dither{z-index:1;pointer-events:none}
+.hero .hero-content,.home-contact-grid,.home-bottom{position:relative;z-index:2}
+.home-contact::before{opacity:.30;mask-image:radial-gradient(ellipse 80% 75% at 80% 92%,#000 12%,transparent 90%)}
+.home-contact .contact-dither{opacity:.55}
+.stage-halftone::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#999 1.3px,transparent 1.75px);background-size:7px 7px;opacity:.5;mask-image:radial-gradient(ellipse at 52% 54%,#000 2%,transparent 73%)}
+@media(max-width:700px){.hero::before{opacity:.56;background-size:5px 5px;mask-image:radial-gradient(ellipse 100% 58% at 74% 21%,#000 2%,transparent 93%),radial-gradient(ellipse 90% 40% at 30% 28%,#000 10%,transparent 94%)}.home-contact::before{opacity:.35}}

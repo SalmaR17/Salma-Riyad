@@ -14,8 +14,8 @@ let published=false;
 for(let attempt=0;attempt<48;attempt++){
   try {
     await gate.goto('https://salmar17.github.io/Salma-Riyad/?exactAudit='+Date.now()+'-'+attempt,{waitUntil:'domcontentloaded',timeout:25000});
-    const actual=await gate.evaluate(()=>({stage:getComputedStyle(document.querySelector('#work .project>a')).height,hasPhoneDots:!!document.querySelector('.framer-dots-phone'),hasSupportingRow:!!document.querySelector('.framer-supporting-row'),svgCount:document.querySelectorAll('.home-bottom .framer-social-icon svg use').length}));
-    if(actual.stage==='480px'&&actual.hasPhoneDots&&actual.hasSupportingRow&&actual.svgCount===3){published=true;console.log('PUBLISHED CORRECTED PORT',JSON.stringify(actual),'attempt',attempt+1);break;}
+    const actual=await gate.evaluate(()=>({stage:getComputedStyle(document.querySelector('#work .project>a')).height,hasPhoneDots:!!document.querySelector('.framer-dots-phone'),hasSupportingRow:!!document.querySelector('.framer-supporting-row'),svgCount:document.querySelectorAll('.home-bottom .framer-social-icon svg use').length,mono:getComputedStyle(document.querySelector('.home-contact .text-link')).fontFamily}));
+    if(actual.stage==='480px'&&actual.hasPhoneDots&&actual.hasSupportingRow&&actual.svgCount===3&&actual.mono==='"Geist Mono"'){published=true;console.log('PUBLISHED CORRECTED PORT',JSON.stringify(actual),'attempt',attempt+1);break;}
     console.log('WAITING FOR CORRECTED DEPLOYMENT',JSON.stringify(actual),'attempt',attempt+1);
   } catch(e){console.log('WAITING FOR DEPLOYMENT',String(e).slice(0,200));}
   await new Promise(resolve=>setTimeout(resolve,5000));

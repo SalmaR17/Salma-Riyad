@@ -2,7 +2,7 @@ from PIL import Image,ImageDraw,ImageFont
 from pathlib import Path
 src=Path('audit/screenshots');out=Path('audit/comparisons');out.mkdir(parents=True,exist_ok=True)
 for original in sorted(src.glob('*-framer.png')):
-    other=src/(original.stem[:-7]+'astro.png')
+    other=src/(original.stem[:-7]+'-astro.png')
     if not other.exists():continue
     a=Image.open(original).convert('RGB');b=Image.open(other).convert('RGB')
     w=min(800,a.width,b.width)

@@ -23,3 +23,20 @@ export const configResearch=[
  {title:'Sorting toolbar actions',caption:'Actions sorted by usage and view.',src:photo('sQObCnhTqckPhtVEeRtcY36vdY')}
 ];
 export const configFlow=[{title:'New flow sketch',caption:'From the starting point to ordering.',src:photo('1Aj6fU4nSXF1WAe5Oabi7RjdI')}];
+export const storeDesignSystem=[
+ {title:'Design system',caption:'Dark visual foundations, component designs and states.',src:photo('KehLgKxvXMvWCitVEBZk7cOVD8','webp')}
+];
+export const storeFinalScreens=[
+ {title:'Store home — version 1',caption:'Version 1 catalogue experience.',src:photo('8XuWlIk1DgXYkxqTEsTGaO6tV0','webp')},
+ {title:'Free access — version 1',caption:'Discovering available access options.',src:photo('2eZtxqBSoKOzgUSly9bQ9opuPn8','webp')},
+ {title:'Category filter — version 1',caption:'Filtering the product catalogue.',src:photo('xn79T6Iu5vdQTnjAb8LTxbMGow','webp')},
+ {title:'Store home — version 2',caption:'Revised catalogue experience.',src:photo('vLLALTY8S9KEG4C3IpU4UUKqE4Q','webp')}
+];
+export const configToolbar=[
+ {title:'Graphic view',caption:'Clearer toolbar with grouped actions and labels.',src:photo('QE7th1ykXI63qa3M3K40XVXp64')},
+ {title:'List view',caption:'Alternative product configuration view.',src:photo('aRH5leNZILBBstqdluYIOVSqzA')}
+];
+export const configBuildFlow=[
+ {title:'Add products',caption:'Consistent product insertion flow.',src:photo('bP636ZEWBPMK9iIqJkUY0ethvw')},
+ {title:'Connections',caption:'Connect and configure products.',src:photo('DEEwWBL0pr85H8sScVxcNGTPY')}
+];

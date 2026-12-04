@@ -43,12 +43,19 @@ function view(i){if(!current.length)return;index=(i+current.length)%current.leng
 function open(button){const group=button.closest('[data-gallery]');current=[...group.querySelectorAll('.gallery-tile')];lastFocused=document.activeElement;expanded=false;view(current.indexOf(button));dialog.showModal();dialog.querySelector('.gallery-modal-close').focus();}
 function close(){dialog.close();lastFocused?.focus();}
 galleries.forEach(gallery=>{
- const buttons=[...gallery.querySelectorAll('.gallery-tile')],track=gallery.querySelector('.gallery-track');buttons.forEach(b=>b.addEventListener('click',()=>open(b)));
- const go=d=>{const width=buttons[0]?.getBoundingClientRect().width||0;const gap=parseFloat(getComputedStyle(track).columnGap)||16;track.scrollBy({left:(width+gap)*d,behavior:'smooth'})};
+ const buttons=[...gallery.querySelectorAll('.gallery-tile')],track=gallery.querySelector('.gallery-track'),isViewer=gallery.dataset.gallery==='viewer';
+ let selected=0;
+ buttons.forEach(b=>b.addEventListener('click',()=>open(b)));
+ function setSelected(i){
+  if(!buttons.length)return;selected=(i+buttons.length)%buttons.length;
+  buttons.forEach((b,k)=>b.classList.toggle('active',k===selected));
+  gallery.querySelectorAll('.gallery-thumb').forEach((b,k)=>{b.classList.toggle('active',k===selected);if(k===selected)b.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'})});
+ }
+ const go=d=>{if(isViewer){setSelected(selected+d);return;}const width=buttons[0]?.getBoundingClientRect().width||0;const gap=parseFloat(getComputedStyle(track).columnGap)||16;track.scrollBy({left:(width+gap)*d,behavior:'smooth'})};
  gallery.querySelector('.gallery-prev')?.addEventListener('click',()=>go(-1));
  gallery.querySelector('.gallery-next')?.addEventListener('click',()=>go(1));
- gallery.querySelectorAll('.gallery-dot').forEach(dot=>dot.addEventListener('click',()=>{const item=buttons[Number(dot.dataset.slide)];item?.scrollIntoView({block:'nearest',inline:'start',behavior:'smooth'});}));
- track?.addEventListener('scroll',()=>{const currentIndex=Math.max(0,Math.round(track.scrollLeft/((buttons[0]?.offsetWidth||1)+(parseFloat(getComputedStyle(track).columnGap)||16))));gallery.querySelectorAll('.gallery-dot').forEach((d,i)=>d.classList.toggle('active',i===currentIndex));},{passive:true});
+ gallery.querySelectorAll('.gallery-thumb').forEach(thumb=>thumb.addEventListener('click',()=>setSelected(Number(thumb.dataset.slide))));
+ if(!isViewer)track?.addEventListener('scroll',()=>{const currentIndex=Math.max(0,Math.round(track.scrollLeft/((buttons[0]?.offsetWidth||1)+(parseFloat(getComputedStyle(track).columnGap)||16))));gallery.querySelectorAll('.gallery-dot').forEach((d,i)=>d.classList.toggle('active',i===currentIndex));},{passive:true});
 });
 dialog.querySelector('.modal-next').addEventListener('click',()=>view(index+1));
 dialog.querySelector('.modal-prev').addEventListener('click',()=>view(index-1));

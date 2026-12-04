@@ -447,3 +447,8 @@ font-family:var(--type-mono-fallback)}
 .case-footer{max-width:none;display:flex;align-items:center;justify-content:space-between;margin:0 46px;padding:24px 0 42px;border-top:1px solid var(--line);font-family:var(--type-mono);font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.1em;color:var(--type-footer)}
 @media(max-width:1199px){.case-footer{margin:0 20px}}
 @media(max-width:700px){.case-footer{flex-direction:row;gap:12px}}
+
+/* Native Framer background breakpoints: preserve separate canvas control sets. */
+.framer-dots-desktop,.framer-dots-phone{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.framer-dots-desktop{display:block}.framer-dots-phone{display:none}
+@media(max-width:1199px){.framer-dots-desktop{display:none}.framer-dots-phone{display:block}}

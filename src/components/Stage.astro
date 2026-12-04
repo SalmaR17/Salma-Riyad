@@ -1,0 +1,11 @@
+---
+const {variant='store',large=false}=Astro.props;
+const configGif='https://framerusercontent.com/images/lYBYEXErHevsDFbmHJR2AAHMMAw.gif';
+const configOverlay='https://framerusercontent.com/images/pMpI4p71vTinfxBZiPQHNE5WLc.png';
+const storeVideo='https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4';
+---
+<div class:list={[large?'case-media':'project-stage',variant]}>
+  <div class="stage-halftone" aria-hidden="true"></div>
+  {variant==='store' ? <div class="stage-screen store-screen"><video muted autoplay loop playsinline preload="metadata" aria-label="InvOS Store final prototype from the Framer project" src={storeVideo}></video></div> : <div class="stage-screen config-screen"><img class="stage-primary" src={configGif} alt="InvOS Configurator prototype with iXi contextual assistance" loading={large?'eager':'lazy'}/>{!large && <img class="stage-overlap" src={configOverlay} alt="AI assistant proposing compatible components" loading="lazy"/>}</div>}
+  {!large && <span class="stage-label">{variant==='store'?'InvOS STORE / PROTOTYPE':'InvOS CONFIGURATOR / iXi CONCEPT'}</span>}
+</div>

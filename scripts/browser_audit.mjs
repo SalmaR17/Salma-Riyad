@@ -13,7 +13,7 @@ const gate=await browser.newPage({viewport:{width:1440,height:900}});
 let published=false;
 for(let attempt=0;attempt<48;attempt++){
   try {
-    await gate.goto('https://salmar17.github.io/Salma-Riyad/contact/',{waitUntil:'domcontentloaded',timeout:25000});
+    await gate.goto('https://salmar17.github.io/Salma-Riyad/contact/?exactAudit='+Date.now()+'-'+attempt,{waitUntil:'domcontentloaded',timeout:25000});
     const font=await gate.locator('.contact-page-content h1').evaluate(el=>getComputedStyle(el).fontSize);
     if(font==='100px'){published=true;console.log('PUBLISHED STYLE CHECK',font,'attempt',attempt+1);break;}
     console.log('WAITING FOR CORRECTED DEPLOYMENT',font,'attempt',attempt+1);
@@ -33,7 +33,7 @@ const page=await context.newPage();
 const network=[];
 page.on('response',resp=>{const url=resp.url();if(/\.(?:woff2?|mp4|webm|gif|png|jpg|webp|svg)(?:[?#]|$)/i.test(url))network.push({url,status:resp.status(),type:resp.headers()['content-type']||''})});
 try{
-const target=base+(site==='astro'?'/'+pathURL.replace(/^\//,''):pathURL);
+const target=base+(site==='astro'?'/'+pathURL.replace(/^\//,''):pathURL)+(site==='astro'?'?exactAudit='+Date.now():'');
 await page.goto(target,{waitUntil:'domcontentloaded',timeout:45000});
 await page.waitForTimeout(1800);
 await page.evaluate(async()=>{try{await Promise.race([document.fonts.ready,new Promise(resolve=>setTimeout(resolve,3000))])}catch(e){}}); 

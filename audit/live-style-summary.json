@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-04T16:43:49.386Z",
+  "created": "2026-12-04T16:50:30.292Z",
   "reference": "https://salmariyad.framer.ai",
   "results": [
     {
@@ -87,7 +87,7 @@
       "route": "about",
       "breakpoint": "desktop",
       "mismatches": 12,
-      "colorDiff": 11,
+      "colorDiff": 9,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/about",
       "astroURL": "https://salmar17.github.io/Salma-Riyad/about/"
@@ -96,7 +96,7 @@
       "route": "about",
       "breakpoint": "tablet",
       "mismatches": 12,
-      "colorDiff": 11,
+      "colorDiff": 9,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/about",
       "astroURL": "https://salmar17.github.io/Salma-Riyad/about/"
@@ -105,7 +105,7 @@
       "route": "about",
       "breakpoint": "mobile",
       "mismatches": 12,
-      "colorDiff": 11,
+      "colorDiff": 9,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/about",
       "astroURL": "https://salmar17.github.io/Salma-Riyad/about/"
@@ -114,7 +114,7 @@
       "route": "contact",
       "breakpoint": "desktop",
       "mismatches": 10,
-      "colorDiff": 9,
+      "colorDiff": 8,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/contact",
       "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/"
@@ -123,7 +123,7 @@
       "route": "contact",
       "breakpoint": "tablet",
       "mismatches": 10,
-      "colorDiff": 9,
+      "colorDiff": 8,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/contact",
       "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/"
@@ -132,7 +132,7 @@
       "route": "contact",
       "breakpoint": "mobile",
       "mismatches": 10,
-      "colorDiff": 9,
+      "colorDiff": 8,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/contact",
       "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/"

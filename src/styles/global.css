@@ -185,3 +185,19 @@
 .site-subpage .about-page-copy,.site-subpage .about-page-grid>div{min-width:0}
 @media(max-width:899px){.site-subpage>.shell{width:calc(100% - 44px);max-width:calc(100% - 44px);margin-left:22px;margin-right:22px}.about-page-grid{grid-template-columns:minmax(0,1fr)}.about-page h1,.about-page p{max-width:100%;overflow-wrap:break-word}}
 @media(max-width:700px){.site-subpage>.shell{width:calc(100% - 48px);max-width:calc(100% - 48px);margin-left:24px;margin-right:24px}.about-page-image{max-width:100%}.contact-page-content p{max-width:100%}.case-device-hero{padding-bottom:28px}.hero-video-control{right:2px;bottom:0;padding:5px 8px;font-size:10px}}
+
+/* Exact Framer custom code components replace previous approximations. */
+:root{--accent:#CEFF48}
+.framer-original-dither{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.hero::before,.home-contact::before,.site-subpage::before{display:none!important}
+.hero-content,.home-contact-grid,.home-bottom,.site-subpage>.shell{position:relative;z-index:2}
+.framer-native-heading{width:85.96014492753623%;max-width:100%;margin:27px 0 42px}
+.framer-native-heading h1{max-width:none!important}
+.framer-exact-stage{width:100%;height:100%;aspect-ratio:1.55;position:relative}
+.framer-exact-hero{width:100%;position:relative;margin:0 auto}
+.framer-store-hero{width:85%;max-width:100%}
+.framer-config-hero{width:100%}
+.framer-native-gallery{overflow:visible}
+.framer-native-gallery .gallery-heading{display:none}
+@media(max-width:1199px){.framer-native-heading{width:100%}}
+@media(max-width:700px){.framer-exact-stage{aspect-ratio:1.45}.framer-native-heading{margin:18px 0 28px}.framer-store-hero{width:100%}}

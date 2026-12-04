@@ -55,13 +55,13 @@ finally{await context.close()}
 }
 const a=pair.sites.framer?.texts||[],b=pair.sites.astro?.texts||[];
 const map=new Map(b.map(x=>[x.key,x]));
-for(const orig of a){const next=map.get(orig.key);if(!next){pair.typography.push({text:orig.text.slice(0,80),status:'not-found',framer:orig,astro:null});continue}const diff={};for(const k of cssKeys)if(orig[k]!==next[k])diff[k]={framer:orig[k],astro:next[k]};if(Object.keys(diff).length)pair.typography.push({text:orig.text.slice(0,80),status:'mismatch',differences:diff,rectFramer:orig.rect,rectAstro:next.rect});}
+for(const orig of a){const next=map.get(orig.key);if(!next){pair.typography.push({text:orig.text.slice(0,80),status:'not-found',framer:orig,astro:null});continue}const diff={};for(const k of cssKeys)if(orig[k]!==next[k])diff[k]={framer:orig[k],astro:next[k]};const geometry={};for(const axis of ['x','y','width','height']){const delta=Number((next.rect[axis]-orig.rect[axis]).toFixed(2));if(Math.abs(delta)>2)geometry[axis]={framer:orig.rect[axis],astro:next.rect[axis],delta}}if(Object.keys(diff).length||Object.keys(geometry).length)pair.typography.push({text:orig.text.slice(0,80),status:'mismatch',differences:diff,geometry,rectFramer:orig.rect,rectAstro:next.rect});}
 pair.colors=[...new Set([...Object.keys(pair.sites.framer?.colors||{}),...Object.keys(pair.sites.astro?.colors||{})])].sort().map(v=>({value:v,framer:pair.sites.framer?.colors?.[v]||0,astro:pair.sites.astro?.colors?.[v]||0,status:(pair.sites.framer?.colors?.[v]||0)===(pair.sites.astro?.colors?.[v]||0)?'same-count':'different-count'}));
 output.results.push(pair);
 }
 }
 await browser.close();
 await fs.writeFile('audit/live-style-diff.json',JSON.stringify(output,null,2));
-const reduced=output.results.map(x=>({route:x.route,breakpoint:x.size,mismatches:x.typography.length,colorDiff:x.colors.filter(c=>c.status!=='same-count').length,blockers:x.blockers,framerURL:x.sites.framer?.url,astroURL:x.sites.astro?.url}));
+const reduced=output.results.map(x=>({route:x.route,breakpoint:x.size,mismatches:x.typography.length,styleDiff:x.typography.filter(t=>Object.keys(t.differences||{}).length>0).length,geometryDiff:x.typography.filter(t=>Object.keys(t.geometry||{}).length>0).length,missingText:x.typography.filter(t=>t.status==='not-found').length,colorDiff:x.colors.filter(c=>c.status!=='same-count').length,blockers:x.blockers,framerURL:x.sites.framer?.url,astroURL:x.sites.astro?.url}));
 await fs.writeFile('audit/live-style-summary.json',JSON.stringify({created:output.created,reference:HOSTS.framer,results:reduced},null,2));
 console.log('SUMMARY',JSON.stringify(reduced));

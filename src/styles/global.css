@@ -381,3 +381,27 @@ font-family:var(--type-mono-fallback)}
 .framer-social-links .framer-social-icon{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin:0;padding:0}
 .framer-social-links .framer-social-icon span,.framer-social-links .framer-social-icon svg{display:block;width:20px;height:20px}
 .framer-social-links svg{--1m6trwb:0;--21h8s6:rgb(206,255,72);--pgex8v:1.5;opacity:1}
+
+/* Framer "Introduction" original stack, recovered from editor nodes.
+   Both layout modes have gap:42px; supporting row has 22px vertical padding.
+   Phone: intro 78px top/150px bottom; work section 52px.
+   Desktop: intro 134px top/131px bottom; work section 80px. */
+.hero,.hero .hero-content{min-height:0}
+.hero-content{display:flex;flex-direction:column;align-items:stretch;gap:42px;padding-top:134px;padding-bottom:131px}
+.hero .eyebrow,.hero .framer-native-heading,.hero .lede,.hero .scroll-cue{margin:0}
+.framer-headline-phone{display:none}
+.framer-headline-desktop{display:block}
+.framer-native-heading{width:85.96014492753623%;max-width:100%}
+.framer-supporting-row{display:flex;flex-direction:column;align-items:flex-start;gap:22px;padding:22px 0}
+.hero .scroll-cue{margin:0}
+#work.section{padding-top:80px;padding-bottom:80px}
+@media(max-width:1199px){
+ .nav.shell{margin-left:18px;margin-right:18px;padding:24px 0}
+ .nav-links{gap:13px}
+ .framer-headline-desktop{display:none}
+ .framer-headline-phone{display:block}
+ .framer-native-heading{width:100%}
+ .hero .hero-content{padding-top:78px;padding-bottom:150px}
+ .framer-supporting-row{gap:28px}
+ #work.section{padding-top:52px;padding-bottom:52px}
+}

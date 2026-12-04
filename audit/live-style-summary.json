@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-04T17:35:00.441Z",
+  "created": "2026-12-04T19:48:23.676Z",
   "reference": "https://salmariyad.framer.ai",
   "results": [
     {
@@ -9,7 +9,7 @@
       "colorDiff": 12,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/?exactAudit=1796405918535"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/?exactAudit=1796413708619"
     },
     {
       "route": "home",
@@ -18,16 +18,16 @@
       "colorDiff": 12,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/?exactAudit=1796405923035"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/?exactAudit=1796413712857"
     },
     {
       "route": "home",
       "breakpoint": "mobile",
-      "mismatches": 16,
+      "mismatches": 13,
       "colorDiff": 12,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/?exactAudit=1796405927355"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/?exactAudit=1796413717051"
     },
     {
       "route": "store",
@@ -36,7 +36,7 @@
       "colorDiff": 11,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/work/invos-store",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-store/?exactAudit=1796405932492"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-store/?exactAudit=1796413722219"
     },
     {
       "route": "store",
@@ -45,16 +45,16 @@
       "colorDiff": 11,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/work/invos-store",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-store/?exactAudit=1796405939924"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-store/?exactAudit=1796413729310"
     },
     {
       "route": "store",
       "breakpoint": "mobile",
-      "mismatches": 16,
+      "mismatches": 13,
       "colorDiff": 11,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/work/invos-store",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-store/?exactAudit=1796405946873"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-store/?exactAudit=1796413735760"
     },
     {
       "route": "configurator",
@@ -63,25 +63,25 @@
       "colorDiff": 16,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/work/invos-configurator",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-configurator/?exactAudit=1796405953743"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-configurator/?exactAudit=1796413742373"
     },
     {
       "route": "configurator",
       "breakpoint": "tablet",
-      "mismatches": 41,
+      "mismatches": 25,
       "colorDiff": 16,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/work/invos-configurator",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-configurator/?exactAudit=1796405959753"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-configurator/?exactAudit=1796413748098"
     },
     {
       "route": "configurator",
       "breakpoint": "mobile",
-      "mismatches": 44,
+      "mismatches": 25,
       "colorDiff": 16,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/work/invos-configurator",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-configurator/?exactAudit=1796405965098"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/work/invos-configurator/?exactAudit=1796413753215"
     },
     {
       "route": "about",
@@ -90,25 +90,25 @@
       "colorDiff": 9,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/about",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/about/?exactAudit=1796405969732"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/about/?exactAudit=1796413757754"
     },
     {
       "route": "about",
       "breakpoint": "tablet",
-      "mismatches": 4,
+      "mismatches": 2,
       "colorDiff": 9,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/about",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/about/?exactAudit=1796405973999"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/about/?exactAudit=1796413761790"
     },
     {
       "route": "about",
       "breakpoint": "mobile",
-      "mismatches": 8,
+      "mismatches": 3,
       "colorDiff": 9,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/about",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/about/?exactAudit=1796405978174"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/about/?exactAudit=1796413765776"
     },
     {
       "route": "contact",
@@ -117,7 +117,7 @@
       "colorDiff": 7,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/contact",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/?exactAudit=1796405982322"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/?exactAudit=1796413769859"
     },
     {
       "route": "contact",
@@ -126,16 +126,16 @@
       "colorDiff": 7,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/contact",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/?exactAudit=1796405986511"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/?exactAudit=1796413773786"
     },
     {
       "route": "contact",
       "breakpoint": "mobile",
-      "mismatches": 5,
+      "mismatches": 2,
       "colorDiff": 7,
       "blockers": [],
       "framerURL": "https://salmariyad.framer.ai/contact",
-      "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/?exactAudit=1796405990558"
+      "astroURL": "https://salmar17.github.io/Salma-Riyad/contact/?exactAudit=1796413777655"
     }
   ]
 }

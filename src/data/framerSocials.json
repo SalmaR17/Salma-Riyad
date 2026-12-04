@@ -1,0 +1,44 @@
+{
+  "original": "https://salmariyad.framer.ai/about",
+  "icons": {
+    "linkedin": {
+      "svg": "<svg data-framer-name=\"LinkedIn icon\" class=\"framer-qVh2c framer-1ssvpi9\" role=\"presentation\" viewBox=\"0 0 24 24\" style=\"--1m6trwb: 0; --21h8s6: rgb(206, 255, 72); --pgex8v: 1.5; opacity: 1;\"><use href=\"#4033599021\"></use></svg>",
+      "href": "https://www.linkedin.com/in/salma-riyad-457a44268/",
+      "css": {
+        "width": "20px",
+        "height": "20px",
+        "color": "rgb(0, 0, 238)",
+        "stroke": "none",
+        "strokeWidth": "1px"
+      },
+      "viewBox": "0 0 24 24",
+      "sha256": "bdd912f9de45200400b35684587a22f0f9eb2043525734baef1ddb4d71050526"
+    },
+    "instagram": {
+      "svg": "<svg data-framer-name=\"Instagram icon\" class=\"framer-SHCqu framer-1l7ihgr\" role=\"presentation\" viewBox=\"0 0 24 24\" style=\"--1m6trwb: 0; --21h8s6: rgb(206, 255, 72); --pgex8v: 1.5; opacity: 1;\"><use href=\"#942143898\"></use></svg>",
+      "href": "https://www.instagram.com/sriyad17?jplx=eXhhMWJ6emM4MDEw&utm_source=qr",
+      "css": {
+        "width": "20px",
+        "height": "20px",
+        "color": "rgb(0, 0, 238)",
+        "stroke": "none",
+        "strokeWidth": "1px"
+      },
+      "viewBox": "0 0 24 24",
+      "sha256": "060a87924f7f35e7b64cb097ee4b0ad68366e313627cfaa3f445e70799a53faf"
+    },
+    "github": {
+      "svg": "<svg data-framer-name=\"GitHub icon\" class=\"framer-d5drT framer-2a2jec\" role=\"presentation\" viewBox=\"0 0 24 24\" style=\"--1m6trwb: 0; --21h8s6: rgb(206, 255, 72); --pgex8v: 1.5; opacity: 1;\"><use href=\"#2873462264\"></use></svg>",
+      "href": "https://github.com/SalmaR17",
+      "css": {
+        "width": "20px",
+        "height": "20px",
+        "color": "rgb(0, 0, 238)",
+        "stroke": "none",
+        "strokeWidth": "1px"
+      },
+      "viewBox": "0 0 24 24",
+      "sha256": "78abc9ff2b18964a40bf77ae050314b2d1d2b0c0ba091749b7e1f90c9abd3a19"
+    }
+  }
+}

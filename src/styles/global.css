@@ -161,3 +161,17 @@
 @media(max-width:1199px){.about-page-grid{grid-template-columns:1.2fr .8fr}.about-page h1{font-size:clamp(45px,6.1vw,80px)}}
 @media(max-width:899px){.about-page-grid{grid-template-columns:1fr;gap:40px;padding-top:65px}.about-page h1{width:100%;font-size:clamp(45px,9vw,76px)}.about-page-image{height:min(75vw,590px)}.site-subpage .dither{opacity:.7}.case-decision{margin-left:0;max-width:100%}}
 @media(max-width:650px){.about-page-grid{padding-top:48px}.about-page h1{font-size:clamp(45px,10vw,62px)}.about-page-copy p{font-size:17px}.about-page-image{height:360px}.contact-page-content{padding-top:100px;padding-bottom:100px}.contact-page-content h1{font-size:clamp(52px,12vw,80px)}.contact-page-content p{font-size:18px}.contact-page-content .contact-mail{font-size:19px}.simple-page-footer{font-size:10px}.case-source-grid{grid-template-columns:1fr}}
+
+/* The original Framer CaseGallery "viewer" displays one active image plus thumbnails. */
+.gallery-mode-viewer .gallery-track{display:block;overflow:hidden;padding:0;scroll-snap-type:none}
+.gallery-mode-viewer .gallery-tile{width:100%;display:none;margin:0;cursor:zoom-in}
+.gallery-mode-viewer .gallery-tile.active{display:block}
+.gallery-mode-viewer .gallery-tile-visual{aspect-ratio:1.6}
+.gallery-mode-viewer .gallery-tile-label{padding:10px 0;background:var(--bg)}
+.gallery-mode-viewer .gallery-tile{background:transparent;border:0}
+.gallery-thumbs{display:flex;gap:7px;overflow-x:auto;margin-top:12px;padding:3px 0 8px;scrollbar-width:thin}
+.gallery-thumb{width:64px;height:42px;flex:0 0 64px;overflow:hidden;padding:0;background:#292929;border:2px solid transparent;cursor:pointer;opacity:.5}
+.gallery-thumb img{width:100%;height:100%;object-fit:cover}
+.gallery-thumb.active{border-color:var(--accent);opacity:1}
+.gallery-thumb:hover{opacity:1}
+@media(max-width:700px){.gallery-thumb{width:52px;height:34px;flex-basis:52px}}

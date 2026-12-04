@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - .github/workflows/exact-icons.yml
+      - scripts/extract_socials.mjs
   workflow_dispatch:
 permissions:
   contents: write

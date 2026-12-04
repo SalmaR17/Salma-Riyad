@@ -1,4 +1,5 @@
-const photo=(hash:string,extension='png')=>`https://framerusercontent.com/images/${hash}.${extension}`;
+const localMedia = new Set(["0wWBYbjBrubajkXbF99A8kTolY", "1Aj6fU4nSXF1WAe5Oabi7RjdI", "2eZtxqBSoKOzgUSly9bQ9opuPn8", "6orwZX2KKTNnJe0faHevOIqFPE", "8XuWlIk1DgXYkxqTEsTGaO6tV0", "CkrC9G7rCk1Lhaji117NjF2Vd7I", "DEEwWBL0pr85H8sScVxcNGTPY", "DYF88duNL4vcrBWwEufjgfKd6ak", "KehLgKxvXMvWCitVEBZk7cOVD8", "Q56tZrxAPDc1rYr0auISjPahc8", "QE7th1ykXI63qa3M3K40XVXp64", "QnnaI7LXBRKx6Feo0YA14AuWU", "RMuatHieeaARJ5JgnDrgoqxOlVg", "S1CdpYNmcfn04lcpecIJn2gdbUs", "aRH5leNZILBBstqdluYIOVSqzA", "bFFhpeIKkriVahyWbBLUxOm0qM", "bP636ZEWBPMK9iIqJkUY0ethvw", "cGqpqWISGmkRl15rNmiHCpUpFHU", "kZQOHVZg7e6xSYijqu9by0uRpM", "oIAuifVzszpVHkkOmM6gEQqkg", "pj4V2VxLnoaXvKnNfzSQ0qKMrDs", "sQObCnhTqckPhtVEeRtcY36vdY", "vLLALTY8S9KEG4C3IpU4UUKqE4Q", "xn79T6Iu5vdQTnjAb8LTxbMGow"]);
+const photo=(hash:string,extension='png')=>localMedia.has(hash) ? `/Salma-Riyad/media/${hash}.webp` : `https://framerusercontent.com/images/${hash}.${extension}`;
 export const storeResearch=[
  {title:'Current InvOS Store',caption:'The store interface at the start of the project.',src:photo('6orwZX2KKTNnJe0faHevOIqFPE')},
  {title:'User pain points',caption:'Difficulties identified during discovery and evaluation.',src:photo('QnnaI7LXBRKx6Feo0YA14AuWU')},

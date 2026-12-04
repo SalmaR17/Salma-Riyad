@@ -29,16 +29,3 @@ export default function StoreGallery(props){
  {data.some(x=>x.link)&&<button style={{...btn,color:"#CEFF48",marginTop:16}} onClick={()=>open(data.findIndex(x=>x.link))}>View full research board ↗</button>}
  {item&&typeof document!=="undefined"&&createPortal(<div role="dialog" aria-modal="true" aria-label={item.title} style={{position:"fixed",inset:0,zIndex:2147483647,background:"#161616",color:"white",display:"flex",flexDirection:"column",fontFamily:"Geist,sans-serif",padding:16}}><div style={{display:"flex",justifyContent:"flex-end",gap:12}}><button style={btn} onClick={()=>step(-1)} aria-label="Previous image">←</button><button style={btn} onClick={()=>setZoom(z=>Math.max(1,z-.5))} aria-label="Zoom out">−</button><button style={btn} onClick={()=>setZoom(z=>Math.min(5,z+.5))} aria-label="Zoom in">+</button><button style={btn} onClick={()=>step(1)} aria-label="Next image">→</button><button style={btn} ref={closeButton} onClick={close} aria-label="Close">×</button></div><div ref={scroller} style={{overflow:"auto",flex:1,cursor:"grab"}} onPointerDown={e=>{if(e.pointerType==="mouse"){drag.current=[e.clientX,e.clientY,e.currentTarget.scrollLeft,e.currentTarget.scrollTop];e.currentTarget.setPointerCapture(e.pointerId)}}} onPointerUp={()=>drag.current=null} onPointerMove={e=>{if(drag.current){const [x,y,l,t]=drag.current;e.currentTarget.scrollTo(l+x-e.clientX,t+y-e.clientY)}}}><img draggable={false} src={item.src} alt={item.title} style={{display:"block",width:(100*zoom)+"%",maxWidth:"none",height:"auto"}}/></div><div style={{paddingTop:10}}>{item.title} <span style={{color:"#C8C8C8"}}>{item.caption}</span></div></div>,document.body)}</div>
 }
-function recordsFor(props){try{return JSON.parse(props.items || "[]")}catch{return []}}
-const controls:any={
- mediaAlignment:{type:ControlType.Enum,title:"Alignment",options:["flex-start","center","flex-end"],optionTitles:["Left","Center","Right"],defaultValue:"flex-start",hidden:props=>!recordsFor(props)[0]?.motion},
- axisX:{type:ControlType.Number,title:"Axis X",defaultValue:0,step:1,unit:"px",hidden:props=>!recordsFor(props)[0]?.motion},
- axisY:{type:ControlType.Number,title:"Axis Y",defaultValue:0,step:1,unit:"px",hidden:props=>!recordsFor(props)[0]?.motion},
- mediaWidth:{type:ControlType.Number,title:"Media Width",defaultValue:100,min:1,max:100,unit:"%",hidden:props=>!recordsFor(props)[0]?.motion},
- mediaScale:{type:ControlType.Number,title:"Scale",defaultValue:1,min:0.1,max:3,step:0.05,hidden:props=>!recordsFor(props)[0]?.motion},
- items:{type:ControlType.String,title:"Media data",defaultValue:"[]",hidden:()=>true},
- animationFile:{type:ControlType.File,title:"Animation",allowedFileTypes:["gif","webp","mp4","mov","m4v","webm"],description:"GIF, WebP or video (MP4, MOV, M4V, WebM). Videos autoplay muted on loop.",hidden:props=>!recordsFor(props)[0]?.motion}
-}
-for(let i=0;i<15;i++){
- controls["picture"+(i+1)]={type:ControlType.ResponsiveImage,title:"Image "+(i+1),description:"Replaces this image in the gallery and full-screen view.",hidden:props=>{const rows=recordsFor(props);return !rows[i] || !!rows[i].motion}}
-}

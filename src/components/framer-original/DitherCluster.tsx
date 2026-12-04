@@ -761,8 +761,3 @@ export default function DitherCluster(props: Partial<Props>) {
     )
 }
 
-const pct = (title: string, def: number, max = 100) => ({ type: ControlType.Number, title, min: 0, max, step: 1, unit: "%", defaultValue: def })
-const px = (title: string, def: number, min: number, max: number, hidden?: (v: any) => boolean) => ({ type: ControlType.Number, title, min, max, step: 1, unit: "px", defaultValue: def, hidden })
-const ms = (title: string, def: number, max: number, hidden?: (v: any) => boolean) => ({ type: ControlType.Number, title, min: 0, max, step: 10, unit: "ms", defaultValue: def, hidden })
-const pc = (title: string, def: number, hidden?: (v: any) => boolean) => ({ type: ControlType.Number, title, min: 0, max: 100, step: 1, unit: "%", defaultValue: def, hidden })
-

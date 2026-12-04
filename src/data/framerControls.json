@@ -1,0 +1,481 @@
+{
+  "dots": {
+    "Home / Hero dot cluster": {
+      "pointer": {
+        "mode": "push",
+        "followDistance": 120,
+        "pushDistance": 24,
+        "pushRadius": 120,
+        "pushFalloff": 80
+      },
+      "feel": {
+        "followDelay": 250,
+        "returnTime": 600
+      },
+      "glow": {
+        "enabled": true,
+        "shape": "circle",
+        "strokeWidth": 32,
+        "color": "rgb(224, 237, 157)",
+        "opacity": 80,
+        "radius": 293,
+        "softness": 100
+      },
+      "magnify": {
+        "enabled": true,
+        "scale": 1.5,
+        "radius": 47,
+        "softness": 100
+      },
+      "trail": {
+        "enabled": true,
+        "duration": 520,
+        "width": 96,
+        "tailFade": 100,
+        "magnify": true
+      },
+      "presence": {
+        "fadeIn": 230,
+        "onStop": "fade",
+        "fadeOut": 700
+      },
+      "ambient": {
+        "hoverSpeed": 100
+      },
+      "dotColor": "rgb(104, 104, 104)",
+      "highlightColor": "rgb(144, 144, 144)",
+      "background": "#242424",
+      "clusterSize": 122,
+      "startX": 75,
+      "startY": 48,
+      "boundsX": 25,
+      "boundsY": 25,
+      "boundsW": 100,
+      "boundsH": 100,
+      "drift": 8,
+      "speed": 4,
+      "loopSeconds": 80,
+      "density": 0.71,
+      "contrast": 3.8,
+      "scale": 0.43,
+      "cellSize": 4,
+      "dotScale": 0.65,
+      "band": false,
+      "bandHeight": 30,
+      "seed": 10,
+      "fadeTop": 20,
+      "topColor": "#242424"
+    },
+    "Home / Contact dot cluster": {
+      "pointer": {
+        "mode": "push",
+        "followDistance": 120,
+        "pushDistance": 24,
+        "pushRadius": 120,
+        "pushFalloff": 80
+      },
+      "feel": {
+        "followDelay": 250,
+        "returnTime": 600
+      },
+      "glow": {
+        "enabled": true,
+        "shape": "circle",
+        "strokeWidth": 32,
+        "color": "rgb(224, 237, 157)",
+        "opacity": 80,
+        "radius": 293,
+        "softness": 100
+      },
+      "magnify": {
+        "enabled": true,
+        "scale": 1.5,
+        "radius": 47,
+        "softness": 100
+      },
+      "trail": {
+        "enabled": true,
+        "duration": 520,
+        "width": 96,
+        "tailFade": 100,
+        "magnify": true
+      },
+      "presence": {
+        "fadeIn": 230,
+        "onStop": "fade",
+        "fadeOut": 700
+      },
+      "ambient": {
+        "hoverSpeed": 100
+      },
+      "dotColor": "rgb(104, 104, 104)",
+      "highlightColor": "rgb(144, 144, 144)",
+      "background": "#191919",
+      "clusterSize": 68,
+      "startX": 72,
+      "startY": 50,
+      "boundsX": 50,
+      "boundsY": 79,
+      "boundsW": 100,
+      "boundsH": 47,
+      "drift": 0,
+      "speed": 1.9,
+      "loopSeconds": 63,
+      "density": 0.38,
+      "contrast": 3.2,
+      "scale": 0.33,
+      "cellSize": 4,
+      "dotScale": 0.5,
+      "band": true,
+      "bandHeight": 32,
+      "seed": 55,
+      "fadeTop": 0,
+      "topColor": "#242424"
+    },
+    "About / Hero dot cluster": {
+      "pointer": {
+        "mode": "push",
+        "followDistance": 120,
+        "pushDistance": 24,
+        "pushRadius": 120,
+        "pushFalloff": 80
+      },
+      "feel": {
+        "followDelay": 250,
+        "returnTime": 600
+      },
+      "glow": {
+        "enabled": true,
+        "shape": "circle",
+        "strokeWidth": 32,
+        "color": "rgb(224, 237, 157)",
+        "opacity": 80,
+        "radius": 293,
+        "softness": 100
+      },
+      "magnify": {
+        "enabled": true,
+        "scale": 1.5,
+        "radius": 47,
+        "softness": 100
+      },
+      "trail": {
+        "enabled": true,
+        "duration": 520,
+        "width": 96,
+        "tailFade": 100,
+        "magnify": true
+      },
+      "presence": {
+        "fadeIn": 230,
+        "onStop": "fade",
+        "fadeOut": 700
+      },
+      "ambient": {
+        "hoverSpeed": 100
+      },
+      "dotColor": "rgb(104, 104, 104)",
+      "highlightColor": "rgb(144, 144, 144)",
+      "background": "#242424",
+      "clusterSize": 105,
+      "startX": 83,
+      "startY": 51,
+      "boundsX": 8,
+      "boundsY": 20,
+      "boundsW": 83,
+      "boundsH": 100,
+      "drift": 8,
+      "speed": 1,
+      "loopSeconds": 68,
+      "density": 0.29,
+      "contrast": 5,
+      "scale": 0.18,
+      "cellSize": 5,
+      "dotScale": 0.5,
+      "band": false,
+      "bandHeight": 11,
+      "seed": 10,
+      "fadeTop": 13,
+      "topColor": "#242424"
+    },
+    "Contact / Hero dot cluster": {
+      "pointer": {
+        "mode": "push",
+        "followDistance": 120,
+        "pushDistance": 24,
+        "pushRadius": 120,
+        "pushFalloff": 80
+      },
+      "feel": {
+        "followDelay": 250,
+        "returnTime": 600
+      },
+      "glow": {
+        "enabled": true,
+        "shape": "circle",
+        "strokeWidth": 32,
+        "color": "rgb(224, 237, 157)",
+        "opacity": 80,
+        "radius": 293,
+        "softness": 100
+      },
+      "magnify": {
+        "enabled": true,
+        "scale": 1.5,
+        "radius": 47,
+        "softness": 100
+      },
+      "trail": {
+        "enabled": true,
+        "duration": 520,
+        "width": 96,
+        "tailFade": 100,
+        "magnify": true
+      },
+      "presence": {
+        "fadeIn": 230,
+        "onStop": "fade",
+        "fadeOut": 700
+      },
+      "ambient": {
+        "hoverSpeed": 100
+      },
+      "dotColor": "rgb(104, 104, 104)",
+      "highlightColor": "rgb(144, 144, 144)",
+      "background": "#242424",
+      "clusterSize": 116,
+      "startX": 80,
+      "startY": 82,
+      "boundsX": 30,
+      "boundsY": 58,
+      "boundsW": 100,
+      "boundsH": 100,
+      "drift": 10,
+      "speed": 1,
+      "loopSeconds": 66,
+      "density": 0.55,
+      "contrast": 5,
+      "scale": 0.49,
+      "cellSize": 4,
+      "dotScale": 0.7,
+      "band": false,
+      "bandHeight": 17,
+      "seed": 10,
+      "fadeTop": 49,
+      "topColor": "#242424"
+    }
+  },
+  "stages": {
+    "store": {
+      "layout": "store",
+      "main": {
+        "src": "/Salma-Riyad/framer-original/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+        "alt": "InvOS Store prototype: app details and licensing",
+        "w": 1920,
+        "h": 1080,
+        "x": 363,
+        "y": 120,
+        "cw": 1192,
+        "ch": 770,
+        "start": 0
+      },
+      "over": {
+        "src": "/Salma-Riyad/framer-original/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+        "alt": "Licence tiers compared on the product page",
+        "w": 1920,
+        "h": 1080,
+        "x": 553,
+        "y": 270,
+        "cw": 824,
+        "ch": 600,
+        "start": 20
+      },
+      "dotColor": "#5e5e5e",
+      "brightColor": "#7c7c7c",
+      "accent": "#CEFF48"
+    },
+    "config": {
+      "layout": "config",
+      "main": {
+        "src": "/Salma-Riyad/framer-original/lYBYEXErHevsDFbmHJR2AAHMMAw.gif",
+        "alt": "Redesigned graphic view with iXi offering help",
+        "w": 1080,
+        "h": 608,
+        "x": 0,
+        "y": 0,
+        "cw": 1080,
+        "ch": 608,
+        "start": 0
+      },
+      "over": {
+        "src": "/Salma-Riyad/framer-original/pMpI4p71vTinfxBZiPQHNE5WLc.png",
+        "alt": "iXi suggesting three compatible I/O modules",
+        "w": 1920,
+        "h": 1080,
+        "x": 1440,
+        "y": 90,
+        "cw": 480,
+        "ch": 990,
+        "start": 0
+      },
+      "dotColor": "#5e5e5e",
+      "brightColor": "#7c7c7c",
+      "accent": "#CEFF48"
+    }
+  },
+  "headline": {
+    "before": "I design",
+    "words": "digital products\ndesign systems\nuser journeys\ndashboards\nenterprise tools\nAI experiences\nmobile apps\nonboarding flows\ndata visualisations\naccessible interfaces\nservice experiences\nmarketplaces\ninteractive prototypes\nsustainable products",
+    "after": "for complex worlds.",
+    "fontSize": 92,
+    "minScale": 0.72,
+    "color": "rgb(203, 255, 48)",
+    "interval": 1.9
+  },
+  "galleries": {
+    "InvOS Store / Research board · six areas": {
+      "mode": "viewer",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Store / Design explorations": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Store / Design system": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 100,
+      "bleed": 0,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Store / Version 1 · screen gallery": {
+      "mode": "viewer",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Store / Version 2 · screen gallery": {
+      "mode": "viewer",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / Before and after": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / Research board": {
+      "mode": "viewer",
+      "fit": "auto",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / User flow": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 100,
+      "bleed": 0,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / 01 — Clearer toolbar": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / 02 — One way to build": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / 03 — Feedback where it happens": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / 04 — Information in context": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / Component set": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.6,
+      "slideWidth": 100,
+      "bleed": 0,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / Early sketches": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.776,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / Prototype walkthrough": {
+      "mode": "carousel",
+      "fit": "cover",
+      "ratio": 1.776,
+      "slideWidth": 100,
+      "bleed": 0,
+      "gap": 16,
+      "accent": "#CEFF48"
+    },
+    "InvOS Configurator / iXi hi-fi screens": {
+      "mode": "viewer",
+      "fit": "cover",
+      "ratio": 1.776,
+      "slideWidth": 86,
+      "bleed": 46,
+      "gap": 16,
+      "accent": "#CEFF48"
+    }
+  }
+}

@@ -374,3 +374,10 @@ font-family:var(--type-mono-fallback)}
  .about-page h1{font-size:40px;line-height:1.22;letter-spacing:-.045em}
  .about-page-copy .text-link{margin-top:4px}
 }
+
+/* Exact Framer SVG icon instances and path definitions, extracted from live page. */
+.framer-original-svg-definitions{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.framer-social-links{display:flex;align-items:center;gap:24px}
+.framer-social-links .framer-social-icon{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin:0;padding:0}
+.framer-social-links .framer-social-icon span,.framer-social-links .framer-social-icon svg{display:block;width:20px;height:20px}
+.framer-social-links svg{--1m6trwb:0;--21h8s6:rgb(206,255,72);--pgex8v:1.5;opacity:1}

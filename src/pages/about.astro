@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import FramerCanvas from '../components/FramerCanvas.astro';
 ---
 <Base title="About — Salma Riyad" hideFooter={true} description="Product designer based in Frankfurt working on industrial software and financial platforms.">
 <section class="site-subpage about-page">
-<canvas class="dither" data-dither aria-hidden="true"></canvas>
+<FramerCanvas which="About / Hero dot cluster"/>
 <div class="shell about-page-grid">
 <div class="about-page-copy">
 <div class="eyebrow">ABOUT SALMA</div>

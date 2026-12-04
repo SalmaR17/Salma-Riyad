@@ -254,3 +254,6 @@ body{color:var(--framer-text)}
  .contact-page-content h1{font-size:52px;line-height:1.02;letter-spacing:-.055em}
  .contact-page-content .contact-mail{font-size:25px;line-height:1.2;letter-spacing:-.04em}
 }
+
+/* Original Framer StoreMedia video rendering: computed object-fit=contain. */
+.framer-exact-hero video{object-fit:contain;object-position:50% 50%}

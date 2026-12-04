@@ -25,6 +25,8 @@ jobs:
           npm install --no-save playwright
           npx playwright install --with-deps chromium
           python -m pip install Pillow==11.3.0
+      - name: Check rotating headline visibility and interactive hero canvas
+        run: node scripts/home_motion_check.mjs
       - name: Compare live layout, text styles, media, and network across 5 pages and 3 viewports
         run: node scripts/browser_audit.mjs
       - name: Generate side-by-side screenshots

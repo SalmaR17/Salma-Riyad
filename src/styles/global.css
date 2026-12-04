@@ -359,3 +359,18 @@ font-family:var(--type-mono-fallback)}
   .site-subpage>.shell{width:calc(100% - 44px);max-width:calc(100% - 44px);margin-left:22px;margin-right:22px}
   .case-config .page-hero h1{max-width:245px}
 }
+
+/* Framer About tree: 56px / 48px top content padding by breakpoint,
+   horizontal portrait/text stack becomes vertical in the Phone layout. */
+.about-page-grid{flex:0 0 auto;align-content:start;align-items:start;gap:48px;padding-top:56px;padding-bottom:0}
+.about-page-copy{display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.about-page-copy .eyebrow{margin:0}
+.about-page h1{margin:0;font-size:76px;line-height:1.08;letter-spacing:-.045em}
+.about-page-copy p{margin:0;font-size:19px;line-height:1.55}
+.about-page-copy .text-link{margin-top:8px}
+@media(max-width:1199px){
+ .about-page-grid{grid-template-columns:minmax(0,1fr);padding-top:48px;gap:32px}
+ .about-page-copy{gap:24px}
+ .about-page h1{font-size:40px;line-height:1.22;letter-spacing:-.045em}
+ .about-page-copy .text-link{margin-top:4px}
+}

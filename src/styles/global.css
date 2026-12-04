@@ -201,3 +201,56 @@
 .framer-native-gallery .gallery-heading{display:none}
 @media(max-width:1199px){.framer-native-heading{width:100%}}
 @media(max-width:700px){.framer-exact-stage{aspect-ratio:1.45}.framer-native-heading{margin:18px 0 28px}.framer-store-hero{width:100%}}
+
+/* Measured from the published Framer site at 1440/900/390px.
+   Tokens retain the original design values, not approximate colors. */
+:root{
+ --framer-text:#FFFFFF;--framer-secondary:#C8C8C8;--framer-tertiary:#969696;
+ --framer-surface:#242424;--framer-green:#CEFF48;--framer-about-title:#D7F05A;
+ --framer-hero-body:#F5F3EE;--framer-footer-muted:rgba(255,255,255,.55);
+ --fg:var(--framer-text);--muted:var(--framer-secondary);--accent:var(--framer-green)
+}
+body{color:var(--framer-text)}
+.brand{font-family:Geist,sans-serif;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:.08em;color:var(--framer-text)}
+.nav-links{font-family:Geist,sans-serif}
+.nav-links a{font-weight:500;line-height:1.5}
+.eyebrow,.index{font-weight:500;line-height:1.5;letter-spacing:.08em}
+.hero .lede{color:var(--framer-hero-body)}
+.hero .scroll-cue{line-height:1.5;letter-spacing:.06em}
+.section-title{font-size:62px;font-weight:500;line-height:1.05;letter-spacing:-.04em;color:var(--framer-text)}
+.project h3{font-size:48px;line-height:1.1;letter-spacing:-.035em;font-weight:500;color:var(--framer-text)}
+.project p{font-size:16px;line-height:1.55;color:var(--framer-secondary)}
+.project .meta{font-weight:500;font-size:12px;line-height:1.5;letter-spacing:.03em;color:var(--framer-secondary)}
+.project .text-link,.about-strip .text-link{font-size:14px;line-height:1.5;font-weight:600;letter-spacing:.06em}
+.about-strip h2{font-size:28px;line-height:1.08;letter-spacing:-.04em;font-weight:500}
+.about-strip h2 em{color:var(--framer-about-title)}
+.page-hero .back{color:var(--framer-green);line-height:1.2}
+.page-hero .eyebrow{font-size:15px;line-height:1.2;font-weight:400;letter-spacing:normal}
+.page-hero h1{font-size:65px;font-weight:400;line-height:1;letter-spacing:-.055em;color:var(--framer-text)}
+.page-hero .sub{font-size:28px;line-height:1.2;color:var(--framer-secondary)}
+.page-hero .note{font-size:12px;line-height:1.5;color:var(--framer-tertiary)}
+.jump-links a{font-size:12px;line-height:1.5;color:var(--framer-green)}
+.case-row>div:first-child>.index{font-size:15px;font-weight:400;line-height:1.6;letter-spacing:normal}
+.case-row h2{font-size:36px;font-weight:400;line-height:1.32;letter-spacing:-.045em;color:var(--framer-text)}
+.case-row h3{font-size:26px;font-weight:400;line-height:1.32;letter-spacing:-.04em;color:var(--framer-secondary)}
+.case-row p{font-size:17px;line-height:1.45;color:var(--framer-secondary)}
+.fact span:first-child{font-family:Geist,sans-serif;font-size:15px;font-weight:400;line-height:1.32;color:var(--framer-text)}
+.fact span:last-child{font-family:Geist,sans-serif;font-size:17px;font-weight:400;line-height:1.32;color:var(--framer-secondary)}
+.about-page .eyebrow,.contact-page .eyebrow{font-size:13px;font-weight:400;line-height:1.2;letter-spacing:.05em}
+.about-page h1{font-size:76px;font-weight:600;line-height:1.08;letter-spacing:-.045em;color:var(--framer-about-title);text-shadow:0 4px 16px rgba(0,0,0,.35)}
+.about-page-copy p{font-size:19px;line-height:1.55;color:var(--framer-hero-body)}
+.contact-page-content h1{font-size:100px;font-weight:400;line-height:1.02;letter-spacing:-.055em;color:var(--framer-text)}
+.contact-page-content p{font-size:21px;line-height:1.5}
+.contact-page-content .contact-mail{font-size:24px;line-height:1.2;letter-spacing:-.04em}
+.simple-page-footer{font-weight:500;line-height:1.5;letter-spacing:.1em;color:var(--framer-footer-muted)}
+@media(max-width:1199px){
+ .section-title{font-size:36px;line-height:1.05;letter-spacing:-.04em}
+ .project h3{font-size:37px;line-height:1.1;letter-spacing:-.035em}
+ .page-hero h1{font-size:43px;line-height:1;letter-spacing:-.055em}
+ .case-row h2{font-size:29px;line-height:1.32;letter-spacing:-.045em}
+ .case-config .case-row h2{font-size:32px;line-height:1.32;letter-spacing:-.045em}
+ .case-row h3{font-size:23px;line-height:1.32;letter-spacing:-.04em}
+ .about-page h1{font-size:40px;line-height:1.22;letter-spacing:-.045em}
+ .contact-page-content h1{font-size:52px;line-height:1.02;letter-spacing:-.055em}
+ .contact-page-content .contact-mail{font-size:25px;line-height:1.2;letter-spacing:-.04em}
+}

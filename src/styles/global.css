@@ -458,3 +458,12 @@ font-family:var(--type-mono-fallback)}
 
 /* Framer home-work-inner has 44px gap between its two project rows. */
 #work .project+.project{margin-top:44px}
+
+/* Remaining visual text differences, measured from published Framer. */
+.home-contact-info,.home-contact-info p,.home-contact-info nav,.home-contact-info nav a{text-align:start}
+.case-store .case-row p{line-height:1.45}
+.case-config .config-success-value{font-family:var(--type-primary);font-size:17px;font-weight:400;line-height:1.32;color:var(--type-secondary)}
+.case-config .config-success-value b{font-weight:600;color:var(--type-white)}
+.case-config .case-row p.eyebrow{font-family:var(--type-mono);font-size:12px;line-height:1.6;font-weight:400;letter-spacing:normal;color:var(--framer-green);text-transform:none}
+.case-config .case-info-panel>.eyebrow{color:var(--type-secondary);text-transform:none}
+.case-config #ai-concept.case-kicker{line-height:24px}

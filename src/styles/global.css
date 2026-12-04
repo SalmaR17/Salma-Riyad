@@ -330,3 +330,32 @@ font-family:var(--type-mono-fallback)}
   .case-store .case-row h2{font-size:29px}
   .case-config .case-row h2{font-size:32px}
 }
+
+/* Original Framer editorial case-study grid, measured in the live Chromium audit:
+   desktop left edge 46px; content column starts at 591.72px at 1440px.
+   tablet/phone left edge 20px. */
+@media(min-width:1200px){
+  .case-store.shell,.case-config.shell{max-width:none;width:auto;margin-left:46px;margin-right:46px}
+  .case-store .case-row,.case-config .case-row{grid-template-columns:39% minmax(0,1fr);column-gap:20px}
+  .case-store .case-row>div,.case-config .case-row>div{min-width:0}
+  .case-store .case-row+.media-gallery,.case-config .case-row+.media-gallery,
+  .case-store .case-decision+.media-gallery,.case-config .case-decision+.media-gallery,
+  .case-store .media-gallery+.media-gallery,.case-config .media-gallery+.media-gallery,
+  .case-store .media-gallery+.inline-film,.case-config .media-gallery+.inline-film,
+  .case-store .inline-film+.media-gallery,.case-config .inline-film+.media-gallery{margin-left:40.49%;width:59.51%}
+}
+@media(min-width:900px) and (max-width:1199px){
+  .case-store.shell,.case-config.shell{max-width:none;width:auto;margin-left:20px;margin-right:20px}
+}
+@media(max-width:899px){
+  .case-store.shell,.case-config.shell{width:auto;max-width:none;margin-left:20px;margin-right:20px}
+  .case-store .case-row,.case-config .case-row{grid-template-columns:minmax(0,1fr);gap:20px}
+}
+@media(max-width:1199px){
+  .site-subpage>.shell{margin-left:22px;margin-right:22px}
+  .case-config .page-hero h1{max-width:350px}
+}
+@media(max-width:700px){
+  .site-subpage>.shell{width:calc(100% - 44px);max-width:calc(100% - 44px);margin-left:22px;margin-right:22px}
+  .case-config .page-hero h1{max-width:245px}
+}

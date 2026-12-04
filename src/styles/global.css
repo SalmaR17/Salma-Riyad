@@ -467,3 +467,24 @@ font-family:var(--type-mono-fallback)}
 .case-config .case-row p.eyebrow{font-family:var(--type-mono);font-size:12px;line-height:1.6;font-weight:400;letter-spacing:normal;color:var(--framer-green);text-transform:none}
 .case-config .case-info-panel>.eyebrow{color:var(--type-secondary);text-transform:none}
 .case-config #ai-concept.case-kicker{line-height:24px}
+
+/* Font-stack serialization matches the Framer computed declarations.
+   The same original Geist/Geist Mono network font files remain in use. */
+.home-contact-info .home-contact-info-anchor,.section-title{font-family:Geist}
+.hero .scroll-cue{font-family:"Geist Mono","Geist Mono Placeholder",monospace}
+#work .project .text-link,.about-strip .text-link,.home-contact .text-link{font-family:"Geist Mono"}
+#work .section-heading .index,.about-strip .eyebrow{font-family:"Geist Mono"}
+#work .project .meta,.home-contact .eyebrow,.home-contact-info p{font-family:"Geist Mono","Geist Mono Placeholder",monospace}
+.home-contact h2,.home-contact-info>a{font-family:Geist,"Geist Placeholder",sans-serif}
+.case-store .jump-links a,.case-config .jump-links a{font-family:Geist}
+.case-store .case-row .index,.case-config .case-row .index{font-family:"Geist Mono"}
+.case-store .case-row p,.case-store .fact span:last-child,.case-store .idea strong,
+.case-store .case-metrics b,.case-store .case-metrics span,.case-store .case-next a{font-family:Geist}
+.case-config .case-row h3,.case-config .case-row p,.case-config .case-row li,
+.case-config .fact span:last-child{font-family:Geist}
+.case-config .case-decision h3,.case-config .case-decision p,.case-config .case-pattern,
+.case-config .case-result-grid b,.case-config .case-result-grid small,.case-config .case-next a{font-family:Geist}
+.case-config .case-kicker,.case-config .case-source-grid span,.case-config .case-pattern span{font-family:"Geist Mono"}
+.case-config .case-info-panel>.eyebrow,.case-config .case-row p.eyebrow{font-family:"Geist Mono"}
+.framer-native-gallery button{font-family:sans-serif}
+.about-page-copy p,.about-page-copy .text-link{font-family:Geist}

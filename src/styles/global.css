@@ -175,3 +175,8 @@
 .gallery-thumb.active{border-color:var(--accent);opacity:1}
 .gallery-thumb:hover{opacity:1}
 @media(max-width:700px){.gallery-thumb{width:52px;height:34px;flex-basis:52px}}
+
+@media(min-width:900px){.case-decision+.media-gallery{margin-left:39%;width:61%;}}
+.case-decision+.media-gallery{padding-top:10px}
+.media-gallery+.case-decision{padding-top:32px}
+@media(min-width:900px){.case-decision{padding-bottom:0}}

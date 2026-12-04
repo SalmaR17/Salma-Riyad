@@ -9,7 +9,7 @@ export default function CaseGallery(props) {
   const {items = [], mode = "carousel", bleed = 46, slideWidth = 86, ratio = 1.6, fit = "cover", gap = 16, accent = "#CEFF48", style} = props
   const list = items.filter(i => i && (i.video || (i.image && (i.image.src || typeof i.image === "string"))))
   const srcOf = i => !i.image ? "" : typeof i.image === "string" ? i.image : i.image.src
-  const Vid = ({it, st}: {it: any, st: React.CSSProperties}) => <video key={it.video} src={it.video} poster={srcOf(it) || undefined} aria-label={it.title || ""} autoPlay muted loop playsInline preload="auto" disablePictureInPicture style={st} />
+  const Vid = ({it, st}: {it: any, st: React.CSSProperties}) => <video key={it.video} src={it.video} poster={srcOf(it) || undefined} aria-label={it.title || ""} autoPlay muted loop playsInline preload="metadata" disablePictureInPicture style={st} />
   const [cur, setCur] = React.useState(0)
   const [box, setBox] = React.useState(-1)
   const [nat, setNat] = React.useState({})

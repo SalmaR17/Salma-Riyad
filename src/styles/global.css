@@ -257,3 +257,7 @@ body{color:var(--framer-text)}
 
 /* Original Framer StoreMedia video rendering: computed object-fit=contain. */
 .framer-exact-hero video{object-fit:contain;object-position:50% 50%}
+
+/* Exact Framer Contact container values from the page tree (not screenshot estimates). */
+.contact-page .contact-page-content.shell{width:100%;max-width:1200px;margin-left:auto;margin-right:auto;padding:110px 48px 0}
+@media(max-width:1199px){.contact-page .contact-page-content.shell{padding:72px 22px 0;width:100%;max-width:1200px;margin-left:auto;margin-right:auto}}

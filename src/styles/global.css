@@ -455,3 +455,6 @@ font-family:var(--type-mono-fallback)}
 
 /* Framer ProjectStage containers retain the original overflow:visible behavior. */
 #work .project>a,#work .framer-exact-stage{overflow:visible}
+
+/* Framer home-work-inner has 44px gap between its two project rows. */
+#work .project+.project{margin-top:44px}

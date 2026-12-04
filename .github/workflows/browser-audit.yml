@@ -1,0 +1,35 @@
+name: Compare published Framer and Astro in browser
+on:
+  push:
+    paths:
+      - .github/workflows/browser-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser tooling
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          python -m pip install Pillow==11.3.0
+      - name: Audit live fonts, colors, network and assets with computed styles
+        run: node scripts/browser_audit.mjs
+      - name: Create side-by-side screenshots
+        run: python scripts/combine_screenshots.py
+      - name: Commit audit evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audit/live-style-diff.json audit/live-style-summary.json audit/screenshots audit/comparisons
+          git commit -m "Audit live Framer versus Astro across five pages and three breakpoints" || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

@@ -1,0 +1,9 @@
+---
+import DitherCluster from './framer-original/DitherCluster.tsx';
+import controls from '../data/framerControls.json';
+const {which}=Astro.props;
+const values=controls.dots[which]||{};
+---
+<div class="framer-original-dither" aria-hidden="true">
+  <DitherCluster client:load {...values} style={{width:'100%',height:'100%'}}/>
+</div>

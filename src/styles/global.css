@@ -581,3 +581,27 @@ body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
 @media(max-width:700px){
   body.theme-light .light-preview-bar {padding:10px 20px}
 }
+
+
+/* Verified Framer About text and About/Contact footer at responsive breakpoints.
+   Measured live at 900px and 390px and cross-checked with Framer text nodes. */
+@media(max-width:1199px){
+  .about-page-copy p{
+    font-size:17px;
+    line-height:26.35px;
+    max-width:541px;
+  }
+}
+@media(max-width:700px){
+  .about-page-copy p{max-width:calc(100% - 12px)}
+  .about-page .simple-page-footer,
+  .contact-page .simple-page-footer{
+    font-family:"Geist Mono", "Geist Mono Placeholder", monospace;
+    font-size:12px;
+    font-weight:500;
+    line-height:18px;
+    letter-spacing:1.2px;
+    padding-left:22px;
+    padding-right:22px;
+  }
+}

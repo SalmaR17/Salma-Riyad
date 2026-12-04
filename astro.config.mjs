@@ -1,0 +1,1 @@
+import { defineConfig } from 'astro/config'; export default defineConfig({output:'static',site:'https://salmar17.github.io',base:'/Salma-Riyad/'});

@@ -405,3 +405,14 @@ font-family:var(--type-mono-fallback)}
  .framer-supporting-row{gap:28px}
  #work.section{padding-top:52px;padding-bottom:52px}
 }
+
+/* Exact Framer ProjectStage parent heights from Home Desktop and Phone node props. */
+#work .project>a{display:block;height:480px;min-height:0}
+#work .framer-exact-stage{width:100%;height:100%;aspect-ratio:auto}
+.framer-desktop-only{display:initial}
+.framer-phone-only{display:none}
+@media(max-width:1199px){
+ #work .project>a{height:260px}
+ .framer-desktop-only{display:none}
+ .framer-phone-only{display:initial}
+}

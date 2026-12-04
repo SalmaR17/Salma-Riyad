@@ -30,10 +30,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audit/live-style-diff.json audit/live-style-summary.json audit/screenshots audit/comparisons
-          git commit -m "Audit live Framer versus Astro across five pages and three breakpoints" || exit 0
+          mkdir -p /tmp/latest-audit
+          cp audit/live-style-diff.json audit/live-style-summary.json /tmp/latest-audit/
+          cp -a audit/screenshots audit/comparisons /tmp/latest-audit/
           git fetch origin main
-          git rebase origin/main
+          git reset --hard origin/main
+          cp -a /tmp/latest-audit/. audit/
+          git add audit/live-style-diff.json audit/live-style-summary.json audit/screenshots audit/comparisons
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Audit live Framer versus Astro across five pages and three breakpoints"
           git push origin HEAD:main
 
 # Recheck latest deployed typography and create paired screenshots.

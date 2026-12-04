@@ -1,5 +1,5 @@
-const RenderTarget={current:()=> 'preview',canvas:'canvas',thumbnail:'thumbnail',export:'export'};
 import * as React from "react"
+const RenderTarget = { current: () => "preview", canvas: "canvas", thumbnail: "thumbnail" };
 
 /**
  * Hero headline with a middle line that slides between phrases.
@@ -37,50 +37,25 @@ export default function RotatingHeadline(props) {
         return () => ro.disconnect()
     }, [before, after, fontSize, minScale, phrases.join("|")])
 
-    // Animate the incoming phrase only after React has committed the new text.
-    // Avoid competing fill-forwards animations on the same span.
-    const transitionRef = React.useRef<Animation | null>(null)
-    const firstRenderRef = React.useRef(true)
-    React.useLayoutEffect(() => {
-        if (firstRenderRef.current) { firstRenderRef.current = false; return }
-        if (isCanvas || typeof window === "undefined") return
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
-        const el = word.current
-        if (!el) return
-        transitionRef.current?.cancel()
-        const animation = el.animate(
-            [{ transform: "translateY(105%)", opacity: 0 }, { transform: "translateY(0)", opacity: 1 }],
-            { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)" }
-        )
-        transitionRef.current = animation
-        return () => animation.cancel()
-    }, [i, isCanvas])
-
     React.useEffect(() => {
         if (isCanvas || phrases.length < 2) return
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
-        let live = true
-        let exit: Animation | null = null
-        const timer = window.setInterval(() => {
+        const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        if (reduce) return
+        let alive = true
+        const t = setInterval(() => {
             const el = word.current
-            if (!el) return
-            exit?.cancel()
-            exit = el.animate(
-                [{ transform: "translateY(0)", opacity: 1 }, { transform: "translateY(-105%)", opacity: 0 }],
-                { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" }
-            )
-            exit.onfinish = () => {
-                if (!live) return
-                exit?.cancel()
-                exit = null
-                setI(v => (v + 1) % phrases.length)
+            if (!el || !el.animate) { setI((v) => (v + 1) % phrases.length); return }
+            const out = el.animate([{ transform: "translateY(0)", opacity: 1 }, { transform: "translateY(-105%)", opacity: 0 }], { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" })
+            out.onfinish = () => {
+                if (!alive) return
+                setI((v) => (v + 1) % phrases.length)
+                requestAnimationFrame(() => {
+                    const e2 = word.current
+                    if (e2 && e2.animate) e2.animate([{ transform: "translateY(105%)", opacity: 0 }, { transform: "translateY(0)", opacity: 1 }], { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)", fill: "forwards" })
+                })
             }
         }, Math.max(1, interval) * 1000)
-        return () => {
-            live = false
-            window.clearInterval(timer)
-            exit?.cancel()
-        }
+        return () => { alive = false; clearInterval(t) }
     }, [isCanvas, interval, phrases.join("|")])
 
     const fs = fontSize * scale

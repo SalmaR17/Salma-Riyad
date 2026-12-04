@@ -2,10 +2,22 @@
 const {variant='store',large=false}=Astro.props;
 const configGif='https://framerusercontent.com/images/lYBYEXErHevsDFbmHJR2AAHMMAw.gif';
 const configOverlay='https://framerusercontent.com/images/pMpI4p71vTinfxBZiPQHNE5WLc.png';
-const storeVideo='https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4';
+const homeStoreVideo='https://framerusercontent.com/assets/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4';
+const caseStoreVideo='https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4';
+const crop=(w,h,x,y,cw,ch)=>`width:${(w/cw)*100}%;height:${(h/ch)*100}%;left:${(-x/cw)*100}%;top:${(-y/ch)*100}%;`;
 ---
-<div class:list={[large?'case-media':'project-stage',variant]}>
+{large ? <div class:list={['case-media',variant]}>{variant==='store'?<video muted autoplay loop playsinline preload="metadata" aria-label="InvOS Store final prototype" src={caseStoreVideo}></video>:<img src={configGif} alt="iXi assistant concept in the InvOS Configurator" loading="eager"/>}</div> :
+<div class:list={['project-stage','stage-framer',variant]}>
   <div class="stage-halftone" aria-hidden="true"></div>
-  {variant==='store' ? <div class="stage-screen store-screen"><video muted autoplay loop playsinline preload="metadata" aria-label="InvOS Store final prototype from the Framer project" src={storeVideo}></video></div> : <div class="stage-screen config-screen"><img class="stage-primary" src={configGif} alt="InvOS Configurator prototype with iXi contextual assistance" loading={large?'eager':'lazy'}/>{!large && <img class="stage-overlap" src={configOverlay} alt="AI assistant proposing compatible components" loading="lazy"/>}</div>}
-  {!large && <span class="stage-label">{variant==='store'?'InvOS STORE / PROTOTYPE':'InvOS CONFIGURATOR / iXi CONCEPT'}</span>}
-</div>
+  {variant==='store'?<>
+    <div class="framer-screen main store-main">
+      <video src={homeStoreVideo} muted autoplay loop playsinline preload="metadata" aria-label="InvOS Store prototype" style={crop(1920,1080,363,120,1192,770)}></video>
+    </div>
+    <div class="framer-screen overlap store-overlap">
+      <video src={homeStoreVideo} muted playsinline preload="metadata" data-start="20" aria-label="Licence tiers on the product page" style={crop(1920,1080,553,270,824,600)}></video>
+    </div>
+  </>:<>
+    <div class="framer-screen main config-main"><img src={configGif} alt="Redesigned graphic view with iXi assistance" loading="lazy" style={crop(1080,608,0,0,1080,608)}/></div>
+    <div class="framer-screen overlap config-overlap"><img src={configOverlay} alt="iXi suggesting compatible I/O modules" loading="lazy" style={crop(1920,1080,1440,90,480,990)}/></div>
+  </>}
+</div>}

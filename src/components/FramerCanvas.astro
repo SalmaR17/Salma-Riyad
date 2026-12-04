@@ -2,8 +2,14 @@
 import DitherCluster from './framer-original/DitherCluster.tsx';
 import controls from '../data/framerControls.json';
 const {which}=Astro.props;
-const values=controls.dots[which]||{};
+const desktop=controls.dots[which]||{};
+const phone=controls.dotsPhone[which]||desktop;
 ---
 <div class="framer-original-dither" aria-hidden="true">
-  <DitherCluster client:load {...values} style={{width:'100%',height:'100%'}}/>
+  <div class="framer-dots-desktop">
+    <DitherCluster client:load {...desktop} style={{width:'100%',height:'100%'}}/>
+  </div>
+  <div class="framer-dots-phone">
+    <DitherCluster client:load {...phone} style={{width:'100%',height:'100%'}}/>
+  </div>
 </div>

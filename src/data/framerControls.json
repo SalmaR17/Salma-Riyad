@@ -2,11 +2,11 @@
   "dots": {
     "Home / Hero dot cluster": {
       "pointer": {
-        "mode": "follow",
+        "mode": "push",
         "followDistance": 120,
-        "pushDistance": 29,
-        "pushRadius": 120,
-        "pushFalloff": 80
+        "pushDistance": 126,
+        "pushRadius": 145,
+        "pushFalloff": 100
       },
       "feel": {
         "followDelay": 250,
@@ -481,11 +481,11 @@
   "dotsPhone": {
     "Home / Hero dot cluster": {
       "pointer": {
-        "mode": "follow",
+        "mode": "push",
         "followDistance": 120,
-        "pushDistance": 29,
-        "pushRadius": 120,
-        "pushFalloff": 80
+        "pushDistance": 126,
+        "pushRadius": 145,
+        "pushFalloff": 100
       },
       "feel": {
         "followDelay": 250,

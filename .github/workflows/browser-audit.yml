@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - .github/workflows/browser-audit.yml
+      - scripts/browser_audit.mjs
+      - scripts/combine_screenshots.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -33,3 +35,5 @@ jobs:
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
+
+# Recheck latest deployed typography and create paired screenshots.

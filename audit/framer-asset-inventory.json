@@ -1,5 +1,408 @@
 {
   "source": "Framer editor project BzB8TamqMpqjH6sFXgsS",
   "extracted": "2026-12-04",
-  "items": []
+  "items": [
+    {
+      "node": "ProjectStage",
+      "path": "$control__main",
+      "source": "data:framer/asset-reference,vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+      "page": "Home"
+    },
+    {
+      "node": "ProjectStage",
+      "path": "$control__over",
+      "source": "data:framer/asset-reference,vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+      "page": "Home"
+    },
+    {
+      "node": "ProjectStage",
+      "path": "$control__main",
+      "source": "data:framer/asset-reference,lYBYEXErHevsDFbmHJR2AAHMMAw.gif",
+      "page": "Home"
+    },
+    {
+      "node": "ProjectStage",
+      "path": "$control__over",
+      "source": "data:framer/asset-reference,pMpI4p71vTinfxBZiPQHNE5WLc.png",
+      "page": "Home"
+    },
+    {
+      "node": "Final prototype · Version 2",
+      "path": "$control__items",
+      "source": "https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Final prototype · Version 2",
+      "path": "$control__animationFile",
+      "source": "data:framer/asset-reference,VwhInK6wmfMDhjZP5mPrxbeRT1o.mp4",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Research board · six areas",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,6orwZX2KKTNnJe0faHevOIqFPE.png",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Research board · six areas",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,QnnaI7LXBRKx6Feo0YA14AuWU.png",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Research board · six areas",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,Q56tZrxAPDc1rYr0auISjPahc8.png",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Research board · six areas",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,oIAuifVzszpVHkkOmM6gEQqkg.png",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Research board · six areas",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,pj4V2VxLnoaXvKnNfzSQ0qKMrDs.png",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Research board · six areas",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,YeZAjKxJcU2Ap5tItEdNvnOhwE.png",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Design explorations",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,cGqpqWISGmkRl15rNmiHCpUpFHU.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Design explorations",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,0wWBYbjBrubajkXbF99A8kTolY.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Design explorations",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,1iooEEPdfjyvJlYtb4gGkFBZo.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Design explorations",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,DZbwJmsEq2M3hau9mCvMa5SR4f8.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Design system",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,KehLgKxvXMvWCitVEBZk7cOVD8.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Dark-theme walkthrough · Version 1",
+      "path": "$control__items",
+      "source": "https://framerusercontent.com/assets/P20B9ScgaUoOysTTbht8tKki7s.mp4",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Dark-theme walkthrough · Version 1",
+      "path": "$control__animationFile",
+      "source": "data:framer/asset-reference,jdazkD196ycYBGTncyIkR5urBzk.gif",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 1 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,8XuWlIk1DgXYkxqTEsTGaO6tV0.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 1 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,2eZtxqBSoKOzgUSly9bQ9opuPn8.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 1 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,xn79T6Iu5vdQTnjAb8LTxbMGow.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 1 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,WoMSteEu7QKNPMbcWVBy5kijBZc.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 1 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,dQE03vCMtPuAugTqKUVkAgg3KM.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 1 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,n8PQKNUPWeDPJl7wPHTOskCTLw.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 1 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,YQRoPKl9RuJUGnnGeJOaNheiA8.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 2 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,vLLALTY8S9KEG4C3IpU4UUKqE4Q.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 2 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,eQO0XO7EEhorl6AfQicBrjbkfk.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 2 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,OQZ9ECBu4JeJcoOfzCKQ9O82co.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 2 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,eSyoOai0H5TDOaVGeRTBYuY6gs.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 2 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,Pkjc0fYUiZAJoecXHa76CWhDIM.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "Version 2 · screen gallery",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,soFXKck1rywkfPB0Dg3Rs7sBgo.webp",
+      "page": "InvOS Store"
+    },
+    {
+      "node": "01 · Hero · iXi animation (video)",
+      "path": "$control__animationFile",
+      "source": "data:framer/asset-reference,xM6tbYKwYgdK7zduaHP0v3pOm8.mp4",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Before and after",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,kZQOHVZg7e6xSYijqu9by0uRpM.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Before and after",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,CkrC9G7rCk1Lhaji117NjF2Vd7I.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Research board",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,DYF88duNL4vcrBWwEufjgfKd6ak.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Research board",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,S1CdpYNmcfn04lcpecIJn2gdbUs.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Research board",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,RMuatHieeaARJ5JgnDrgoqxOlVg.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Research board",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,bFFhpeIKkriVahyWbBLUxOm0qM.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Research board",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,sQObCnhTqckPhtVEeRtcY36vdY.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "User flow",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,1Aj6fU4nSXF1WAe5Oabi7RjdI.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "01 — Clearer toolbar",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,QE7th1ykXI63qa3M3K40XVXp64.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "01 — Clearer toolbar",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,aRH5leNZILBBstqdluYIOVSqzA.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "02 — One way to build",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,bP636ZEWBPMK9iIqJkUY0ethvw.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "02 — One way to build",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,DEEwWBL0pr85H8sScVxcNGTPY.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "02 — One way to build",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,hUAUKVxMvnakUutJrzb53uoyd4.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "03 — Feedback where it happens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,yGDiCBwckBZok1YuFBrE91jr9I.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "04 — Information in context",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,NVpTrZJ0nEeS69vR0vPMj52LQ.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "04 — Information in context",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,WR5kdMIQALb9LhTVmoojk8dp3uI.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "04 — Information in context",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,GH2WCH4u8ZjZY6z3Ev2zFxekg.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Component set",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,qjYZ04BM1q49erDbgdO9Wp9uk.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Early sketches",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,ID68YU0faAe59JS6VYiEPJq4J84.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Early sketches",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,gvVtzskHlEcTS0LYbRhWHMSgChU.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Early sketches",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,XDlXHjYC79pO0vZlpnBu883QiU.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Early sketches",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,hIiJJZurNLhbHpnjljkwNmO6t4.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Early sketches",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,4H1RYH8sy7XWXa0yK64nF3IWfw.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Early sketches",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,a9MOKdGPuBRRkC3xCC7yByVmcw.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Prototype walkthrough",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,nArXieTNND5emTYY0f0HAhQlqs.gif",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Prototype walkthrough",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,abGL1GVh9bmiTFFscF0Yg92U1I.mp4",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "iXi hi-fi screens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,OZh5totauqHP4iqxA8WFhZ2z6Jk.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "iXi hi-fi screens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,N59I5XxHkguHFuPggWQQNbCAMw.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "iXi hi-fi screens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,a4PcIpXSrUV34lY7fPkxjzzy3dA.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "iXi hi-fi screens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,FOxjSAacpWg65RfQ6QOegt5c.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "iXi hi-fi screens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,pMpI4p71vTinfxBZiPQHNE5WLc.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "iXi hi-fi screens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,1AqiWLz42xL5Mhd5AUXyF0Wl98.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "iXi hi-fi screens",
+      "path": "$control__items",
+      "source": "data:framer/asset-reference,lKQuf0PiJcygEUoYICW51t6L52Y.png",
+      "page": "InvOS Configurator"
+    },
+    {
+      "node": "Portrait",
+      "path": "fill",
+      "source": "data:framer/asset-reference,SPvd9YPEsUtvHJaIy1EsyYL6GGA.png",
+      "page": "About"
+    }
+  ]
 }

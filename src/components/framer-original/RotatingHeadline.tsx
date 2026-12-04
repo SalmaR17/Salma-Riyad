@@ -40,8 +40,10 @@ export default function RotatingHeadline(props) {
     // Animate the incoming phrase only after React has committed the new text.
     // Avoid competing fill-forwards animations on the same span.
     const transitionRef = React.useRef<Animation | null>(null)
+    const firstRenderRef = React.useRef(true)
     React.useLayoutEffect(() => {
-        if (i === 0 || isCanvas || typeof window === "undefined") return
+        if (firstRenderRef.current) { firstRenderRef.current = false; return }
+        if (isCanvas || typeof window === "undefined") return
         if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
         const el = word.current
         if (!el) return

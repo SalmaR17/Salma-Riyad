@@ -3,19 +3,19 @@ export const configExtra = {
     {
       "title": "Add products",
       "caption": "A side panel with search and filters for adding products.",
-      "src": "https://framerusercontent.com/images/bP636ZEWBPMK9iIqJkUY0ethvw.png",
+      "src": "/Salma-Riyad/media/bP636ZEWBPMK9iIqJkUY0ethvw.webp",
       "video": ""
     },
     {
       "title": "Connections",
       "caption": "Connected products on the canvas, with each card showing its state.",
-      "src": "https://framerusercontent.com/images/DEEwWBL0pr85H8sScVxcNGTPY.png",
+      "src": "/Salma-Riyad/media/DEEwWBL0pr85H8sScVxcNGTPY.webp",
       "video": ""
     },
     {
       "title": "Product menu",
       "caption": "The same menu on every card: configure, connect, duplicate, details and delete.",
-      "src": "https://framerusercontent.com/images/hUAUKVxMvnakUutJrzb53uoyd4.png",
+      "src": "/Salma-Riyad/media/hUAUKVxMvnakUutJrzb53uoyd4.webp",
       "video": ""
     }
   ],
@@ -23,7 +23,7 @@ export const configExtra = {
     {
       "title": "Errors and warnings",
       "caption": "Each message opens next to the product, with a reason and a suggested replacement.",
-      "src": "https://framerusercontent.com/images/yGDiCBwckBZok1YuFBrE91jr9I.png",
+      "src": "/Salma-Riyad/media/yGDiCBwckBZok1YuFBrE91jr9I.webp",
       "video": ""
     }
   ],
@@ -31,19 +31,19 @@ export const configExtra = {
     {
       "title": "Product details",
       "caption": "Details and downloads in a panel next to the product.",
-      "src": "https://framerusercontent.com/images/NVpTrZJ0nEeS69vR0vPMj52LQ.png",
+      "src": "/Salma-Riyad/media/NVpTrZJ0nEeS69vR0vPMj52LQ.webp",
       "video": ""
     },
     {
       "title": "Download project",
       "caption": "All project files in one pop-up.",
-      "src": "https://framerusercontent.com/images/WR5kdMIQALb9LhTVmoojk8dp3uI.png",
+      "src": "/Salma-Riyad/media/WR5kdMIQALb9LhTVmoojk8dp3uI.webp",
       "video": ""
     },
     {
       "title": "Project list",
       "caption": "Saved projects with search, sorting and opening by ID.",
-      "src": "https://framerusercontent.com/images/GH2WCH4u8ZjZY6z3Ev2zFxekg.png",
+      "src": "/Salma-Riyad/media/GH2WCH4u8ZjZY6z3Ev2zFxekg.webp",
       "video": ""
     }
   ],
@@ -51,7 +51,7 @@ export const configExtra = {
     {
       "title": "Component set",
       "caption": "Cards, connections, menus, messages, toolbar and dialogs.",
-      "src": "https://framerusercontent.com/images/qjYZ04BM1q49erDbgdO9Wp9uk.png",
+      "src": "/Salma-Riyad/media/qjYZ04BM1q49erDbgdO9Wp9uk.webp",
       "video": ""
     }
   ],
@@ -59,37 +59,37 @@ export const configExtra = {
     {
       "title": "Early sketches",
       "caption": "Conflict on the canvas",
-      "src": "https://framerusercontent.com/images/ID68YU0faAe59JS6VYiEPJq4J84.png",
+      "src": "/Salma-Riyad/media/ID68YU0faAe59JS6VYiEPJq4J84.webp",
       "video": ""
     },
     {
       "title": "Early sketches",
       "caption": "iXi explains the problem",
-      "src": "https://framerusercontent.com/images/gvVtzskHlEcTS0LYbRhWHMSgChU.png",
+      "src": "/Salma-Riyad/media/gvVtzskHlEcTS0LYbRhWHMSgChU.webp",
       "video": ""
     },
     {
       "title": "Early sketches",
       "caption": "One clarifying question",
-      "src": "https://framerusercontent.com/images/XDlXHjYC79pO0vZlpnBu883QiU.png",
+      "src": "/Salma-Riyad/media/XDlXHjYC79pO0vZlpnBu883QiU.webp",
       "video": ""
     },
     {
       "title": "Early sketches",
       "caption": "Compatible options",
-      "src": "https://framerusercontent.com/images/hIiJJZurNLhbHpnjljkwNmO6t4.png",
+      "src": "/Salma-Riyad/media/hIiJJZurNLhbHpnjljkwNmO6t4.webp",
       "video": ""
     },
     {
       "title": "Early sketches",
       "caption": "Review before applying",
-      "src": "https://framerusercontent.com/images/4H1RYH8sy7XWXa0yK64nF3IWfw.png",
+      "src": "/Salma-Riyad/media/4H1RYH8sy7XWXa0yK64nF3IWfw.webp",
       "video": ""
     },
     {
       "title": "Early sketches",
       "caption": "Change applied",
-      "src": "https://framerusercontent.com/images/a9MOKdGPuBRRkC3xCC7yByVmcw.png",
+      "src": "/Salma-Riyad/media/a9MOKdGPuBRRkC3xCC7yByVmcw.webp",
       "video": ""
     }
   ],
@@ -97,51 +97,51 @@ export const configExtra = {
     {
       "title": "Prototype walkthrough",
       "caption": "From the error to the approved change.",
-      "src": "https://framerusercontent.com/images/nArXieTNND5emTYY0f0HAhQlqs.gif",
-      "video": "https://framerusercontent.com/assets/abGL1GVh9bmiTFFscF0Yg92U1I.mp4"
+      "src": "/Salma-Riyad/media/nArXieTNND5emTYY0f0HAhQlqs.gif",
+      "video": "/Salma-Riyad/media/abGL1GVh9bmiTFFscF0Yg92U1I.mp4"
     }
   ],
   "iXi hi-fi screens": [
     {
       "title": "Intro",
       "caption": "",
-      "src": "https://framerusercontent.com/images/OZh5totauqHP4iqxA8WFhZ2z6Jk.png",
+      "src": "/Salma-Riyad/media/OZh5totauqHP4iqxA8WFhZ2z6Jk.webp",
       "video": ""
     },
     {
       "title": "Conflict on the canvas",
       "caption": "",
-      "src": "https://framerusercontent.com/images/N59I5XxHkguHFuPggWQQNbCAMw.png",
+      "src": "/Salma-Riyad/media/N59I5XxHkguHFuPggWQQNbCAMw.webp",
       "video": ""
     },
     {
       "title": "iXi explains",
       "caption": "",
-      "src": "https://framerusercontent.com/images/a4PcIpXSrUV34lY7fPkxjzzy3dA.png",
+      "src": "/Salma-Riyad/media/a4PcIpXSrUV34lY7fPkxjzzy3dA.webp",
       "video": ""
     },
     {
       "title": "One question",
       "caption": "",
-      "src": "https://framerusercontent.com/images/FOxjSAacpWg65RfQ6QOegt5c.png",
+      "src": "/Salma-Riyad/media/FOxjSAacpWg65RfQ6QOegt5c.webp",
       "video": ""
     },
     {
       "title": "Compatible options",
       "caption": "",
-      "src": "https://framerusercontent.com/images/pMpI4p71vTinfxBZiPQHNE5WLc.png",
+      "src": "/Salma-Riyad/media/pMpI4p71vTinfxBZiPQHNE5WLc.webp",
       "video": ""
     },
     {
       "title": "Review and approve",
       "caption": "",
-      "src": "https://framerusercontent.com/images/1AqiWLz42xL5Mhd5AUXyF0Wl98.png",
+      "src": "/Salma-Riyad/media/1AqiWLz42xL5Mhd5AUXyF0Wl98.webp",
       "video": ""
     },
     {
       "title": "Applied and logged",
       "caption": "",
-      "src": "https://framerusercontent.com/images/lKQuf0PiJcygEUoYICW51t6L52Y.png",
+      "src": "/Salma-Riyad/media/lKQuf0PiJcygEUoYICW51t6L52Y.webp",
       "video": ""
     }
   ]

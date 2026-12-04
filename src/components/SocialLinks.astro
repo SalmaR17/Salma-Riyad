@@ -1,0 +1,9 @@
+---
+import source from '../data/framerSocials.json';
+const icons=source.icons;
+const keys=['linkedin','instagram','github'];
+---
+<div class="framer-original-svg-definitions" aria-hidden="true" set:html={keys.map(k=>icons[k].symbol).join('')}></div>
+<div class="social-links framer-social-links">
+{keys.map(k=><a href={icons[k].href} target="_blank" rel="noopener noreferrer" aria-label={k[0].toUpperCase()+k.slice(1)} class="framer-social-icon"><span set:html={icons[k].svg}/></a>)}
+</div>

@@ -428,3 +428,17 @@ font-family:var(--type-mono-fallback)}
 @media(max-width:1199px){
  #work .project{grid-template-columns:1fr;gap:28px;padding:58px 0}
 }
+
+/* Exact Framer case-page hero offsets from live text bounding rectangles:
+   desktop back 109.5, kicker 202.7, title 229.7;
+   Phone back 101.5, kicker 196.7, title 226.7 (43px title). */
+@media(min-width:1200px){
+ .case-store .page-hero,.case-config .page-hero{padding-top:28px}
+ .case-store .page-hero .back,.case-config .page-hero .back{margin-bottom:74px}
+ .case-store .page-hero h1,.case-config .page-hero h1{margin-top:9px}
+}
+@media(max-width:1199px){
+ .case-store .page-hero,.case-config .page-hero{padding-top:30px}
+ .case-store .page-hero .back,.case-config .page-hero .back{margin-bottom:76px}
+ .case-store .page-hero h1,.case-config .page-hero h1{margin-top:12px}
+}

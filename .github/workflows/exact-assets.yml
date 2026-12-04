@@ -28,4 +28,6 @@ jobs:
           git commit -m "Use byte-identical Framer originals and publish integrity manifest"
           git fetch origin main
           git rebase origin/main
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main

@@ -2,6 +2,6 @@
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
-const {title='Salma Riyad — Product Designer',description='Product designer for complex B2B tools in industrial software and finance.'}=Astro.props;
+const {title='Salma Riyad — Product Designer',description='Product designer for complex B2B tools in industrial software and finance.',hideFooter=false}=Astro.props;
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="description" content={description}/><title>{title}</title><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><meta name="theme-color" content="#242424"/></head><body><Nav/><main><slot/></main><Footer/><script src="/Salma-Riyad/interactions.js" defer></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="description" content={description}/><title>{title}</title><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><meta name="theme-color" content="#242424"/></head><body><Nav/><main><slot/></main>{!hideFooter && <Footer/>}<script src="/Salma-Riyad/interactions.js" defer></script></body></html>

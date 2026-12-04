@@ -2,7 +2,7 @@
   "dots": {
     "Home / Hero dot cluster": {
       "pointer": {
-        "mode": "off",
+        "mode": "follow",
         "followDistance": 120,
         "pushDistance": 29,
         "pushRadius": 120,
@@ -481,7 +481,7 @@
   "dotsPhone": {
     "Home / Hero dot cluster": {
       "pointer": {
-        "mode": "off",
+        "mode": "follow",
         "followDistance": 120,
         "pushDistance": 29,
         "pushRadius": 120,

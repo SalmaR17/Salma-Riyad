@@ -442,3 +442,8 @@ font-family:var(--type-mono-fallback)}
  .case-store .page-hero .back,.case-config .page-hero .back{margin-bottom:76px}
  .case-store .page-hero h1,.case-config .page-hero h1{margin-top:12px}
 }
+
+/* Framer case-study footer has original copyright and social SVGs only. */
+.case-footer{max-width:none;display:flex;align-items:center;justify-content:space-between;margin:0 46px;padding:24px 0 42px;border-top:1px solid var(--line);font-family:var(--type-mono);font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.1em;color:var(--type-footer)}
+@media(max-width:1199px){.case-footer{margin:0 20px}}
+@media(max-width:700px){.case-footer{flex-direction:row;gap:12px}}

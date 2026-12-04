@@ -1,11 +1,18 @@
 ---
-interface Item {title:string; caption?:string; src:string;}
-interface Props {heading?:string;items:Item[];id?:string;}
-const {heading,items,id}=Astro.props;
+interface Item {title:string; caption?:string; src:string; video?:string;}
+interface Props {heading?:string;items:readonly Item[];id?:string;mode?:'carousel'|'viewer';fit?:'cover'|'contain';}
+const {heading,items,id,mode='carousel',fit='cover'}=Astro.props;
 ---
-<div class="media-gallery" id={id}>
-  {heading && <div class="gallery-heading"><h3>{heading}</h3><span>{String(items.length).padStart(2,'0')} VISUALS</span></div>}
-  <div class="gallery-track">
-    {items.map((item,i)=><button class="gallery-tile" type="button" data-gallery-image={item.src} data-gallery-caption={item.caption||item.title} aria-label={`Expand image ${i+1}: ${item.title}`}><img src={item.src} alt={item.title} loading="lazy"/><span class="gallery-tile-label"><b>{String(i+1).padStart(2,'0')} / {item.title}</b><small>{item.caption}</small></span><span class="gallery-expand" aria-hidden="true">↗</span></button>)}
+<section class:list={['media-gallery','gallery-mode-'+mode]} id={id} data-gallery={mode} aria-label={heading||'Project visuals'}>
+  <div class="gallery-heading">
+    <h3>{heading}</h3>
+    <div class="gallery-nav"><span>{String(items.length).padStart(2,'0')} VISUALS</span>{items.length>1&&<div class="gallery-controls"><button type="button" class="gallery-prev" aria-label="Previous visual">←</button><button type="button" class="gallery-next" aria-label="Next visual">→</button></div>}</div>
   </div>
-</div>
+  <div class="gallery-track">
+    {items.map((item,i)=><button class="gallery-tile" type="button" data-gallery-image={item.src} data-gallery-video={item.video||''} data-gallery-title={item.title} data-gallery-caption={item.caption||item.title} aria-label={`Expand image ${i+1}: ${item.title}`}>
+      <span class="gallery-tile-visual"><img src={item.src} alt={item.title} loading="lazy" style={`object-fit:${fit}`}/></span>
+      <span class="gallery-tile-label"><b>{String(i+1).padStart(2,'0')} · {item.title}</b><small>{item.caption}</small></span><span class="gallery-expand" aria-hidden="true">↗</span>
+    </button>)}
+  </div>
+  {mode==='viewer'&&items.length>1&&<div class="gallery-dots" aria-label="Gallery slides">{items.map((_,i)=><button type="button" class:list={['gallery-dot',i===0?'active':'']} data-slide={i} aria-label={`Go to visual ${i+1}`}></button>)}</div>}
+</section>

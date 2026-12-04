@@ -4,9 +4,10 @@ const configGif='/Salma-Riyad/media/lYBYEXErHevsDFbmHJR2AAHMMAw.gif';
 const configOverlay='/Salma-Riyad/media/pMpI4p71vTinfxBZiPQHNE5WLc.webp';
 const homeStoreVideo='/Salma-Riyad/media/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4';
 const caseStoreVideo='/Salma-Riyad/media/RueQy6p4NdxuST2kTZVBuRFf018.mp4';
+const configIntroVideo='https://framerusercontent.com/assets/xM6tbYKwYgdK7zduaHP0v3pOm8.mp4';
 const crop=(w,h,x,y,cw,ch)=>`width:${(w/cw)*100}%;height:${(h/ch)*100}%;left:${(-x/cw)*100}%;top:${(-y/ch)*100}%;`;
 ---
-{large ? <div class:list={['case-media',variant]}>{variant==='store'?<video muted autoplay loop playsinline preload="metadata" aria-label="InvOS Store final prototype" src={caseStoreVideo}></video>:<img src={configGif} alt="iXi assistant concept in the InvOS Configurator" loading="eager"/>}</div> :
+{large ? <div class:list={['case-media','case-device-hero',variant]}>{variant==='store' ? <div class="device laptop"><div class="device-lid"><video data-hero-video muted autoplay loop playsinline preload="metadata" aria-label="InvOS Store final prototype" src={caseStoreVideo}></video></div><div class="device-keyboard"></div></div> : <div class="device-cluster"><div class="device monitor"><div class="device-display"><video data-hero-video muted autoplay loop playsinline preload="metadata" poster={configGif} aria-label="iXi introduction animation in the InvOS Configurator" src={configIntroVideo}></video></div><div class="monitor-stand"></div></div><div class="device-small"><img src={configGif} alt="Configurator graphic view" loading="eager"/></div></div>}<button type="button" class="hero-video-control" data-video-toggle aria-label="Pause hero video">Pause animation ⏸</button></div> :
 <div class:list={['project-stage','stage-framer',variant]}>
   <div class="stage-halftone" aria-hidden="true"></div>
   {variant==='store'?<>

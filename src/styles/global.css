@@ -488,3 +488,24 @@ font-family:var(--type-mono-fallback)}
 .case-config .case-info-panel>.eyebrow,.case-config .case-row p.eyebrow{font-family:"Geist Mono"}
 .framer-native-gallery button{font-family:sans-serif}
 .about-page-copy p,.about-page-copy .text-link{font-family:Geist}
+
+/* 2026-12-04 exact comparison follow-up: Framer computed values at 900px and 390px.
+   Configurator only; leave matching desktop typography and all assets untouched. */
+@media (max-width:1199px) {
+  .case-config .case-row h2 {
+    font-size:36px;
+    line-height:47.52px;
+    letter-spacing:-1.62px;
+  }
+  .case-config .case-row h3 {
+    font-size:26px;
+    line-height:34.32px;
+    letter-spacing:-1.04px;
+  }
+}
+@media (max-width:700px) {
+  .case-config .nav-links a {
+    font-size:14px;
+    line-height:21px;
+  }
+}

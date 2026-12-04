@@ -1,15 +1,18 @@
 name: Compare published Framer and Astro in browser
 on:
-  push:
-    paths:
-      - .github/workflows/browser-audit.yml
-      - scripts/browser_audit.mjs
-      - scripts/combine_screenshots.py
+  workflow_run:
+    workflows: ["Deploy portfolio to GitHub Pages"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
+concurrency:
+  group: framer-visual-audit
+  cancel-in-progress: true
 jobs:
   compare:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -22,23 +25,21 @@ jobs:
           npm install --no-save playwright
           npx playwright install --with-deps chromium
           python -m pip install Pillow==11.3.0
-      - name: Audit live fonts, colors, network and assets with computed styles
+      - name: Compare live layout, text styles, media, and network across 5 pages and 3 viewports
         run: node scripts/browser_audit.mjs
-      - name: Create side-by-side screenshots
-        run: python scripts/combine_screenshots.py
-      - name: Commit audit evidence
+      - name: Generate side-by-side screenshots
+        if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p /tmp/latest-audit
-          cp audit/live-style-diff.json audit/live-style-summary.json /tmp/latest-audit/
-          cp -a audit/screenshots audit/comparisons /tmp/latest-audit/
-          git fetch origin main
-          git reset --hard origin/main
-          cp -a /tmp/latest-audit/. audit/
-          git add audit/live-style-diff.json audit/live-style-summary.json audit/screenshots audit/comparisons
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Audit live Framer versus Astro across five pages and three breakpoints"
-          git push origin HEAD:main
-
-# Recheck latest deployed typography and create paired screenshots.
+          if [ -d audit/screenshots ]; then python scripts/combine_screenshots.py; fi
+      - name: Upload visual mismatch evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: framer-astro-visual-diff
+          path: |
+            audit/live-style-diff.json
+            audit/live-style-summary.json
+            audit/screenshots/
+            audit/comparisons/
+          if-no-files-found: warn
+          retention-days: 14

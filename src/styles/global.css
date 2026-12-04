@@ -453,6 +453,5 @@ font-family:var(--type-mono-fallback)}
 .framer-dots-desktop{display:block}.framer-dots-phone{display:none}
 @media(max-width:1199px){.framer-dots-desktop{display:none}.framer-dots-phone{display:block}}
 
-/* Framer Home ProjectStage is clipped to its 480px Desktop / 260px Phone frame.
-   Without clipping its overlapping media obscures the following project heading. */
-#work .project>a,#work .framer-exact-stage{overflow:hidden}
+/* Framer ProjectStage containers retain the original overflow:visible behavior. */
+#work .project>a,#work .framer-exact-stage{overflow:visible}

@@ -16,3 +16,40 @@
 .stage-framer:hover .framer-screen.overlap{transform:translateY(-10px)}
 .case-media>video,.case-media>img{width:100%;height:100%;object-fit:contain;display:block}
 @media (prefers-reduced-motion:reduce){.stage-framer .framer-screen{transition:none}}
+
+/* Screenshot-matched visual language from the original Framer homepage */
+:root{--accent:#cbff30}
+.nav-links a{color:var(--accent)}
+.eyebrow,.scroll-cue,.index,.project .text-link,.about-strip .text-link,.home-contact .text-link,.home-contact-info>a,.home-contact-info nav a,.social-links a{color:var(--accent)}
+.hero .eyebrow{color:var(--accent)}
+.hero h1{color:var(--accent);line-height:.98;font-weight:600;letter-spacing:-.055em}
+.hero h1 .changing{color:inherit;line-height:1;min-height:1.04em}
+.hero .lede{color:#fff;font-size:20px;line-height:1.45;max-width:620px}
+.hero .scroll-cue{font-family:'Geist Mono',monospace;font-size:19px;letter-spacing:.025em;margin-top:8px}
+.hero-content{padding-top:134px;padding-bottom:131px}
+.hero{min-height:0}
+.dither{z-index:-1;opacity:1}
+.project .text-link,.about-strip .text-link,.home-contact .text-link{font-family:'Geist Mono',monospace;font-size:14px;border:0;padding:0;letter-spacing:.03em}
+.project-copy{padding:18px 0}
+.project h3{margin:18px 0 16px}
+.project p{font-size:17px}
+.project-stage::after{display:none}
+.about-strip{grid-template-columns:42% 1fr;gap:40px;padding-top:115px;padding-bottom:145px}
+.about-strip h2{font-size:26px;font-weight:400;line-height:1.08;letter-spacing:-.035em;margin:28px 0}
+.about-strip h2 em{font-weight:500;color:var(--accent)}
+.about-strip p{font-size:17px;line-height:1.48}
+.about-strip .text-link{margin-top:5px}
+.home-contact{position:relative;isolation:isolate;background:#191919;min-height:480px;overflow:hidden;padding-top:120px}
+.home-contact .contact-dither{opacity:.5}
+.home-contact-grid{display:grid;grid-template-columns:1fr 240px;gap:50px;justify-content:space-between}
+.home-contact h2{font-size:64px;font-weight:500;line-height:1.04;letter-spacing:-.045em;margin:25px 0 15px}
+.home-contact .eyebrow{font-size:13px;font-weight:400;letter-spacing:.02em}
+.home-contact .text-link{font-size:19px}
+.home-contact-info{text-align:right;font-size:16px}
+.home-contact-info p{font-family:'Geist Mono',monospace;color:#ddd;font-size:11px}
+.home-contact-info nav{display:grid;gap:8px;margin-top:30px;font-family:'Geist Mono',monospace;font-size:13px}
+.home-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:110px;padding:17px 0;border-top:1px solid #494949;font-family:'Geist Mono',monospace;color:#bbb;font-size:11px;letter-spacing:.04em}
+.social-links{display:flex;gap:26px;font-size:16px}
+@media(min-width:1200px){.hero .hero-content{min-height:760px}.project{grid-template-columns:minmax(0,3fr) minmax(0,7fr)}}
+@media(max-width:1199px){.hero-content{padding-top:78px;padding-bottom:150px}.hero h1{font-size:clamp(42px,8vw,82px)}.about-strip{grid-template-columns:1fr;gap:24px;padding-top:90px;padding-bottom:105px}.home-contact-grid{grid-template-columns:1fr}.home-contact-info{text-align:left}}
+@media(max-width:700px){.hero-content{padding-top:78px;padding-bottom:150px}.hero h1{font-size:clamp(40px,8vw,54px);letter-spacing:-.055em}.hero .lede{font-size:19px;line-height:1.45}.hero .scroll-cue{font-size:19px}.hero{min-height:745px}.nav-links a{font-size:13px}.brand{font-size:15px}.project .text-link{font-size:14px}.project h3{font-size:34px}.about-strip h2{font-size:25px}.home-contact{padding-top:85px}.home-contact h2{font-size:42px}.home-contact-info{margin-top:42px}.home-contact-info nav{margin-top:45px}.home-bottom{margin-top:115px}.social-links{gap:15px}}

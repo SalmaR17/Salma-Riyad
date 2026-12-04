@@ -11,19 +11,10 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Extract portfolio source
-        run: |
-          if [ -f portfolio.zip ]; then
-            unzip -oq portfolio.zip -d .
-          fi
-          test -f package.json || (echo "Upload portfolio.zip to repository root" && exit 1)
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -35,7 +26,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
-      - id: deployment
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
-
-# GitHub Pages enabled; trigger Astro deployment

@@ -509,3 +509,75 @@ font-family:var(--type-mono-fallback)}
     line-height:21px;
   }
 }
+
+
+/* Isolated light-mode homepage draft. Never applied to the original dark site. */
+body.theme-light {
+  --bg:#f7f8f3;
+  --fg:#202720;
+  --accent:#567d23;
+  --muted:#58665a;
+  --line:#cbd2c8;
+  --framer-text:#202720;
+  --framer-secondary:#526158;
+  --framer-green:#567d23;
+  --type-white:#202720;
+  --type-secondary:#526158;
+  --type-body:#394a40;
+  --framer-hero-body:#394a40;
+  --framer-footer-muted:#536359;
+  color-scheme:light;
+  background:#f7f8f3;
+  color:#202720;
+}
+body.theme-light .light-preview-bar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  min-height:42px;
+  padding:10px max(20px,calc((100vw - 1120px)/2));
+  background:#e4ebdb;
+  color:#425635;
+  font:500 11px/1.5 "Geist Mono",monospace;
+  letter-spacing:.06em;
+}
+body.theme-light .light-preview-bar a {text-decoration:underline;text-underline-offset:3px}
+body.theme-light .nav,
+body.theme-light .hero,
+body.theme-light #work,
+body.theme-light .about-strip {background:#f7f8f3;color:#202720}
+body.theme-light .brand,
+body.theme-light .nav-links a,
+body.theme-light .section-title,
+body.theme-light .project h3,
+body.theme-light .about-strip h2,
+body.theme-light .hero .eyebrow,
+body.theme-light .hero .scroll-cue,
+body.theme-light .about-strip .text-link,
+body.theme-light #work .project .text-link {color:#202720}
+body.theme-light .hero .lede,
+body.theme-light #work .project p,
+body.theme-light .about-strip p {color:#526158}
+body.theme-light .project .meta,
+body.theme-light #work .project .eyebrow,
+body.theme-light #work .section-heading .index,
+body.theme-light .about-strip .eyebrow {color:#58665a}
+body.theme-light #work .project,
+body.theme-light .about-strip {border-color:#cbd2c8}
+body.theme-light .text-link {border-color:#657766}
+body.theme-light .nav a:hover,
+body.theme-light .text-link:hover {color:#567d23}
+body.theme-light .hero {min-height:0}
+body.theme-light .home-contact {background:#e5ebe0;color:#202720}
+body.theme-light .home-contact h2,
+body.theme-light .home-contact a,
+body.theme-light .home-contact-info p,
+body.theme-light .home-contact .eyebrow,
+body.theme-light .home-bottom {color:#27382a}
+body.theme-light .home-bottom {border-color:#b9c9b8}
+body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
+@media(max-width:700px){
+  body.theme-light .light-preview-bar {padding:10px 20px}
+}

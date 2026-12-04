@@ -13,5 +13,5 @@ const galleryItems=match||items.map(i=>({title:i.title,caption:i.caption,image:i
 const settings=controls.galleries[key]||{};
 ---
 <section class="media-gallery framer-native-gallery" id={id} aria-label={heading}>
-  <CaseGallery client:load items={galleryItems} {...settings} mode={settings.mode||mode} fit={settings.fit||fit} style={{width:'100%'}}/>
+  <CaseGallery client:visible items={galleryItems} {...settings} mode={settings.mode||mode} fit={settings.fit||fit} style={{width:'100%'}}/>
 </section>

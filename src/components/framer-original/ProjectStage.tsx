@@ -149,18 +149,3 @@ export default function ProjectStage(props) {
     )
 }
 
-const media = (title: string, d: Partial<Crop>): any => ({
-    type: ControlType.Object, title,
-    controls: {
-        src: { type: ControlType.File, title: "File", allowedFileTypes: ["mp4", "mov", "m4v", "webm", "gif", "png", "jpg", "jpeg", "webp"] },
-        alt: { type: ControlType.String, title: "Alt text", defaultValue: d.alt || "" },
-        w: { type: ControlType.Number, title: "Source width", defaultValue: d.w || 1920, min: 1, max: 10000, displayStepper: false },
-        h: { type: ControlType.Number, title: "Source height", defaultValue: d.h || 1080, min: 1, max: 10000, displayStepper: false },
-        x: { type: ControlType.Number, title: "Crop X", defaultValue: d.x || 0, min: 0, max: 10000, displayStepper: false },
-        y: { type: ControlType.Number, title: "Crop Y", defaultValue: d.y || 0, min: 0, max: 10000, displayStepper: false },
-        cw: { type: ControlType.Number, title: "Crop width", defaultValue: d.cw || 1920, min: 1, max: 10000, displayStepper: false },
-        ch: { type: ControlType.Number, title: "Crop height", defaultValue: d.ch || 1080, min: 1, max: 10000, displayStepper: false },
-        start: { type: ControlType.Number, title: "Video still at (s)", defaultValue: d.start || 0, min: 0, max: 600, step: 0.5, description: "0 = play on loop. Above 0 = show that frame as a still." },
-    },
-})
-

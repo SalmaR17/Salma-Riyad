@@ -129,3 +129,35 @@
 .case-kicker{font:12px 'Geist Mono',monospace;color:var(--accent);letter-spacing:.04em;margin:28px 0}
 @media(max-width:899px){.case-row{grid-template-columns:1fr;gap:15px}.case-media{min-height:250px}.case-metrics,.case-result-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.case-device-hero .laptop{width:90%}.device-lid{border-width:5px;border-radius:8px}.case-media{min-height:170px}.device-cluster{width:96%}.device-display{border-width:5px;border-radius:6px}.device-small{border-width:3px}.case-pattern-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Screenshot-matched About + Contact creative heroes */
+.site-subpage{position:relative;min-height:calc(100vh - 74px);display:flex;flex-direction:column;isolation:isolate;overflow:hidden}
+.site-subpage .dither{position:absolute;inset:0;z-index:0;opacity:.92}
+.site-subpage:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(circle,#767676 1.15px,transparent 1.7px);background-size:6px 6px;opacity:.4;mask-image:radial-gradient(ellipse 75% 95% at 81% 51%,#000,transparent 91%)}
+.site-subpage>.shell{position:relative;z-index:2}
+.about-page-grid{width:100%;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:26px;flex:1;padding:55px 0 64px}
+.about-page-copy{position:relative;z-index:2}
+.about-page h1{font-size:clamp(50px,5.55vw,87px);line-height:1.04;letter-spacing:-.055em;font-weight:600;color:var(--accent);width:140%;max-width:950px;margin:27px 0 42px}
+.about-page-copy p{font-size:20px;line-height:1.5;color:#f5f5f2;max-width:630px;margin:0 0 19px}
+.about-page-copy .text-link{color:var(--accent);border:0;font-size:17px;margin-top:25px;padding:0}
+.about-page-image{width:100%;height:520px;overflow:hidden;position:relative;z-index:1}
+.about-page-image img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:grayscale(100%)}
+.simple-page-footer{width:100%;margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:25px;border-top:1px solid #575757;padding-top:16px;padding-bottom:38px;font:12px 'Geist Mono',monospace;color:#aaa}
+.simple-page-footer .social-links a{color:var(--accent)}
+.contact-page-content{width:100%;flex:1;padding-top:min(16vh,160px);padding-bottom:105px}
+.contact-page-content h1{font-size:clamp(70px,8.5vw,120px);line-height:1.04;letter-spacing:-.06em;font-weight:400;margin:30px 0 38px}
+.contact-page-content p{font-size:22px;line-height:1.45;max-width:650px;margin-bottom:32px}
+.contact-page-content .contact-mail{color:var(--accent);border:0;font-size:22px;padding:0;margin:0}
+.contact-page:before{opacity:.54;mask-image:radial-gradient(ellipse 67% 91% at 75% 72%,#000 10%,transparent 95%)}
+.case-decision{margin-left:39%;max-width:61%;padding:20px 0 0}
+.case-decision h3{font-size:20px;font-weight:500;line-height:1.35;margin:0 0 12px}
+.case-decision p{font-size:16px;line-height:1.6;color:#ddd;margin:0 0 12px}
+.case-source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-bottom:30px}
+.case-source-grid span{font:11px 'Geist Mono',monospace;color:var(--accent)}
+.case-source-grid p{font-size:13px;margin:8px 0}
+.case-next{border-top:1px solid #5a5a5a;margin:45px 0 100px;padding-top:35px;display:grid;gap:15px}
+.case-next span{font:11px 'Geist Mono',monospace;color:#b1b1b1}
+.case-next a{font-size:26px;color:var(--accent)}
+@media(max-width:1199px){.about-page-grid{grid-template-columns:1.2fr .8fr}.about-page h1{font-size:clamp(45px,6.1vw,80px)}}
+@media(max-width:899px){.about-page-grid{grid-template-columns:1fr;gap:40px;padding-top:65px}.about-page h1{width:100%;font-size:clamp(45px,9vw,76px)}.about-page-image{height:min(75vw,590px)}.site-subpage .dither{opacity:.7}.case-decision{margin-left:0;max-width:100%}}
+@media(max-width:650px){.about-page-grid{padding-top:48px}.about-page h1{font-size:clamp(45px,10vw,62px)}.about-page-copy p{font-size:17px}.about-page-image{height:360px}.contact-page-content{padding-top:100px;padding-bottom:100px}.contact-page-content h1{font-size:clamp(52px,12vw,80px)}.contact-page-content p{font-size:18px}.contact-page-content .contact-mail{font-size:19px}.simple-page-footer{font-size:10px}.case-source-grid{grid-template-columns:1fr}}

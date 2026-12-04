@@ -1,0 +1,898 @@
+{
+  "source": "Connected Framer project BzB8TamqMpqjH6sFXgsS",
+  "method": "Downloaded original CDN URL without image processing; compared local SHA-256 to CDN response",
+  "items": [
+    {
+      "framer_editor_reference": "data:framer/asset-reference,0wWBYbjBrubajkXbF99A8kTolY.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/0wWBYbjBrubajkXbF99A8kTolY.webp",
+      "astro_file": "/Salma-Riyad/framer-original/0wWBYbjBrubajkXbF99A8kTolY.webp",
+      "sha256_original_cdn": "eb7bbcf6a0660799d747368f30bb8cdb8b2afb3e079f75e5dcf79148f7c419ef",
+      "sha256_astro": "eb7bbcf6a0660799d747368f30bb8cdb8b2afb3e079f75e5dcf79148f7c419ef",
+      "match": true,
+      "bytes": 137914,
+      "dimensions": [
+        1728,
+        2821
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,1Aj6fU4nSXF1WAe5Oabi7RjdI.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/1Aj6fU4nSXF1WAe5Oabi7RjdI.png",
+      "astro_file": "/Salma-Riyad/framer-original/1Aj6fU4nSXF1WAe5Oabi7RjdI.png",
+      "sha256_original_cdn": "157b38c6e10f1f5e6c98d3be995c2bceef1e70c6e65c1d364e51f3496c945a56",
+      "sha256_astro": "157b38c6e10f1f5e6c98d3be995c2bceef1e70c6e65c1d364e51f3496c945a56",
+      "match": true,
+      "bytes": 182761,
+      "dimensions": [
+        2439,
+        1413
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,1AqiWLz42xL5Mhd5AUXyF0Wl98.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/1AqiWLz42xL5Mhd5AUXyF0Wl98.png",
+      "astro_file": "/Salma-Riyad/framer-original/1AqiWLz42xL5Mhd5AUXyF0Wl98.png",
+      "sha256_original_cdn": "858629a07e8ed215e5b5450457080c652540ccbea644428b9bf3f0dfc8f2de40",
+      "sha256_astro": "858629a07e8ed215e5b5450457080c652540ccbea644428b9bf3f0dfc8f2de40",
+      "match": true,
+      "bytes": 48799,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,1iooEEPdfjyvJlYtb4gGkFBZo.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/1iooEEPdfjyvJlYtb4gGkFBZo.webp",
+      "astro_file": "/Salma-Riyad/framer-original/1iooEEPdfjyvJlYtb4gGkFBZo.webp",
+      "sha256_original_cdn": "6390b57d4f09ee2f0d3d2296d5d0a0e0c6dee75d9f3a8d0764fc410c67368c5a",
+      "sha256_astro": "6390b57d4f09ee2f0d3d2296d5d0a0e0c6dee75d9f3a8d0764fc410c67368c5a",
+      "match": true,
+      "bytes": 92184,
+      "dimensions": [
+        1728,
+        2821
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,2eZtxqBSoKOzgUSly9bQ9opuPn8.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/2eZtxqBSoKOzgUSly9bQ9opuPn8.webp",
+      "astro_file": "/Salma-Riyad/framer-original/2eZtxqBSoKOzgUSly9bQ9opuPn8.webp",
+      "sha256_original_cdn": "d635bbb9b18e724ba04713b294fd24b81565fe4655e156da8ddcfab493ba9d65",
+      "sha256_astro": "d635bbb9b18e724ba04713b294fd24b81565fe4655e156da8ddcfab493ba9d65",
+      "match": true,
+      "bytes": 278481,
+      "dimensions": [
+        1728,
+        3618
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,4H1RYH8sy7XWXa0yK64nF3IWfw.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/4H1RYH8sy7XWXa0yK64nF3IWfw.png",
+      "astro_file": "/Salma-Riyad/framer-original/4H1RYH8sy7XWXa0yK64nF3IWfw.png",
+      "sha256_original_cdn": "096e541d750b78d4b0ff4237d5e21adf2d141ebe9050c736a9cfc3df654e579d",
+      "sha256_astro": "096e541d750b78d4b0ff4237d5e21adf2d141ebe9050c736a9cfc3df654e579d",
+      "match": true,
+      "bytes": 21985,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,6orwZX2KKTNnJe0faHevOIqFPE.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/6orwZX2KKTNnJe0faHevOIqFPE.png",
+      "astro_file": "/Salma-Riyad/framer-original/6orwZX2KKTNnJe0faHevOIqFPE.png",
+      "sha256_original_cdn": "d7ebde1e71862c412ea7182d2782c41137fb68625ac91638accbf36dea51bc72",
+      "sha256_astro": "d7ebde1e71862c412ea7182d2782c41137fb68625ac91638accbf36dea51bc72",
+      "match": true,
+      "bytes": 1150057,
+      "dimensions": [
+        2400,
+        3662
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,8XuWlIk1DgXYkxqTEsTGaO6tV0.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/8XuWlIk1DgXYkxqTEsTGaO6tV0.webp",
+      "astro_file": "/Salma-Riyad/framer-original/8XuWlIk1DgXYkxqTEsTGaO6tV0.webp",
+      "sha256_original_cdn": "be4e1141694e10296275467c80dca2ecfeccb77e80553735e249bff9c67c5f6b",
+      "sha256_astro": "be4e1141694e10296275467c80dca2ecfeccb77e80553735e249bff9c67c5f6b",
+      "match": true,
+      "bytes": 530833,
+      "dimensions": [
+        1728,
+        3878
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,CkrC9G7rCk1Lhaji117NjF2Vd7I.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/CkrC9G7rCk1Lhaji117NjF2Vd7I.png",
+      "astro_file": "/Salma-Riyad/framer-original/CkrC9G7rCk1Lhaji117NjF2Vd7I.png",
+      "sha256_original_cdn": "ebdf86bc6d4cf48e58b9dd9b0528fdcb264cc7e3dd520b75f9fc0fbc19c57cd3",
+      "sha256_astro": "ebdf86bc6d4cf48e58b9dd9b0528fdcb264cc7e3dd520b75f9fc0fbc19c57cd3",
+      "match": true,
+      "bytes": 77164,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,DEEwWBL0pr85H8sScVxcNGTPY.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/DEEwWBL0pr85H8sScVxcNGTPY.png",
+      "astro_file": "/Salma-Riyad/framer-original/DEEwWBL0pr85H8sScVxcNGTPY.png",
+      "sha256_original_cdn": "6bc8ddd33676f91a2174a2f4b795eee82090496d5bcedb5bc631821096e5a215",
+      "sha256_astro": "6bc8ddd33676f91a2174a2f4b795eee82090496d5bcedb5bc631821096e5a215",
+      "match": true,
+      "bytes": 27930,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,DYF88duNL4vcrBWwEufjgfKd6ak.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/DYF88duNL4vcrBWwEufjgfKd6ak.png",
+      "astro_file": "/Salma-Riyad/framer-original/DYF88duNL4vcrBWwEufjgfKd6ak.png",
+      "sha256_original_cdn": "d0d2ae034ad0e20eb80be3e41149a235edb37bd81b80433f48f5a886b814a7e6",
+      "sha256_astro": "d0d2ae034ad0e20eb80be3e41149a235edb37bd81b80433f48f5a886b814a7e6",
+      "match": true,
+      "bytes": 341399,
+      "dimensions": [
+        3600,
+        919
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,DZbwJmsEq2M3hau9mCvMa5SR4f8.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/DZbwJmsEq2M3hau9mCvMa5SR4f8.webp",
+      "astro_file": "/Salma-Riyad/framer-original/DZbwJmsEq2M3hau9mCvMa5SR4f8.webp",
+      "sha256_original_cdn": "2e322461df6959f49479ec4f15b59f8573a56e237e0eaf1e6fce6186c3e9edff",
+      "sha256_astro": "2e322461df6959f49479ec4f15b59f8573a56e237e0eaf1e6fce6186c3e9edff",
+      "match": true,
+      "bytes": 104246,
+      "dimensions": [
+        1728,
+        2804
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,FOxjSAacpWg65RfQ6QOegt5c.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/FOxjSAacpWg65RfQ6QOegt5c.png",
+      "astro_file": "/Salma-Riyad/framer-original/FOxjSAacpWg65RfQ6QOegt5c.png",
+      "sha256_original_cdn": "bd88e98634f3645b6f6c75b0d1182be240ee00b11e12a45f55d43faff7caea67",
+      "sha256_astro": "bd88e98634f3645b6f6c75b0d1182be240ee00b11e12a45f55d43faff7caea67",
+      "match": true,
+      "bytes": 43058,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,GH2WCH4u8ZjZY6z3Ev2zFxekg.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/GH2WCH4u8ZjZY6z3Ev2zFxekg.png",
+      "astro_file": "/Salma-Riyad/framer-original/GH2WCH4u8ZjZY6z3Ev2zFxekg.png",
+      "sha256_original_cdn": "dcd5519feb02b68d4dcfcf40b031bbafececdce43098b5ff98d44193f211f500",
+      "sha256_astro": "dcd5519feb02b68d4dcfcf40b031bbafececdce43098b5ff98d44193f211f500",
+      "match": true,
+      "bytes": 47429,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,ID68YU0faAe59JS6VYiEPJq4J84.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/ID68YU0faAe59JS6VYiEPJq4J84.png",
+      "astro_file": "/Salma-Riyad/framer-original/ID68YU0faAe59JS6VYiEPJq4J84.png",
+      "sha256_original_cdn": "7ab8c6f9cb58539790522924545dfdbe51f38d88c4cab0162dccd7c118fb7784",
+      "sha256_astro": "7ab8c6f9cb58539790522924545dfdbe51f38d88c4cab0162dccd7c118fb7784",
+      "match": true,
+      "bytes": 16812,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,KehLgKxvXMvWCitVEBZk7cOVD8.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/KehLgKxvXMvWCitVEBZk7cOVD8.webp",
+      "astro_file": "/Salma-Riyad/framer-original/KehLgKxvXMvWCitVEBZk7cOVD8.webp",
+      "sha256_original_cdn": "08013af32e751ba7b3a8e9816b6a15b496d5c55282b064ae853f36c16df31468",
+      "sha256_astro": "08013af32e751ba7b3a8e9816b6a15b496d5c55282b064ae853f36c16df31468",
+      "match": true,
+      "bytes": 660983,
+      "dimensions": [
+        3196,
+        4468
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,N59I5XxHkguHFuPggWQQNbCAMw.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/N59I5XxHkguHFuPggWQQNbCAMw.png",
+      "astro_file": "/Salma-Riyad/framer-original/N59I5XxHkguHFuPggWQQNbCAMw.png",
+      "sha256_original_cdn": "4c4fe7230f3f671df5ac94d67ae62c249f81a6a08363ef90fe45b7a5f2753843",
+      "sha256_astro": "4c4fe7230f3f671df5ac94d67ae62c249f81a6a08363ef90fe45b7a5f2753843",
+      "match": true,
+      "bytes": 38106,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,NVpTrZJ0nEeS69vR0vPMj52LQ.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/NVpTrZJ0nEeS69vR0vPMj52LQ.png",
+      "astro_file": "/Salma-Riyad/framer-original/NVpTrZJ0nEeS69vR0vPMj52LQ.png",
+      "sha256_original_cdn": "0ca3764e0128a9fc0c07b22be786edc4617f25d4214f2a93910fac648a7f00e1",
+      "sha256_astro": "0ca3764e0128a9fc0c07b22be786edc4617f25d4214f2a93910fac648a7f00e1",
+      "match": true,
+      "bytes": 45975,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,OQZ9ECBu4JeJcoOfzCKQ9O82co.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/OQZ9ECBu4JeJcoOfzCKQ9O82co.webp",
+      "astro_file": "/Salma-Riyad/framer-original/OQZ9ECBu4JeJcoOfzCKQ9O82co.webp",
+      "sha256_original_cdn": "1327ae304a69d5370e523beb05bbd81abb594d824947ec27cc25fb3671780c12",
+      "sha256_astro": "1327ae304a69d5370e523beb05bbd81abb594d824947ec27cc25fb3671780c12",
+      "match": true,
+      "bytes": 504298,
+      "dimensions": [
+        1728,
+        3466
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,OZh5totauqHP4iqxA8WFhZ2z6Jk.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/OZh5totauqHP4iqxA8WFhZ2z6Jk.png",
+      "astro_file": "/Salma-Riyad/framer-original/OZh5totauqHP4iqxA8WFhZ2z6Jk.png",
+      "sha256_original_cdn": "a016eec09a273ff4a6135c6fdfdb206a189752c45c2edfb21459ac60d85b4f0f",
+      "sha256_astro": "a016eec09a273ff4a6135c6fdfdb206a189752c45c2edfb21459ac60d85b4f0f",
+      "match": true,
+      "bytes": 44500,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "https://framerusercontent.com/assets/P20B9ScgaUoOysTTbht8tKki7s.mp4",
+      "framer_cdn_source": "https://framerusercontent.com/assets/P20B9ScgaUoOysTTbht8tKki7s.mp4",
+      "astro_file": "/Salma-Riyad/framer-original/P20B9ScgaUoOysTTbht8tKki7s.mp4",
+      "sha256_original_cdn": "c2d795204b085a2da3ef5857f723417f47cd0b4a38277b1b06f8dbf6369baf5a",
+      "sha256_astro": "c2d795204b085a2da3ef5857f723417f47cd0b4a38277b1b06f8dbf6369baf5a",
+      "match": true,
+      "bytes": 13805712,
+      "dimensions": null,
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,Pkjc0fYUiZAJoecXHa76CWhDIM.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/Pkjc0fYUiZAJoecXHa76CWhDIM.webp",
+      "astro_file": "/Salma-Riyad/framer-original/Pkjc0fYUiZAJoecXHa76CWhDIM.webp",
+      "sha256_original_cdn": "d9111b0cd65f7a991a5f95ea7c16371410e17c28e7c1c1eb05d5d4a1debb3277",
+      "sha256_astro": "d9111b0cd65f7a991a5f95ea7c16371410e17c28e7c1c1eb05d5d4a1debb3277",
+      "match": true,
+      "bytes": 234822,
+      "dimensions": [
+        1728,
+        3466
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,Q56tZrxAPDc1rYr0auISjPahc8.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/Q56tZrxAPDc1rYr0auISjPahc8.png",
+      "astro_file": "/Salma-Riyad/framer-original/Q56tZrxAPDc1rYr0auISjPahc8.png",
+      "sha256_original_cdn": "bda1d8ace6b7fb2d3e5d376f84162683b74e2b4d20eb56ac7415c32b034de5d7",
+      "sha256_astro": "bda1d8ace6b7fb2d3e5d376f84162683b74e2b4d20eb56ac7415c32b034de5d7",
+      "match": true,
+      "bytes": 1464413,
+      "dimensions": [
+        3840,
+        4360
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,QE7th1ykXI63qa3M3K40XVXp64.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/QE7th1ykXI63qa3M3K40XVXp64.png",
+      "astro_file": "/Salma-Riyad/framer-original/QE7th1ykXI63qa3M3K40XVXp64.png",
+      "sha256_original_cdn": "c4370c3cc45a57d82b064eb6db88c7c9ad6e70826c47d109509e5652f8f83433",
+      "sha256_astro": "c4370c3cc45a57d82b064eb6db88c7c9ad6e70826c47d109509e5652f8f83433",
+      "match": true,
+      "bytes": 101734,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,QnnaI7LXBRKx6Feo0YA14AuWU.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/QnnaI7LXBRKx6Feo0YA14AuWU.png",
+      "astro_file": "/Salma-Riyad/framer-original/QnnaI7LXBRKx6Feo0YA14AuWU.png",
+      "sha256_original_cdn": "de1d16f6726ad0817f49593a739a35a967020e623f6f9f8add76a20ed3e800aa",
+      "sha256_astro": "de1d16f6726ad0817f49593a739a35a967020e623f6f9f8add76a20ed3e800aa",
+      "match": true,
+      "bytes": 550449,
+      "dimensions": [
+        3840,
+        2212
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,RMuatHieeaARJ5JgnDrgoqxOlVg.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/RMuatHieeaARJ5JgnDrgoqxOlVg.png",
+      "astro_file": "/Salma-Riyad/framer-original/RMuatHieeaARJ5JgnDrgoqxOlVg.png",
+      "sha256_original_cdn": "9c1d90eaabfd81a6fc379dea0069e73d15665d9de87a422a83534e229da1fdbc",
+      "sha256_astro": "9c1d90eaabfd81a6fc379dea0069e73d15665d9de87a422a83534e229da1fdbc",
+      "match": true,
+      "bytes": 223918,
+      "dimensions": [
+        2400,
+        2214
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4",
+      "framer_cdn_source": "https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4",
+      "astro_file": "/Salma-Riyad/framer-original/RueQy6p4NdxuST2kTZVBuRFf018.mp4",
+      "sha256_original_cdn": "d2d1a336d2a798e59e8fe59d47cfeaa501be1ff3a3928f417cbf296491deab63",
+      "sha256_astro": "d2d1a336d2a798e59e8fe59d47cfeaa501be1ff3a3928f417cbf296491deab63",
+      "match": true,
+      "bytes": 11272397,
+      "dimensions": null,
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,S1CdpYNmcfn04lcpecIJn2gdbUs.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/S1CdpYNmcfn04lcpecIJn2gdbUs.png",
+      "astro_file": "/Salma-Riyad/framer-original/S1CdpYNmcfn04lcpecIJn2gdbUs.png",
+      "sha256_original_cdn": "bdbb2f5bd8df512d6becd900f84449ffd2b8a54a1bad4a034ed73a6fbe6f7ccd",
+      "sha256_astro": "bdbb2f5bd8df512d6becd900f84449ffd2b8a54a1bad4a034ed73a6fbe6f7ccd",
+      "match": true,
+      "bytes": 51262,
+      "dimensions": [
+        3600,
+        399
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,SPvd9YPEsUtvHJaIy1EsyYL6GGA.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/SPvd9YPEsUtvHJaIy1EsyYL6GGA.png",
+      "astro_file": "/Salma-Riyad/framer-original/SPvd9YPEsUtvHJaIy1EsyYL6GGA.png",
+      "sha256_original_cdn": "3a992354fec3248c4ff3f89b941f4c9373519ff62ab1c748e7c89f6af1954136",
+      "sha256_astro": "3a992354fec3248c4ff3f89b941f4c9373519ff62ab1c748e7c89f6af1954136",
+      "match": true,
+      "bytes": 5118591,
+      "dimensions": [
+        6576,
+        6864
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,VwhInK6wmfMDhjZP5mPrxbeRT1o.mp4",
+      "framer_cdn_source": "https://framerusercontent.com/assets/VwhInK6wmfMDhjZP5mPrxbeRT1o.mp4",
+      "astro_file": "/Salma-Riyad/framer-original/VwhInK6wmfMDhjZP5mPrxbeRT1o.mp4",
+      "sha256_original_cdn": "d3634b7e06f9b4a571161e5416dbdf66be059b0f2aa696a8556dd7287c65198b",
+      "sha256_astro": "d3634b7e06f9b4a571161e5416dbdf66be059b0f2aa696a8556dd7287c65198b",
+      "match": true,
+      "bytes": 9368518,
+      "dimensions": null,
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,WR5kdMIQALb9LhTVmoojk8dp3uI.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/WR5kdMIQALb9LhTVmoojk8dp3uI.png",
+      "astro_file": "/Salma-Riyad/framer-original/WR5kdMIQALb9LhTVmoojk8dp3uI.png",
+      "sha256_original_cdn": "79eef0f7cdba3bcbb358d3a058a44fcaeca0cd2a67ee87a0dcf16bf1b1dbd665",
+      "sha256_astro": "79eef0f7cdba3bcbb358d3a058a44fcaeca0cd2a67ee87a0dcf16bf1b1dbd665",
+      "match": true,
+      "bytes": 35491,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,WoMSteEu7QKNPMbcWVBy5kijBZc.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/WoMSteEu7QKNPMbcWVBy5kijBZc.webp",
+      "astro_file": "/Salma-Riyad/framer-original/WoMSteEu7QKNPMbcWVBy5kijBZc.webp",
+      "sha256_original_cdn": "ae2b7115670bd2adc57d9b055657af2eadff03d0f6ff51c6be380098a0cb7b8c",
+      "sha256_astro": "ae2b7115670bd2adc57d9b055657af2eadff03d0f6ff51c6be380098a0cb7b8c",
+      "match": true,
+      "bytes": 551608,
+      "dimensions": [
+        1728,
+        4653
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,XDlXHjYC79pO0vZlpnBu883QiU.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/XDlXHjYC79pO0vZlpnBu883QiU.png",
+      "astro_file": "/Salma-Riyad/framer-original/XDlXHjYC79pO0vZlpnBu883QiU.png",
+      "sha256_original_cdn": "479812a34a44b6a44e89ce5ba93f53a146177c50bcc8ed08e45cf06464ba1d8a",
+      "sha256_astro": "479812a34a44b6a44e89ce5ba93f53a146177c50bcc8ed08e45cf06464ba1d8a",
+      "match": true,
+      "bytes": 20362,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,YQRoPKl9RuJUGnnGeJOaNheiA8.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/YQRoPKl9RuJUGnnGeJOaNheiA8.webp",
+      "astro_file": "/Salma-Riyad/framer-original/YQRoPKl9RuJUGnnGeJOaNheiA8.webp",
+      "sha256_original_cdn": "8b69a923fe4cda8cb7186a664a27a481fac095f35833630b92033575941e8e85",
+      "sha256_astro": "8b69a923fe4cda8cb7186a664a27a481fac095f35833630b92033575941e8e85",
+      "match": true,
+      "bytes": 264019,
+      "dimensions": [
+        1728,
+        4182
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,YeZAjKxJcU2Ap5tItEdNvnOhwE.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/YeZAjKxJcU2Ap5tItEdNvnOhwE.png",
+      "astro_file": "/Salma-Riyad/framer-original/YeZAjKxJcU2Ap5tItEdNvnOhwE.png",
+      "sha256_original_cdn": "191c34783e75fd0216efd7cb6de65767a300bdbefb8648619828cd7f75cfe0e0",
+      "sha256_astro": "191c34783e75fd0216efd7cb6de65767a300bdbefb8648619828cd7f75cfe0e0",
+      "match": true,
+      "bytes": 8627556,
+      "dimensions": null,
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,a4PcIpXSrUV34lY7fPkxjzzy3dA.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/a4PcIpXSrUV34lY7fPkxjzzy3dA.png",
+      "astro_file": "/Salma-Riyad/framer-original/a4PcIpXSrUV34lY7fPkxjzzy3dA.png",
+      "sha256_original_cdn": "1ad77d3cc36bd3d260b29a639a3c9f779228da4ee0b8ca3afca87a9ac0563e3d",
+      "sha256_astro": "1ad77d3cc36bd3d260b29a639a3c9f779228da4ee0b8ca3afca87a9ac0563e3d",
+      "match": true,
+      "bytes": 54966,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,a9MOKdGPuBRRkC3xCC7yByVmcw.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/a9MOKdGPuBRRkC3xCC7yByVmcw.png",
+      "astro_file": "/Salma-Riyad/framer-original/a9MOKdGPuBRRkC3xCC7yByVmcw.png",
+      "sha256_original_cdn": "cd7e1464f19f4f4e3c84c44f1014efc2e40c989fad3dc48b1c7605a9b42dbe33",
+      "sha256_astro": "cd7e1464f19f4f4e3c84c44f1014efc2e40c989fad3dc48b1c7605a9b42dbe33",
+      "match": true,
+      "bytes": 21798,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,aRH5leNZILBBstqdluYIOVSqzA.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/aRH5leNZILBBstqdluYIOVSqzA.png",
+      "astro_file": "/Salma-Riyad/framer-original/aRH5leNZILBBstqdluYIOVSqzA.png",
+      "sha256_original_cdn": "08f3fe485f3468b2e8b1ce91121168e6c5f63e4c68ed72fed2f057757127c961",
+      "sha256_astro": "08f3fe485f3468b2e8b1ce91121168e6c5f63e4c68ed72fed2f057757127c961",
+      "match": true,
+      "bytes": 101794,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,abGL1GVh9bmiTFFscF0Yg92U1I.mp4",
+      "framer_cdn_source": "https://framerusercontent.com/assets/abGL1GVh9bmiTFFscF0Yg92U1I.mp4",
+      "astro_file": "/Salma-Riyad/framer-original/abGL1GVh9bmiTFFscF0Yg92U1I.mp4",
+      "sha256_original_cdn": "889b16a8725ee1b860dbe7099c7eab06c8794b447d5e3ee64c339349cb7dcfa8",
+      "sha256_astro": "889b16a8725ee1b860dbe7099c7eab06c8794b447d5e3ee64c339349cb7dcfa8",
+      "match": true,
+      "bytes": 938277,
+      "dimensions": null,
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,bFFhpeIKkriVahyWbBLUxOm0qM.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/bFFhpeIKkriVahyWbBLUxOm0qM.png",
+      "astro_file": "/Salma-Riyad/framer-original/bFFhpeIKkriVahyWbBLUxOm0qM.png",
+      "sha256_original_cdn": "7f01356d8416ce0dbd64987b56a9039855f24e0ef8a52ee1fbf9cf7c09610034",
+      "sha256_astro": "7f01356d8416ce0dbd64987b56a9039855f24e0ef8a52ee1fbf9cf7c09610034",
+      "match": true,
+      "bytes": 271781,
+      "dimensions": [
+        1949,
+        2400
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,bP636ZEWBPMK9iIqJkUY0ethvw.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/bP636ZEWBPMK9iIqJkUY0ethvw.png",
+      "astro_file": "/Salma-Riyad/framer-original/bP636ZEWBPMK9iIqJkUY0ethvw.png",
+      "sha256_original_cdn": "866e82a80b7d1bf8312c6637ccb7bc0d931dc8802afd6a4d4bc8f4021edda0da",
+      "sha256_astro": "866e82a80b7d1bf8312c6637ccb7bc0d931dc8802afd6a4d4bc8f4021edda0da",
+      "match": true,
+      "bytes": 30749,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,cGqpqWISGmkRl15rNmiHCpUpFHU.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/cGqpqWISGmkRl15rNmiHCpUpFHU.webp",
+      "astro_file": "/Salma-Riyad/framer-original/cGqpqWISGmkRl15rNmiHCpUpFHU.webp",
+      "sha256_original_cdn": "248a032d861451965e7b7f7bc92d8cc244576f6647ab99212c6153a13b93f705",
+      "sha256_astro": "248a032d861451965e7b7f7bc92d8cc244576f6647ab99212c6153a13b93f705",
+      "match": true,
+      "bytes": 134194,
+      "dimensions": [
+        1728,
+        2821
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,dQE03vCMtPuAugTqKUVkAgg3KM.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/dQE03vCMtPuAugTqKUVkAgg3KM.webp",
+      "astro_file": "/Salma-Riyad/framer-original/dQE03vCMtPuAugTqKUVkAgg3KM.webp",
+      "sha256_original_cdn": "307ca30177047fd21467861e278e8d898bd159caf10a83f812cc08db9df3b05f",
+      "sha256_astro": "307ca30177047fd21467861e278e8d898bd159caf10a83f812cc08db9df3b05f",
+      "match": true,
+      "bytes": 351232,
+      "dimensions": [
+        1728,
+        4329
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,eQO0XO7EEhorl6AfQicBrjbkfk.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/eQO0XO7EEhorl6AfQicBrjbkfk.webp",
+      "astro_file": "/Salma-Riyad/framer-original/eQO0XO7EEhorl6AfQicBrjbkfk.webp",
+      "sha256_original_cdn": "846e6dafe3711b6ca6f8151f4f16bf48375e70986474e2058c62e1bcb65d03ce",
+      "sha256_astro": "846e6dafe3711b6ca6f8151f4f16bf48375e70986474e2058c62e1bcb65d03ce",
+      "match": true,
+      "bytes": 411023,
+      "dimensions": [
+        1728,
+        3277
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,eSyoOai0H5TDOaVGeRTBYuY6gs.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/eSyoOai0H5TDOaVGeRTBYuY6gs.webp",
+      "astro_file": "/Salma-Riyad/framer-original/eSyoOai0H5TDOaVGeRTBYuY6gs.webp",
+      "sha256_original_cdn": "d6c6e93a9caf9bdc13f827163784cb87fb2c97c87ab61ce851d2dee7d3434472",
+      "sha256_astro": "d6c6e93a9caf9bdc13f827163784cb87fb2c97c87ab61ce851d2dee7d3434472",
+      "match": true,
+      "bytes": 547425,
+      "dimensions": [
+        1728,
+        3724
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,gvVtzskHlEcTS0LYbRhWHMSgChU.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/gvVtzskHlEcTS0LYbRhWHMSgChU.png",
+      "astro_file": "/Salma-Riyad/framer-original/gvVtzskHlEcTS0LYbRhWHMSgChU.png",
+      "sha256_original_cdn": "8e34f0ceba3fd032965a1374b2e8bcdb3615ade375e04dbe1a3f7451b3975268",
+      "sha256_astro": "8e34f0ceba3fd032965a1374b2e8bcdb3615ade375e04dbe1a3f7451b3975268",
+      "match": true,
+      "bytes": 22559,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,hIiJJZurNLhbHpnjljkwNmO6t4.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/hIiJJZurNLhbHpnjljkwNmO6t4.png",
+      "astro_file": "/Salma-Riyad/framer-original/hIiJJZurNLhbHpnjljkwNmO6t4.png",
+      "sha256_original_cdn": "ade0088469dd648b1683f394b44baac998e559cccabccb09e1fdf3bb1d7eb463",
+      "sha256_astro": "ade0088469dd648b1683f394b44baac998e559cccabccb09e1fdf3bb1d7eb463",
+      "match": true,
+      "bytes": 26458,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,hUAUKVxMvnakUutJrzb53uoyd4.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/hUAUKVxMvnakUutJrzb53uoyd4.png",
+      "astro_file": "/Salma-Riyad/framer-original/hUAUKVxMvnakUutJrzb53uoyd4.png",
+      "sha256_original_cdn": "1deead537a91a28730add4b3a4ea5f62017db66a407d232d794e73d375bd3b2a",
+      "sha256_astro": "1deead537a91a28730add4b3a4ea5f62017db66a407d232d794e73d375bd3b2a",
+      "match": true,
+      "bytes": 40459,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,jdazkD196ycYBGTncyIkR5urBzk.gif",
+      "framer_cdn_source": "https://framerusercontent.com/images/jdazkD196ycYBGTncyIkR5urBzk.gif",
+      "astro_file": "/Salma-Riyad/framer-original/jdazkD196ycYBGTncyIkR5urBzk.gif",
+      "sha256_original_cdn": "df30c06e7f59d874d2608d081f06cdbed4d9a1daaf44609a898ddb3ef8036636",
+      "sha256_astro": "df30c06e7f59d874d2608d081f06cdbed4d9a1daaf44609a898ddb3ef8036636",
+      "match": true,
+      "bytes": 43454016,
+      "dimensions": [
+        1080,
+        608
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,kZQOHVZg7e6xSYijqu9by0uRpM.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/kZQOHVZg7e6xSYijqu9by0uRpM.png",
+      "astro_file": "/Salma-Riyad/framer-original/kZQOHVZg7e6xSYijqu9by0uRpM.png",
+      "sha256_original_cdn": "b35254939d88ff72a98174feaf0f3cb7af90ced4b0c682613e13108db4b12820",
+      "sha256_astro": "b35254939d88ff72a98174feaf0f3cb7af90ced4b0c682613e13108db4b12820",
+      "match": true,
+      "bytes": 28327,
+      "dimensions": [
+        1894,
+        934
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,lKQuf0PiJcygEUoYICW51t6L52Y.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/lKQuf0PiJcygEUoYICW51t6L52Y.png",
+      "astro_file": "/Salma-Riyad/framer-original/lKQuf0PiJcygEUoYICW51t6L52Y.png",
+      "sha256_original_cdn": "218660ca965eb44dd29b1a50288295dd4dd0c9038a2f37a5dd66e0e717353c04",
+      "sha256_astro": "218660ca965eb44dd29b1a50288295dd4dd0c9038a2f37a5dd66e0e717353c04",
+      "match": true,
+      "bytes": 48119,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,lYBYEXErHevsDFbmHJR2AAHMMAw.gif",
+      "framer_cdn_source": "https://framerusercontent.com/images/lYBYEXErHevsDFbmHJR2AAHMMAw.gif",
+      "astro_file": "/Salma-Riyad/framer-original/lYBYEXErHevsDFbmHJR2AAHMMAw.gif",
+      "sha256_original_cdn": "d77cac6a2d38c785e24e3694f68d21172532fff4a974c9ba2296038af6c2628f",
+      "sha256_astro": "d77cac6a2d38c785e24e3694f68d21172532fff4a974c9ba2296038af6c2628f",
+      "match": true,
+      "bytes": 2178871,
+      "dimensions": [
+        1080,
+        608
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,n8PQKNUPWeDPJl7wPHTOskCTLw.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/n8PQKNUPWeDPJl7wPHTOskCTLw.webp",
+      "astro_file": "/Salma-Riyad/framer-original/n8PQKNUPWeDPJl7wPHTOskCTLw.webp",
+      "sha256_original_cdn": "4833f64913721d6edc3830a10feb5be773aa65e4673b0769ea0133d05bd1d790",
+      "sha256_astro": "4833f64913721d6edc3830a10feb5be773aa65e4673b0769ea0133d05bd1d790",
+      "match": true,
+      "bytes": 87268,
+      "dimensions": [
+        1728,
+        1117
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,nArXieTNND5emTYY0f0HAhQlqs.gif",
+      "framer_cdn_source": "https://framerusercontent.com/images/nArXieTNND5emTYY0f0HAhQlqs.gif",
+      "astro_file": "/Salma-Riyad/framer-original/nArXieTNND5emTYY0f0HAhQlqs.gif",
+      "sha256_original_cdn": "eee4b157e2d72dae9953877bcb150104658c5b004c387b9ac3f319ab80366102",
+      "sha256_astro": "eee4b157e2d72dae9953877bcb150104658c5b004c387b9ac3f319ab80366102",
+      "match": true,
+      "bytes": 3554134,
+      "dimensions": [
+        1080,
+        608
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,oIAuifVzszpVHkkOmM6gEQqkg.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/oIAuifVzszpVHkkOmM6gEQqkg.png",
+      "astro_file": "/Salma-Riyad/framer-original/oIAuifVzszpVHkkOmM6gEQqkg.png",
+      "sha256_original_cdn": "38dcc8c3a4128661d14dd3650849c1acd9c837799cf6d80f6a4eb8a01ae1e17f",
+      "sha256_astro": "38dcc8c3a4128661d14dd3650849c1acd9c837799cf6d80f6a4eb8a01ae1e17f",
+      "match": true,
+      "bytes": 771424,
+      "dimensions": [
+        2800,
+        1174
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,pMpI4p71vTinfxBZiPQHNE5WLc.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/pMpI4p71vTinfxBZiPQHNE5WLc.png",
+      "astro_file": "/Salma-Riyad/framer-original/pMpI4p71vTinfxBZiPQHNE5WLc.png",
+      "sha256_original_cdn": "8edd5300f9de019dbcadbc2cce6d03e0ec6d1c2a86fcd45ace32feafd544eb51",
+      "sha256_astro": "8edd5300f9de019dbcadbc2cce6d03e0ec6d1c2a86fcd45ace32feafd544eb51",
+      "match": true,
+      "bytes": 54639,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,pj4V2VxLnoaXvKnNfzSQ0qKMrDs.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/pj4V2VxLnoaXvKnNfzSQ0qKMrDs.png",
+      "astro_file": "/Salma-Riyad/framer-original/pj4V2VxLnoaXvKnNfzSQ0qKMrDs.png",
+      "sha256_original_cdn": "fe6fb1cc72cf6a5d5cf5e672079feb7448bc54a123db8cf74953ddceb14bb792",
+      "sha256_astro": "fe6fb1cc72cf6a5d5cf5e672079feb7448bc54a123db8cf74953ddceb14bb792",
+      "match": true,
+      "bytes": 2384931,
+      "dimensions": [
+        7448,
+        5584
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,qjYZ04BM1q49erDbgdO9Wp9uk.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/qjYZ04BM1q49erDbgdO9Wp9uk.png",
+      "astro_file": "/Salma-Riyad/framer-original/qjYZ04BM1q49erDbgdO9Wp9uk.png",
+      "sha256_original_cdn": "1027120ca567841875bc5f588d0ea7ca8d156fc2fdff8ac47d05057dcb7f7959",
+      "sha256_astro": "1027120ca567841875bc5f588d0ea7ca8d156fc2fdff8ac47d05057dcb7f7959",
+      "match": true,
+      "bytes": 153439,
+      "dimensions": [
+        2563,
+        2800
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,sQObCnhTqckPhtVEeRtcY36vdY.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/sQObCnhTqckPhtVEeRtcY36vdY.png",
+      "astro_file": "/Salma-Riyad/framer-original/sQObCnhTqckPhtVEeRtcY36vdY.png",
+      "sha256_original_cdn": "1583671c9f6423ccc534c163c67be0006688d602e38ecc1ca81fa71694d8f96d",
+      "sha256_astro": "1583671c9f6423ccc534c163c67be0006688d602e38ecc1ca81fa71694d8f96d",
+      "match": true,
+      "bytes": 179593,
+      "dimensions": [
+        2685,
+        935
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,soFXKck1rywkfPB0Dg3Rs7sBgo.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/soFXKck1rywkfPB0Dg3Rs7sBgo.webp",
+      "astro_file": "/Salma-Riyad/framer-original/soFXKck1rywkfPB0Dg3Rs7sBgo.webp",
+      "sha256_original_cdn": "fcdd0eb8181685788163cfc3372a43994bda8008215b26601529a87488dcf556",
+      "sha256_astro": "fcdd0eb8181685788163cfc3372a43994bda8008215b26601529a87488dcf556",
+      "match": true,
+      "bytes": 216096,
+      "dimensions": [
+        1728,
+        3466
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,vLLALTY8S9KEG4C3IpU4UUKqE4Q.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/vLLALTY8S9KEG4C3IpU4UUKqE4Q.webp",
+      "astro_file": "/Salma-Riyad/framer-original/vLLALTY8S9KEG4C3IpU4UUKqE4Q.webp",
+      "sha256_original_cdn": "48548c47cf4706599aeacd952ea755f6cb0b15f29a68ddbbf7a54b600c8796b7",
+      "sha256_astro": "48548c47cf4706599aeacd952ea755f6cb0b15f29a68ddbbf7a54b600c8796b7",
+      "match": true,
+      "bytes": 412887,
+      "dimensions": [
+        1728,
+        3277
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+      "framer_cdn_source": "https://framerusercontent.com/assets/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+      "astro_file": "/Salma-Riyad/framer-original/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+      "sha256_original_cdn": "b592fb6f427f5bd18c6fe2f6e14223be2d538f1ffe2b8e21c1bb117fcab6e5e9",
+      "sha256_astro": "b592fb6f427f5bd18c6fe2f6e14223be2d538f1ffe2b8e21c1bb117fcab6e5e9",
+      "match": true,
+      "bytes": 10181358,
+      "dimensions": null,
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,xM6tbYKwYgdK7zduaHP0v3pOm8.mp4",
+      "framer_cdn_source": "https://framerusercontent.com/assets/xM6tbYKwYgdK7zduaHP0v3pOm8.mp4",
+      "astro_file": "/Salma-Riyad/framer-original/xM6tbYKwYgdK7zduaHP0v3pOm8.mp4",
+      "sha256_original_cdn": "b17897535925b8407b00009ca7b54d996f1e08d92dba648ce87687354e77718d",
+      "sha256_astro": "b17897535925b8407b00009ca7b54d996f1e08d92dba648ce87687354e77718d",
+      "match": true,
+      "bytes": 357288,
+      "dimensions": null,
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,xn79T6Iu5vdQTnjAb8LTxbMGow.webp",
+      "framer_cdn_source": "https://framerusercontent.com/images/xn79T6Iu5vdQTnjAb8LTxbMGow.webp",
+      "astro_file": "/Salma-Riyad/framer-original/xn79T6Iu5vdQTnjAb8LTxbMGow.webp",
+      "sha256_original_cdn": "dbd36995e75c34543a68dd16886ff1c43e9649d8564c1b5d46d9eddc74db2c5e",
+      "sha256_astro": "dbd36995e75c34543a68dd16886ff1c43e9649d8564c1b5d46d9eddc74db2c5e",
+      "match": true,
+      "bytes": 528444,
+      "dimensions": [
+        1728,
+        3878
+      ],
+      "video_probe": null
+    },
+    {
+      "framer_editor_reference": "data:framer/asset-reference,yGDiCBwckBZok1YuFBrE91jr9I.png",
+      "framer_cdn_source": "https://framerusercontent.com/images/yGDiCBwckBZok1YuFBrE91jr9I.png",
+      "astro_file": "/Salma-Riyad/framer-original/yGDiCBwckBZok1YuFBrE91jr9I.png",
+      "sha256_original_cdn": "5419bf3efb8eafc2d8b2afb8657187f1f3abdf86d4ebabf9354bf400b37542c8",
+      "sha256_astro": "5419bf3efb8eafc2d8b2afb8657187f1f3abdf86d4ebabf9354bf400b37542c8",
+      "match": true,
+      "bytes": 37022,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "video_probe": null
+    }
+  ],
+  "blocked": [],
+  "total": 65,
+  "matched": 65
+}

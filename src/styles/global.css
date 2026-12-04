@@ -416,3 +416,15 @@ font-family:var(--type-mono-fallback)}
  .framer-desktop-only{display:none}
  .framer-phone-only{display:initial}
 }
+
+/* Home work section mirrors Framer "home-work-inner": 44px item gap,
+   Project row 58px vertical padding, Project information 16px stack gap. */
+#work .section-heading{margin-bottom:44px}
+#work .project{padding:58px 0;border-top:0;border-bottom:1px solid var(--line)}
+#work .project-copy{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:18px 0}
+#work .project-copy>*{margin-top:0;margin-bottom:0}
+#work .project .text-link{padding:0;border:0}
+#work .project{column-gap:56px}
+@media(max-width:1199px){
+ #work .project{grid-template-columns:1fr;gap:28px;padding:58px 0}
+}

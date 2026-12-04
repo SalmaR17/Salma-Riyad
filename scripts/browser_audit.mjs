@@ -13,10 +13,10 @@ const gate=await browser.newPage({viewport:{width:1440,height:900}});
 let published=false;
 for(let attempt=0;attempt<48;attempt++){
   try {
-    await gate.goto('https://salmar17.github.io/Salma-Riyad/contact/?exactAudit='+Date.now()+'-'+attempt,{waitUntil:'domcontentloaded',timeout:25000});
-    const font=await gate.locator('.contact-page-content h1').evaluate(el=>getComputedStyle(el).fontSize);
-    if(font==='100px'){published=true;console.log('PUBLISHED STYLE CHECK',font,'attempt',attempt+1);break;}
-    console.log('WAITING FOR CORRECTED DEPLOYMENT',font,'attempt',attempt+1);
+    await gate.goto('https://salmar17.github.io/Salma-Riyad/work/invos-store/?exactAudit='+Date.now()+'-'+attempt,{waitUntil:'domcontentloaded',timeout:25000});
+    const actual=await gate.evaluate(()=>({margin:getComputedStyle(document.querySelector('.case-store .page-hero .back')).marginBottom,svgCount:document.querySelectorAll('.case-footer .framer-social-icon svg use').length}));
+    if(actual.margin==='74px'&&actual.svgCount===3){published=true;console.log('PUBLISHED CORRECTED PORT',JSON.stringify(actual),'attempt',attempt+1);break;}
+    console.log('WAITING FOR CORRECTED DEPLOYMENT',JSON.stringify(actual),'attempt',attempt+1);
   } catch(e){console.log('WAITING FOR DEPLOYMENT',String(e).slice(0,200));}
   await new Promise(resolve=>setTimeout(resolve,5000));
 }

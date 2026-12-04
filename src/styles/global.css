@@ -490,7 +490,7 @@ font-family:var(--type-mono-fallback)}
 .about-page-copy p,.about-page-copy .text-link{font-family:Geist}
 
 /* 2026-12-04 exact comparison follow-up: Framer computed values at 900px and 390px.
-   Configurator only; leave matching desktop typography and all assets untouched. */
+   Configurator headings plus shared mobile nav; keep matching desktop styles and assets. */
 @media (max-width:1199px) {
   .case-config .case-row h2 {
     font-size:36px;
@@ -504,7 +504,7 @@ font-family:var(--type-mono-fallback)}
   }
 }
 @media (max-width:700px) {
-  .case-config .nav-links a {
+  .nav-links a {
     font-size:14px;
     line-height:21px;
   }

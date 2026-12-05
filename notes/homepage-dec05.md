@@ -59,3 +59,38 @@ The live Framer Introduction rule sets its responsive horizontal padding to 22 p
 Verification: six Astro routes built. The phone candidate matched the complete settled Framer Range rectangle and computed font size. Browser regression checks compared inset with the rule enabled and disabled at 320, 390, 700, 701, 820, 1199, 1200 and 1440 px, plus the 390 px light draft. Only the dark homepage at widths up to 700 px changed in these checks. The unmodified homepage motion test passed on the build with four visible phrases, zero consecutive blank samples and 17 nonblack canvas samples. No production deployment.
 
 Restart: compare idle, pointer entry over hero text, displacement, exit and return on both live desktop homepages. Run identical normalized pointer paths sequentially, record the actual event and capture timestamps, and distinguish ambient changes from cursor response using an idle control. High-cadence headline pixel verification, remaining performance checks and Salma's homepage review are still open.
+
+## Desktop pointer response and hero canvas origin · December 5
+
+Compared the published Framer and Pages homepages in separate Chromium 143 sessions, 1440 × 1100, DPR 1. Each received the same nine trusted mouse coordinates relative to its canvas. The sweep started over the heading, crossed the graphic and ended below the actual canvas. An idle observation preceded each sweep. Instrumented the existing 2D context to count ordinary and magnified dots in each draw. Ambient dot counts varied during idle on both sites, with zero magnified dots. Magnification began while the pointer was over the heading, then faded to zero after exit on both.
+
+| Live desktop observation | Framer | Published Pages |
+|---|---:|---:|
+| Draws observed during idle / sweep / after exit | 14 / 14 / 12 | 20 / 23 / 18 |
+| First draw with enlarged dots after entry | 5 ms | 2 ms |
+| Last enlarged / first ordinary-only draw after exit | 766 / 969 ms | 1053 / 1185 ms |
+| Observed median time between canvas draws | 109 ms | 48 ms |
+
+These are instrumented software-rendered samples. The actual entry-to-exit durations were 1795 and 1145 ms despite the same requested delays. The recorded drawing times verify input and fading, not production frame rate or exact return-time parity. A separate clock-controlled Pages idle/active pair had identical downsampled canvas pixels at all three pre-response samples and visible divergence 16 ms after entry. Its attempted exit landed inside the last canvas row, and Framer did not initialize reliably with its clock paused. Excluded those trials from return-time comparisons.
+
+### Corrected canvas origin on QA
+
+The Framer homepage places navigation and introduction inside the same hero, with its dot canvas covering both. Published Pages puts the navigation outside the hero, offsetting the canvas and its input coordinates. The QA homepage now renders the existing navigation inside its hero. Other routes still use their layout navigation.
+
+| Viewport width | Original QA top / height | Corrected QA top / height | Live Framer top / height |
+|---|---:|---:|---:|
+| 1440 px | 80.5 / 819 px | 0 / 899 px | 0 / 897 px |
+| 820 px | 70.5 / 647 px | 0 / 717 px | 0 / 688 px |
+| 390 px | 70.5 / 676 px | 0 / 747 px | 0 / 754 px |
+
+Verified the canvas origin and width at all three sizes. The heading and Work link retained their previous bounding rectangles on the QA build. The Work link passed hit testing at each size and every built page contains exactly one main navigation. Six Astro routes built. The existing motion test passed with six distinct visible phrases, one isolated blank sample, and 19 nonblack canvas samples on the 1440 × 899 candidate canvas. The remaining height differences imply a smaller residual coordinate mismatch. No guessed heights or animation constants were applied.
+
+Repeated the nine-event mouse sweep on the corrected build. Magnified dots appeared on the first observed affected draw 4 ms after entry, peaked at 1509 dots, then reached zero 1237 ms after exit. All nine events were trusted. Local draw timing is diagnostic.
+
+### Decision needed from Salma on the pointer reference
+
+Read the current Framer editor desktop instance UAAAYKgMO and the published homepage module linked by salmariyad.framer.ai. The same instance ID has different settings. The editor matches the master handoff and repository for push distance / radius / falloff (126 / 145 / 100), glow off, magnification radius 125 and density 0.42. Production Framer uses 24 / 120 / 80, glow on, magnification radius 47 and density 0.71. The editor instance also confirms its top-left canvas origin. No editor or publication changes were made. The canvas origin correction is common to both sources.
+
+Pause pointer tuning until Salma chooses the editor or published behavior as the motion reference. Recommendation: retain the editor values documented in the handoff. Live reference: https://salmariyad.framer.ai. Editor: https://framer.com/projects/BzB8TamqMpqjH6sFXgsS. Published module: https://framerusercontent.com/sites/26ikU6gpoVvYVdNANN3VdU/V4GKwy03xBgTip0ZkkOqBxUXAL_qgklhaUXvRkMHPU0.DFZVecoG.mjs.
+
+Independent restart: compare rotating-line glyph visibility on both homepages against the December 4 reference, using identical transition-phase samples and a narrow screenshot crop. Distinguish deterministic animation-phase sampling from real frame cadence. The remaining height discrepancies, performance checks and Salma's review are open. Main remains at 7da3e23f0.

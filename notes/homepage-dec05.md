@@ -41,3 +41,21 @@ All six loads returned HTTP 200, with zero observed request failures. Chromium r
 Candidate build: six routes generated, all 37 font faces bundled and the remote CSS import absent. Unmodified scripts/home_motion_check.mjs passed against the built local homepage with five visible phrases, zero consecutive blank samples and 17 nonblack canvas samples at 1440 × 819 canvas resolution. Its 500 ms interval cannot resolve the intended reference transition.
 
 Restart: compare phone first-paint and hydrated heading geometry with Framer using a touch-enabled context, then measure pointer/return and high-cadence headline pixels on equivalent isolated browser runs. Keep the candidate on qa/homepage-dec05 until the mobile reflow and homepage review. No production deployment.
+
+## Touch-enabled phone headline · December 5
+
+Status: Implemented and browser-tested on the QA branch. Live comparison used production main at 7da3e23f0 and the published Framer site. Each got an isolated cache-disabled Chromium 143 navigation with Pixel 7 emulation, 390 × 844 CSS pixels, DPR 2 and touch enabled. A per-frame text Range counted the rendered line fragments from startup through font settlement. The same probe was repeated on a local build of the candidate.
+
+| At 390 px | Framer | Published Pages | QA candidate |
+|---|---:|---:|---:|
+| Initial fixed last line | 2 lines at 44 px | 2 lines at 44 px | 2 lines at 44 px |
+| Heading container width | 346 px | 342 px | 346 px |
+| Settled heading font size | 36.6843 px | 36.2602 px | 36.6843 px |
+| Settled last-line x, y | 22, 273.41 px | 24, 273.56 px | 22, 273.41 px |
+| Settled last-line width × height | 307.55 × 48 px | 304.02 × 47 px | 307.55 × 48 px |
+
+The live Framer Introduction rule sets its responsive horizontal padding to 22 px. The GitHub shell's phone rule used 24 px, reducing the available width used by RotatingHeadline's fit calculation. Applied the measured inset only to the dark homepage intro. The initial wrap also appeared in the source, so no animation or font-fit timing was changed. When the single-line state appeared varied with font loading and hydration. This test asserts geometry, not timing parity or physical device performance.
+
+Verification: six Astro routes built. The phone candidate matched the complete settled Framer Range rectangle and computed font size. Browser regression checks compared inset with the rule enabled and disabled at 320, 390, 700, 701, 820, 1199, 1200 and 1440 px, plus the 390 px light draft. Only the dark homepage at widths up to 700 px changed in these checks. The unmodified homepage motion test passed on the build with four visible phrases, zero consecutive blank samples and 17 nonblack canvas samples. No production deployment.
+
+Restart: compare idle, pointer entry over hero text, displacement, exit and return on both live desktop homepages. Run identical normalized pointer paths sequentially, record the actual event and capture timestamps, and distinguish ambient changes from cursor response using an idle control. High-cadence headline pixel verification, remaining performance checks and Salma's homepage review are still open.

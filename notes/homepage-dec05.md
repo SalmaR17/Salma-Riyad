@@ -23,3 +23,21 @@ Four successful Chromium 143 desktop navigations, in Pages / Framer / Framer / P
 Pages' main CSS finished 6.462 s and 5.327 s after navigation. It then requested the Google Fonts CSS via the first-line @import in src/styles/global.css. Chromium classified this second stylesheet as render-blocking. The request took 5.522 s and 5.390 s, and first paint followed its completion by 27 ms and 30 ms. Framer embeds font-face declarations in the HTML and had zero resources classified as render-blocking. Pages initiated zero media requests before first paint in both loads. These are proxy lab results. Main already preconnects to both Google font hosts.
 
 Decision: test removing the extra stylesheet round trip while preserving the original font assets, weights, unicode coverage and fallback behavior. No production modification: a faster paint alone cannot establish font fidelity. Next restart: use a local response override for Pages, compare original vs embedded font-face CSS at desktop, tablet and phone. Check the browser's actual font face, headline geometry before/after fonts settle, layout shifts, paint, and missing requests. If verified, commit on the QA branch then run the repository's build and motion tests. Pointer/return and high-cadence motion comparison and homepage review remain open.
+
+## Font stylesheet experiment · December 5
+
+Status: Implemented on the QA branch. Live site and visual approval remain pending.
+
+Six serial cold Chromium 143 navigations of the deployed Pages homepage, one original and one candidate per viewport. Both arms intercepted the same compiled Pages stylesheet. The original kept the external import. The candidate embedded the CSS returned to Chromium by that import, including all 37 normal-weight and subset declarations. No font files changed. Times below measure first contentful paint after the first HTML byte. Both the proxy and stylesheet interception affect absolute timings. Each pair is a single observation.
+
+| Viewport | Original → candidate first paint after first byte | Original → candidate observed layout shift sum | Settled last-line width × height |
+|---|---:|---:|---:|
+| 1440 × 900 | 9.786 → 0.109 s | 0.0018 → 0.0022 | 771.59 × 119.00 px |
+| 820 × 1180 | 10.027 → 0.049 s | 0.0016 → 0.0016 | 369.03 × 57.00 px |
+| 390 × 844 | 9.871 → 0.060 s | 0.0497 → 0.0497 | 304.02 × 47.00 px |
+
+All six loads returned HTTP 200, with zero observed request failures. Chromium reported the custom Geist face for all 19 glyphs in the fixed last line. Both Latin font files matched the URLs in Framer. The phone showed a transient heading reflow before settling. Geometry measurements cover the fixed last line. Screen sizes were CSS viewports in desktop Chromium, without touch emulation.
+
+Candidate build: six routes generated, all 37 font faces bundled and the remote CSS import absent. Unmodified scripts/home_motion_check.mjs passed against the built local homepage with five visible phrases, zero consecutive blank samples and 17 nonblack canvas samples at 1440 × 819 canvas resolution. Its 500 ms interval cannot resolve the intended reference transition.
+
+Restart: compare phone first-paint and hydrated heading geometry with Framer using a touch-enabled context, then measure pointer/return and high-cadence headline pixels on equivalent isolated browser runs. Keep the candidate on qa/homepage-dec05 until the mobile reflow and homepage review. No production deployment.

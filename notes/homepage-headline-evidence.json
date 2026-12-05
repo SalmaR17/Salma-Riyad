@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-05",
+  "viewportCSS": [
+    1440,
+    900
+  ],
+  "deviceScaleFactor": 1,
+  "chromiumMajor": 143,
+  "controls": "Each site used its own isolated browser. No pointer input. The first ten exit-to-entry intervals were measured before any animation was paused. One actual exit and entry per site were then paused and sampled with PNG screenshots. Time spent capturing those screenshots is excluded from real-time summaries.",
+  "pixelDefinition": "R >= 120, G >= 160, G - R >= 14 and G - B >= 65; static pixels measured with the moving word hidden are excluded. Values are pixel counts per screenshot of the middle-line clipping span.",
+  "recordings": {
+    "sampleRate": 60,
+    "cropAfterScalingTo640pxWide": [
+      80,
+      154,
+      480,
+      43
+    ],
+    "staticMask": "Pixels present in every sampled frame excluded. Near-blank cutoff = 0.5% of median glyph count.",
+    "incorrectCompleteNearBlankFrameCounts": [
+      44,
+      44,
+      44,
+      43,
+      43,
+      43
+    ],
+    "intendedCompleteNearBlankFrameCounts": [
+      5,
+      4,
+      4,
+      4
+    ]
+  },
+  "sites": {
+    "pages": {
+      "documentStatus": 200,
+      "sampledTransition": [
+        "service experiences",
+        "marketplaces"
+      ],
+      "textAtEntryAnimationCreation": "service experiences",
+      "crop": {
+        "x": 160,
+        "y": 364,
+        "width": 963,
+        "height": 100
+      },
+      "outgoingAnimation": {
+        "keys": [
+          {
+            "transform": "translateY(0)",
+            "opacity": 1
+          },
+          {
+            "transform": "translateY(-105%)",
+            "opacity": 0
+          }
+        ],
+        "options": {
+          "duration": 240,
+          "easing": "cubic-bezier(0.7,0,0.84,0)",
+          "fill": "forwards"
+        }
+      },
+      "incomingAnimation": {
+        "keys": [
+          {
+            "transform": "translateY(105%)",
+            "opacity": 0
+          },
+          {
+            "transform": "translateY(0)",
+            "opacity": 1
+          }
+        ],
+        "options": {
+          "duration": 420,
+          "easing": "cubic-bezier(0.16,1,0.3,1)",
+          "fill": "forwards"
+        }
+      },
+      "glyphPixels": {
+        "out": {
+          "0": 21740,
+          "120": 21599,
+          "160": 21430,
+          "170": 21363,
+          "180": 21130,
+          "190": 20894,
+          "200": 19511,
+          "210": 14198,
+          "220": 1134,
+          "230": 2,
+          "239": 0
+        },
+        "in": {
+          "0": 0,
+          "10": 0,
+          "20": 0,
+          "30": 742,
+          "40": 1082,
+          "50": 1453,
+          "60": 10705,
+          "70": 12317,
+          "80": 14302,
+          "90": 15302,
+          "100": 15455,
+          "140": 15741,
+          "220": 15856,
+          "419": 15978
+        }
+      },
+      "freeRunningOutgoingPhrases": [
+        "digital products",
+        "design systems",
+        "user journeys",
+        "dashboards",
+        "enterprise tools",
+        "AI experiences",
+        "mobile apps",
+        "onboarding flows",
+        "data visualisations",
+        "accessible interfaces"
+      ],
+      "cycleIntervalMs": {
+        "min": 1872.8,
+        "median": 1899.4,
+        "max": 1905.5
+      },
+      "freeRunningExitStartToEntryStartMs": [
+        313.0,
+        436.7,
+        339.1,
+        372.9,
+        340.2,
+        351.7,
+        347.2,
+        355.4,
+        440.8,
+        475.6
+      ],
+      "firstTenExtraDelayBeyond240ms": {
+        "min": 73.0,
+        "median": 113.5,
+        "max": 235.6
+      }
+    },
+    "framer": {
+      "documentStatus": 200,
+      "sampledTransition": [
+        "service experiences",
+        "marketplaces"
+      ],
+      "textAtEntryAnimationCreation": "service experiences",
+      "crop": {
+        "x": 160,
+        "y": 362,
+        "width": 964,
+        "height": 100
+      },
+      "outgoingAnimation": {
+        "keys": [
+          {
+            "transform": "translateY(0)",
+            "opacity": 1
+          },
+          {
+            "transform": "translateY(-105%)",
+            "opacity": 0
+          }
+        ],
+        "options": {
+          "duration": 240,
+          "easing": "cubic-bezier(0.7,0,0.84,0)",
+          "fill": "forwards"
+        }
+      },
+      "incomingAnimation": {
+        "keys": [
+          {
+            "transform": "translateY(105%)",
+            "opacity": 0
+          },
+          {
+            "transform": "translateY(0)",
+            "opacity": 1
+          }
+        ],
+        "options": {
+          "duration": 420,
+          "easing": "cubic-bezier(0.16,1,0.3,1)",
+          "fill": "forwards"
+        }
+      },
+      "glyphPixels": {
+        "out": {
+          "0": 21873,
+          "120": 21698,
+          "160": 21561,
+          "170": 21455,
+          "180": 21283,
+          "190": 20991,
+          "200": 19571,
+          "210": 14310,
+          "220": 1513,
+          "230": 2,
+          "239": 0
+        },
+        "in": {
+          "0": 0,
+          "10": 0,
+          "20": 0,
+          "30": 1004,
+          "40": 1546,
+          "50": 2223,
+          "60": 10826,
+          "70": 12396,
+          "80": 14392,
+          "90": 15412,
+          "100": 15543,
+          "140": 15775,
+          "220": 15898,
+          "419": 16035
+        }
+      },
+      "freeRunningOutgoingPhrases": [
+        "digital products",
+        "design systems",
+        "user journeys",
+        "dashboards",
+        "enterprise tools",
+        "AI experiences",
+        "mobile apps",
+        "onboarding flows",
+        "data visualisations",
+        "accessible interfaces"
+      ],
+      "cycleIntervalMs": {
+        "min": 1889.3,
+        "median": 1900.0,
+        "max": 1910.7
+      },
+      "freeRunningExitStartToEntryStartMs": [
+        779.8,
+        391.2,
+        450.9,
+        423.4,
+        411.2,
+        401.5,
+        377.6,
+        374.5,
+        443.8,
+        435.4
+      ],
+      "firstTenExtraDelayBeyond240ms": {
+        "min": 134.5,
+        "median": 177.3,
+        "max": 539.8
+      }
+    },
+    "qa": {
+      "documentStatus": 200,
+      "sampledTransition": [
+        "service experiences",
+        "marketplaces"
+      ],
+      "textAtEntryAnimationCreation": "service experiences",
+      "crop": {
+        "x": 160,
+        "y": 364,
+        "width": 963,
+        "height": 100
+      },
+      "outgoingAnimation": {
+        "keys": [
+          {
+            "transform": "translateY(0)",
+            "opacity": 1
+          },
+          {
+            "transform": "translateY(-105%)",
+            "opacity": 0
+          }
+        ],
+        "options": {
+          "duration": 240,
+          "easing": "cubic-bezier(0.7,0,0.84,0)",
+          "fill": "forwards"
+        }
+      },
+      "incomingAnimation": {
+        "keys": [
+          {
+            "transform": "translateY(105%)",
+            "opacity": 0
+          },
+          {
+            "transform": "translateY(0)",
+            "opacity": 1
+          }
+        ],
+        "options": {
+          "duration": 420,
+          "easing": "cubic-bezier(0.16,1,0.3,1)",
+          "fill": "forwards"
+        }
+      },
+      "glyphPixels": {
+        "out": {
+          "0": 21770,
+          "120": 21604,
+          "160": 21445,
+          "170": 21382,
+          "180": 21143,
+          "190": 20863,
+          "200": 19502,
+          "210": 14186,
+          "220": 1021,
+          "230": 1,
+          "239": 0
+        },
+        "in": {
+          "0": 0,
+          "10": 0,
+          "20": 0,
+          "30": 431,
+          "40": 742,
+          "50": 1184,
+          "60": 10697,
+          "70": 12339,
+          "80": 14373,
+          "90": 15364,
+          "100": 15473,
+          "140": 15774,
+          "220": 15837,
+          "419": 16024
+        }
+      },
+      "freeRunningOutgoingPhrases": [
+        "digital products",
+        "design systems",
+        "user journeys",
+        "dashboards",
+        "enterprise tools",
+        "AI experiences",
+        "mobile apps",
+        "onboarding flows",
+        "data visualisations",
+        "accessible interfaces",
+        "service experiences",
+        "marketplaces",
+        "interactive prototypes",
+        "sustainable products",
+        "digital products",
+        "design systems",
+        "user journeys",
+        "dashboards",
+        "enterprise tools",
+        "AI experiences",
+        "mobile apps",
+        "onboarding flows",
+        "data visualisations",
+        "accessible interfaces"
+      ],
+      "cycleIntervalMs": {
+        "min": 1891.8,
+        "median": 1900.0,
+        "max": 1908.2
+      },
+      "freeRunningExitStartToEntryStartMs": [
+        374.1,
+        397.9,
+        349.6,
+        352.4,
+        398.0,
+        326.8,
+        366.9,
+        431.8,
+        348.4,
+        339.4,
+        368.2,
+        395.8,
+        376.3,
+        343.2,
+        353.9,
+        341.7,
+        401.4,
+        352.2,
+        335.4,
+        321.0,
+        330.3,
+        386.5,
+        349.6,
+        347.5
+      ],
+      "firstTenExtraDelayBeyond240ms": {
+        "min": 86.8,
+        "median": 119.7,
+        "max": 191.8
+      }
+    }
+  }
+}

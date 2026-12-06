@@ -605,3 +605,13 @@ body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
     padding-right:22px;
   }
 }
+
+/* Atlas case study: long title, laptop card without the dot cloud, hero video. */
+.case-atlas.case-config .page-hero h1{max-width:900px}
+@media(max-width:1199px){.case-atlas.case-config .page-hero h1{max-width:none}}
+.case-atlas .case-row li b{font-weight:600;color:var(--type-white)}
+.framer-atlas-hero{width:100%}
+.atlas-stage{display:flex;align-items:center;justify-content:center}
+.atlas-stage img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+#work .project>a:hover .atlas-stage img{transform:translateY(-6px)}
+@media(prefers-reduced-motion:reduce){#work .project>a:hover .atlas-stage img{transform:none}}

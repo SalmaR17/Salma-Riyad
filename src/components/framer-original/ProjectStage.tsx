@@ -71,7 +71,7 @@ function CroppedMedia({ m, play }: { m: Crop; play: boolean }) {
 }
 
 export default function ProjectStage(props) {
-    const { layout, main, over, dotColor, brightColor, accent, style } = props
+    const { layout, main, over, dotColor, brightColor, accent, style, cloud = true } = props
     const wrap = useRef<HTMLDivElement>(null)
     const cv = useRef<HTMLCanvasElement>(null)
     const [hover, setHover] = React.useState(false)
@@ -138,7 +138,7 @@ export default function ProjectStage(props) {
         el.addEventListener("pointermove", move); el.addEventListener("pointerleave", leave)
         if (isStatic || reduce) draw(0); else st.raf = requestAnimationFrame(loop)
         return () => { cancelAnimationFrame(st.raf); ro.disconnect(); io.disconnect(); el.removeEventListener("pointermove", move); el.removeEventListener("pointerleave", leave) }
-    }, [layout, dotColor, brightColor, accent, isStatic])
+    }, [layout, dotColor, brightColor, accent, isStatic, cloud])
 
     const pos = layout === "config"
         ? { main: { left: "0%", top: "16%", width: "80%" }, over: { right: "0%", top: "-9%", width: "25%" } }
@@ -152,7 +152,7 @@ export default function ProjectStage(props) {
     return (
         <div ref={wrap} onPointerEnter={() => setHover(true)} onPointerLeave={() => setHover(false)}
             style={{ ...style, position: "relative", width: "100%", height: "100%" }}>
-            <canvas ref={cv} aria-hidden="true" style={{ position: "absolute", top: -56, left: -10, width: "calc(100% + 10px)", height: "calc(100% + 112px)", pointerEvents: "none" }} />
+            {cloud && <canvas ref={cv} aria-hidden="true" style={{ position: "absolute", top: -56, left: -10, width: "calc(100% + 10px)", height: "calc(100% + 112px)", pointerEvents: "none" }} />}
             <div style={{ ...screen, ...pos.main, zIndex: 1, transform: hover ? "translateY(-4px)" : "none" }}>
                 <CroppedMedia m={main} play={!isStatic} />
             </div>

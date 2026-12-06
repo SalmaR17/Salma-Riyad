@@ -2,18 +2,23 @@
 import ProjectStage from './framer-original/ProjectStage.tsx';
 import StoreGallery from './framer-original/StoreMedia.tsx';
 import controls from '../data/framerControls.json';
-const {variant='store',large=false}=Astro.props;
+const {variant='store',large=false,cloud=true}=Astro.props;
 const isStore=variant==='store';
+const isAtlas=variant==='atlas';
 const stageControls=isStore?controls.stages.store:controls.stages.config;
-const animationFile=isStore?'/Salma-Riyad/framer-original/VwhInK6wmfMDhjZP5mPrxbeRT1o.mp4':'/Salma-Riyad/framer-original/xM6tbYKwYgdK7zduaHP0v3pOm8.mp4';
-const items=JSON.stringify([{motion:true,src:isStore?'https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4':'',title:isStore?'Final prototype · Version 2':'iXi appears in the corner of the InvOS Configurator and introduces itself',caption:isStore?'Final prototype · Version 2':''}]);
+const animationFile=isAtlas?'/Salma-Riyad/framer-original/atlas-hero.mp4':isStore?'/Salma-Riyad/framer-original/VwhInK6wmfMDhjZP5mPrxbeRT1o.mp4':'/Salma-Riyad/framer-original/xM6tbYKwYgdK7zduaHP0v3pOm8.mp4';
+const items=JSON.stringify([{motion:true,src:isStore?'https://framerusercontent.com/assets/RueQy6p4NdxuST2kTZVBuRFf018.mp4':'',title:isAtlas?'Prototype walkthrough: creating, pricing, reviewing and saving a package in Atlas':isStore?'Final prototype · Version 2':'iXi appears in the corner of the InvOS Configurator and introduces itself',caption:isStore?'Final prototype · Version 2':''}]);
 ---
 {large?
-  <div class:list={['framer-exact-hero',isStore?'framer-store-hero':'framer-config-hero']}>
-    <StoreGallery client:load items={items} animationFile={animationFile} mediaAlignment={isStore?'flex-start':'center'} axisX={0} axisY={0} mediaWidth={isStore?100:85} mediaScale={1}/>
+  <div class:list={['framer-exact-hero',isStore?'framer-store-hero':isAtlas?'framer-atlas-hero':'framer-config-hero']}>
+    <StoreGallery client:load items={items} animationFile={animationFile} mediaAlignment={isStore?'flex-start':'center'} axisX={0} axisY={0} mediaWidth={isStore||isAtlas?100:85} mediaScale={1}/>
+  </div>
+: isAtlas ?
+  <div class="framer-exact-stage atlas-stage">
+    <img src="/Salma-Riyad/framer-original/atlas-laptop.webp" width="1800" height="1176" loading="lazy" decoding="async" alt="Laptop showing the Atlas pricing step: tier fields on the left and a monthly price preview of €44.00 at 12,000 API calls on the right"/>
   </div>
 :
   <div class="framer-exact-stage">
-    <ProjectStage client:visible {...stageControls} style={{width:'100%',height:'100%'}}/>
+    <ProjectStage client:visible {...stageControls} cloud={cloud} style={{width:'100%',height:'100%'}}/>
   </div>
 }

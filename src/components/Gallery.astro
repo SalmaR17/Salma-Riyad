@@ -2,14 +2,15 @@
 import CaseGallery from './framer-original/CaseGallery.tsx';
 import originalGalleries from '../data/framerGalleriesOriginal.json';
 import controls from '../data/framerControls.json';
-interface Item {title:string;caption?:string;src:string;video?:string;}
+interface Item {title:string;caption?:string;src:string;video?:string;alt?:string;}
 interface Props {heading?:string;items?:readonly Item[];id?:string;mode?:'carousel'|'viewer';fit?:'cover'|'contain';}
 const {heading='',id,mode='carousel',fit='cover',items=[]}=Astro.props;
-const page=Astro.url.pathname.includes('configurator')?'InvOS Configurator':'InvOS Store';
+const path=Astro.url.pathname;
+const page=path.includes('configurator')?'InvOS Configurator':path.includes('atlas')?'Atlas':'InvOS Store';
 const label=heading==='New flow sketch'?'User flow':heading;
 const key=page+' / '+label;
 const match=originalGalleries[key];
-const galleryItems=match||items.map(i=>({title:i.title,caption:i.caption,image:i.src,video:i.video||''}));
+const galleryItems=match||items.map(i=>({title:i.title,caption:i.caption,alt:i.alt,image:i.src,video:i.video||''}));
 const settings=controls.galleries[key]||{};
 ---
 <section class="media-gallery framer-native-gallery" id={id} aria-label={heading}>

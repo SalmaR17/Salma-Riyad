@@ -1,7 +1,8 @@
 ---
 // Justified image grid: each row shares one height, widths follow each image's ratio.
 // No fixed frames, same gap between images and rows. Rows stack on small screens.
-interface Item {src:string;w:number;h:number;alt:string;caption?:string;}
+// Optional label/title/caption (InvOS galleries) and video items share the same grid.
+interface Item {src:string;w:number;h:number;alt:string;caption?:string;label?:string;title?:string;video?:string;}
 const {items=[],perRow=2,label=''}=Astro.props as {items:Item[];perRow?:number;label?:string};
 const rows:Item[][]=[];
 for(let i=0;i<items.length;i+=perRow) rows.push(items.slice(i,i+perRow));
@@ -13,10 +14,14 @@ if(rows.length>1&&rows[rows.length-1].length===1&&perRow>1){const last=rows.pop(
     <div class="screen-row">
       {row.map(it=>(
         <figure style={`flex:${(it.w/it.h).toFixed(4)} 1 0%`}>
-          <button type="button" class="screen-open" data-full={it.src} data-alt={it.alt} aria-label={`Enlarge: ${it.caption||it.alt}`}>
-            <img src={it.src} width={it.w} height={it.h} alt={it.alt} loading="lazy" decoding="async"/>
-          </button>
-          {it.caption && <figcaption>{it.caption}</figcaption>}
+          {it.video
+            ? <video class="screen-video" src={it.video} poster={it.src} width={it.w} height={it.h} autoplay muted loop playsinline preload="metadata" aria-label={it.alt}></video>
+            : <button type="button" class="screen-open" data-full={it.src} data-alt={it.alt} aria-label={`Enlarge: ${it.title||it.caption||it.alt}`}>
+                <img src={it.src} width={it.w} height={it.h} alt={it.alt} loading="lazy" decoding="async"/>
+              </button>}
+          {it.title
+            ? <figcaption>{it.label && <span class="screen-label">{it.label}</span>}<span class="screen-title">{it.title}</span>{it.caption && <span class="screen-caption">{it.caption}</span>}</figcaption>
+            : it.caption && <figcaption>{it.caption}</figcaption>}
         </figure>
       ))}
     </div>

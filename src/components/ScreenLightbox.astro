@@ -1,0 +1,13 @@
+---
+// One shared lightbox for every .screen-grid on the page: side arrows move within a grid.
+---
+<dialog class="screen-lightbox" aria-label="Enlarged screen"><button type="button" class="screen-close cg-lb-close" aria-label="Close"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><button type="button" class="screen-prev cg-lb-side cg-lb-prev" aria-label="Previous image"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><img alt=""/><button type="button" class="screen-next cg-lb-side cg-lb-next" aria-label="Next image"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M8.5 4.5L15 11l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p class="screen-count" aria-live="polite"></p></dialog>
+<script is:inline>
+(()=>{const d=document.querySelector('.screen-lightbox');if(!d)return;const img=d.querySelector('img'),count=d.querySelector('.screen-count'),prev=d.querySelector('.screen-prev'),next=d.querySelector('.screen-next');let group=[],i=0;
+const show=k=>{i=(k+group.length)%group.length;const b=group[i];img.src=b.dataset.full;img.alt=b.dataset.alt||'';const many=group.length>1;prev.hidden=next.hidden=!many;count.textContent=many?(i+1)+' / '+group.length:'';};
+document.querySelectorAll('.screen-open').forEach(b=>b.addEventListener('click',()=>{const g=b.closest('.screen-grid');group=g?[...g.querySelectorAll('.screen-open')]:[b];show(group.indexOf(b));d.showModal();}));
+prev.addEventListener('click',()=>show(i-1));next.addEventListener('click',()=>show(i+1));
+d.addEventListener('keydown',e=>{if(group.length<2)return;if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}});
+d.querySelector('.screen-close').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close();});})();
+</script>

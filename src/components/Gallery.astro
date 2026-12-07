@@ -1,18 +1,17 @@
 ---
-import CaseGallery from './framer-original/CaseGallery.tsx';
+// InvOS galleries use the Atlas screen grid: justified rows, captions below, shared lightbox.
+import ScreenGrid from './ScreenGrid.astro';
 import originalGalleries from '../data/framerGalleriesOriginal.json';
-import controls from '../data/framerControls.json';
+import sizes from '../data/gallerySizes.json';
 interface Item {title:string;caption?:string;src:string;video?:string;alt?:string;}
 interface Props {heading?:string;items?:readonly Item[];id?:string;mode?:'carousel'|'viewer';fit?:'cover'|'contain';}
-const {heading='',id,mode='carousel',fit='cover',items=[]}=Astro.props;
+const {heading='',items=[]}=Astro.props;
 const path=Astro.url.pathname;
 const page=path.includes('configurator')?'InvOS Configurator':path.includes('atlas')?'Atlas':'InvOS Store';
 const label=heading==='New flow sketch'?'User flow':heading;
 const key=page+' / '+label;
 const match=originalGalleries[key];
-const galleryItems=match||items.map(i=>({title:i.title,caption:i.caption,alt:i.alt,image:i.src,video:i.video||''}));
-const settings=controls.galleries[key]||{};
+const source=match||items.map(i=>({title:i.title,caption:i.caption,alt:i.alt,image:i.src,video:i.video||''}));
+const gridItems=source.map(i=>{const [w,h]=sizes[i.image]||[16,10];return {src:i.image,w,h,alt:i.alt||i.title||'',label:i.label||'',title:i.title||'',caption:i.caption||'',video:i.video||''};});
 ---
-<section class="media-gallery framer-native-gallery" id={id} aria-label={heading}>
-  <CaseGallery client:visible items={galleryItems} {...settings} mode={settings.mode||mode} fit={settings.fit||fit} style={{width:'100%'}}/>
-</section>
+<ScreenGrid items={gridItems} perRow={2} label={heading}/>

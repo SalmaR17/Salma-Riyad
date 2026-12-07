@@ -706,15 +706,40 @@ body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
 .screen-count:empty{display:none}
 @media(max-width:700px){.screen-lightbox .cg-lb-side{top:auto;bottom:16px;margin-top:0;width:48px;height:48px}}
 
-/* Next project: a button-sized link, not a full-width bar */
+/* Next project: same link as "Explore the work" (lime text; lime highlight with dark text on hover) */
 .case-next{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.case-next a{display:inline-flex;align-items:center;gap:10px;width:auto;min-height:48px;padding:12px 24px;border:1px solid var(--framer-green);border-radius:999px;background:transparent;color:var(--framer-green);font-family:Geist,sans-serif;font-size:18px;line-height:1.2;letter-spacing:-.01em;box-shadow:none;transition:background-color .18s ease,color .18s ease,transform .12s ease}
-.case-next a:hover,.case-next a:focus-visible{background:var(--framer-green);color:#1c1c1c!important;box-shadow:none}
-.case-next a:active{background:#B5E62E;color:#1c1c1c!important;transform:scale(.98)}
-.case-next a:focus-visible{outline:2px solid var(--framer-green);outline-offset:4px}
+.case-next a{display:inline-block;width:auto;padding:0;border:0;background:transparent;font-family:"Geist Mono","Geist Mono Placeholder",monospace;font-size:19px;font-weight:400;line-height:1.5;letter-spacing:.06em;color:var(--framer-green)}
 
 /* Home hero: enlarged headline follows the updated Framer hero (132px, fills the intro column) */
 @media(min-width:1200px){.hero .framer-native-heading{width:100%}}
 
 /* Readable line length in case-study body copy */
 .case-row p,.case-row li,.case-decision p{max-width:70ch}
+
+/* ---------- Dec 8: one link style, right-aligned footer, shorter hero top, shared screen grid ---------- */
+
+/* Home contact block: info column right-aligned; each link's highlight hugs its text */
+.home-contact-info,.home-contact-info p,.home-contact-info nav,.home-contact-info nav a{text-align:right}
+.home-contact-info{justify-self:end}
+.home-contact-info nav{justify-items:end}
+.home-contact-info>a,.home-contact-info nav a{display:inline-block;width:fit-content;justify-self:end}
+@media(max-width:1199px){.home-contact-info,.home-contact-info p,.home-contact-info nav,.home-contact-info nav a{text-align:left}.home-contact-info{justify-self:start}.home-contact-info nav{justify-items:start}.home-contact-info>a,.home-contact-info nav a{justify-self:start}}
+
+/* Home hero: less space above, so the whole intro fits in one screen */
+@media(min-width:1200px){.hero .hero-content{padding-top:48px;padding-bottom:96px}}
+
+/* Screen grids line up with the right-hand text column on all three case studies */
+@media(min-width:1200px){
+  .case-config .screen-grid,.case-store .screen-grid{margin-left:40.49%;width:59.51%}
+}
+@media(min-width:900px) and (max-width:1199px){
+  .case-config .screen-grid,.case-store .screen-grid{margin-left:39%;width:61%}
+}
+.screen-grid+.screen-grid,.inline-film+.screen-grid{padding-top:24px}
+.screen-video{display:block;width:100%;height:auto;border-radius:4px;outline:1px solid rgba(255,255,255,.08)}
+.screen-row figcaption{display:grid;gap:4px}
+.screen-label{font:11px/1.5 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.screen-title{font:12px/1.5 'Geist Mono',monospace;color:var(--framer-text)}
+.screen-caption{font:12px/1.5 'Geist Mono',monospace;color:var(--framer-secondary)}
+@media(min-width:1200px){.case-store .screen-grid+.inline-film{margin-left:40.49%;width:59.51%}}
+@media(min-width:900px) and (max-width:1199px){.case-store .screen-grid+.inline-film{margin-left:39%;width:61%}}

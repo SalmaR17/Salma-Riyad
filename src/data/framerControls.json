@@ -327,10 +327,37 @@
     "before": "I design",
     "words": "digital products\ndesign systems\nuser journeys\ndashboards\nenterprise tools\nAI experiences\nmobile apps\nonboarding flows\ndata visualisations\naccessible interfaces\nservice experiences\nmarketplaces\ninteractive prototypes\nsustainable products",
     "after": "for complex worlds.",
-    "fontSize": 92,
-    "minScale": 0.72,
-    "color": "rgb(203, 255, 48)",
-    "interval": 1.9
+    "fontSize": 132,
+    "minScale": 0.78,
+    "color": "#CEFF48",
+    "interval": 1.9,
+    "firstStyle": {
+      "family": "Geist Mono",
+      "weight": "700",
+      "italic": false,
+      "colour": "#CEFF48"
+    },
+    "useAccent": true,
+    "accentText": "design",
+    "accentStyle": {
+      "family": "Geist",
+      "weight": "500",
+      "italic": true,
+      "colour": "#FFFFFF"
+    },
+    "middleStyle": {
+      "family": "Geist",
+      "weight": "500",
+      "italic": false,
+      "colour": "rgb(206, 255, 72)"
+    },
+    "phraseStyles": [],
+    "lastStyle": {
+      "family": "Geist",
+      "weight": "700",
+      "italic": false,
+      "colour": "#CEFF48"
+    }
   },
   "galleries": {
     "InvOS Store / Research board · six areas": {

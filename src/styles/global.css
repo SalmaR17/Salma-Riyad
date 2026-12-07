@@ -683,3 +683,38 @@ body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
 .framer-social-icon{border-radius:4px;transition:background-color .2s ease}
 .framer-social-icon:hover,.framer-social-icon:focus-visible{background-color:rgba(206,255,72,.16)}
 @media(prefers-reduced-motion:reduce){.framer-social-icon,.text-link,.nav-links a{transition:none}}
+
+/* ---------- Atlas polish: lightbox, next-project button, hero, line length ---------- */
+
+/* Lightbox: side arrows, icon-only close with a green fill on hover/press */
+.cg-lb{padding:32px 96px}
+.cg-lb button{font-family:Geist,sans-serif;-webkit-tap-highlight-color:transparent}
+.cg-lb-close,.cg-lb-side,.cg-lb-btn{display:grid;place-items:center;border:0;border-radius:999px;background:transparent;color:#fff;cursor:pointer;padding:0;transition:background-color .16s ease,color .16s ease,transform .12s ease}
+.cg-lb-close{position:fixed;top:20px;right:20px;width:48px;height:48px;margin:0}
+.cg-lb-side{position:fixed;top:50%;width:56px;height:56px;margin-top:-28px;background:rgba(36,36,36,.72)}
+.cg-lb-side[hidden]{display:none}
+.cg-lb-prev{left:24px}.cg-lb-next{right:24px}
+.cg-lb-btn{display:none;width:40px;height:40px;font-size:16px;background:rgba(255,255,255,.08)}
+@media(hover:hover){.cg-lb-close:hover,.cg-lb-side:hover,.cg-lb-btn:hover{background:var(--framer-green);color:#1c1c1c}}
+.cg-lb-close:active,.cg-lb-side:active,.cg-lb-btn:active{background:#B5E62E;color:#1c1c1c;transform:scale(.96)}
+.cg-lb-close:focus-visible,.cg-lb-side:focus-visible,.cg-lb-btn:focus-visible{outline:2px solid var(--framer-green);outline-offset:3px}
+@media(max-width:700px){.cg-lb{padding:72px 16px 24px}.cg-lb .cg-lb-side{display:none}.cg-lb-btn{display:grid}.cg-lb-close{top:12px;right:12px}}
+/* Atlas screen-grid dialog uses the same controls */
+.screen-lightbox{overflow:visible}
+.screen-lightbox img{max-height:84vh}
+.screen-count{margin:0;padding:10px 0 12px;text-align:center;font:12px/1.5 'Geist Mono',monospace;color:var(--framer-secondary)}
+.screen-count:empty{display:none}
+@media(max-width:700px){.screen-lightbox .cg-lb-side{top:auto;bottom:16px;margin-top:0;width:48px;height:48px}}
+
+/* Next project: a button-sized link, not a full-width bar */
+.case-next{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.case-next a{display:inline-flex;align-items:center;gap:10px;width:auto;min-height:48px;padding:12px 24px;border:1px solid var(--framer-green);border-radius:999px;background:transparent;color:var(--framer-green);font-family:Geist,sans-serif;font-size:18px;line-height:1.2;letter-spacing:-.01em;box-shadow:none;transition:background-color .18s ease,color .18s ease,transform .12s ease}
+.case-next a:hover,.case-next a:focus-visible{background:var(--framer-green);color:#1c1c1c!important;box-shadow:none}
+.case-next a:active{background:#B5E62E;color:#1c1c1c!important;transform:scale(.98)}
+.case-next a:focus-visible{outline:2px solid var(--framer-green);outline-offset:4px}
+
+/* Home hero: enlarged headline follows the updated Framer hero (132px, fills the intro column) */
+@media(min-width:1200px){.hero .framer-native-heading{width:100%}}
+
+/* Readable line length in case-study body copy */
+.case-row p,.case-row li,.case-decision p{max-width:70ch}

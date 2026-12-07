@@ -62,14 +62,16 @@ export default function CaseGallery(props) {
     </div>
   }
   const lb = box >= 0 && typeof document !== "undefined" ? createPortal(
-    <div onClick={() => setBox(-1)} style={{position: "fixed", inset: 0, zIndex: 9999, background: "rgba(0,0,0,.92)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 32, gap: 14}}>
+    <div className="cg-lb" role="dialog" aria-modal="true" aria-label={list[box].title || "Image viewer"} onClick={() => setBox(-1)} style={{position: "fixed", inset: 0, zIndex: 9999, background: "rgba(0,0,0,.92)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 14}}>
       {list[box].video ? <div onClick={e => e.stopPropagation()} style={{display: "contents"}}><Vid it={list[box]} st={{maxWidth: "100%", maxHeight: "82vh", objectFit: "contain", borderRadius: 3}} /></div> : <img src={srcOf(list[box])} alt={list[box].alt || list[box].title || ""} onClick={e => e.stopPropagation()} style={{maxWidth: "100%", maxHeight: "82vh", objectFit: "contain", borderRadius: 3}} />}
       <div onClick={e => e.stopPropagation()} style={{display: "flex", alignItems: "center", gap: 12, color: "#fff", fontFamily: "Geist, sans-serif", fontSize: 14}}>
-        <button style={btn} aria-label="Previous" onClick={() => setBox((box - 1 + n) % n)}>←</button>
+        {n > 1 ? <button className="cg-lb-btn" aria-label="Previous image" onClick={() => setBox((box - 1 + n) % n)}>←</button> : null}
         <span>{list[box].title || ""} · {box + 1}/{n}</span>
-        <button style={btn} aria-label="Next" onClick={() => setBox((box + 1) % n)}>→</button>
-        <button style={btn} aria-label="Close" onClick={() => setBox(-1)}>✕</button>
+        {n > 1 ? <button className="cg-lb-btn" aria-label="Next image" onClick={() => setBox((box + 1) % n)}>→</button> : null}
       </div>
+      <button className="cg-lb-close" aria-label="Close" onClick={e => { e.stopPropagation(); setBox(-1) }}><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg></button>
+      {n > 1 ? <button className="cg-lb-side cg-lb-prev" aria-label="Previous image" onClick={e => { e.stopPropagation(); setBox((box - 1 + n) % n) }}><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg></button> : null}
+      {n > 1 ? <button className="cg-lb-side cg-lb-next" aria-label="Next image" onClick={e => { e.stopPropagation(); setBox((box + 1) % n) }}><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M8.5 4.5L15 11l-6.5 6.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg></button> : null}
     </div>, document.body) : null
   return <div style={{...style, width: "100%"}}>{body}{lb}</div>
 }

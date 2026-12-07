@@ -4,14 +4,30 @@ const RenderTarget = { current: () => "preview", canvas: "canvas", thumbnail: "t
 /**
  * Hero headline with a middle line that slides between phrases.
  * The first phrase shows on the canvas and for reduced motion.
+ * Ported from the Framer code component (per-line styles + styled ending).
  *
  * @framerSupportedLayoutWidth fixed
  * @framerSupportedLayoutHeight auto
  */
+function typography(value, family, weight, colour, italic = false): React.CSSProperties {
+    return { fontFamily: (value?.family || family) + ", sans-serif", fontWeight: Number(value?.weight || weight), fontStyle: (value?.italic ?? italic) ? "italic" : "normal", color: value?.colour || colour }
+}
 export default function RotatingHeadline(props) {
     const { before = "I design", words = "digital products", after = "for complex worlds.", fontSize = 92, minScale = 0.72, color = "#CBFF30", interval = 1.9, style } = props
     const list = (Array.isArray(words) ? words : String(words || "").split(/\n|,/)).map((w) => String(w).trim()).filter(Boolean)
     const phrases = list.length ? list : ["digital products"]
+    const first = typography(props.firstStyle, "Geist Mono", 400, color)
+    const middle = typography(props.middleStyle, "Geist", 700, color)
+    const last = typography(props.lastStyle, "Geist", 400, color)
+    const accent = typography(props.accentStyle, "Geist", 400, "#FFFFFF", true)
+    const middleColor = String(middle.color)
+    const ending = props.accentText ?? "design"
+    const intro = props.useAccent !== false && ending && before.endsWith(ending)
+        ? <>{before.slice(0, -ending.length)}<span style={accent}>{ending}</span></> : before
+    const styleFor = (phrase) => {
+        const override = props.phraseStyles?.find(entry => entry.phrase === phrase)
+        return override ? typography(override, String(middle.fontFamily).split(",")[0], middle.fontWeight, middle.color, middle.fontStyle === "italic") : middle
+    }
     const [i, setI] = React.useState(0)
     const [scale, setScale] = React.useState(1)
     const wrap = React.useRef(null)
@@ -35,7 +51,7 @@ export default function RotatingHeadline(props) {
         const fonts = (document as any).fonts
         if (fonts && fonts.ready) fonts.ready.then(fit)
         return () => ro.disconnect()
-    }, [before, after, fontSize, minScale, phrases.join("|")])
+    }, [before, after, fontSize, minScale, phrases.join("|"), ending, props.useAccent, JSON.stringify([props.firstStyle, props.middleStyle, props.lastStyle, props.accentStyle, props.phraseStyles])])
 
     React.useEffect(() => {
         if (isCanvas || phrases.length < 2) return
@@ -45,13 +61,13 @@ export default function RotatingHeadline(props) {
         const t = setInterval(() => {
             const el = word.current
             if (!el || !el.animate) { setI((v) => (v + 1) % phrases.length); return }
-            const out = el.animate([{ transform: "translateY(0)", opacity: 1, color }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff", offset: 0.35 }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff" }], { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" })
+            const out = el.animate([{ transform: "translateY(0)", opacity: 1, color: middleColor }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff", offset: 0.35 }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff" }], { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" })
             out.onfinish = () => {
                 if (!alive) return
                 setI((v) => (v + 1) % phrases.length)
                 requestAnimationFrame(() => {
                     const e2 = word.current
-                    if (e2 && e2.animate) e2.animate([{ transform: "translateY(105%)", opacity: 0, color: "#ffffff" }, { transform: "translateY(0)", opacity: 1, color: "#ffffff", offset: 0.75 }, { transform: "translateY(0)", opacity: 1, color }], { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)", fill: "forwards" })
+                    if (e2 && e2.animate) e2.animate([{ transform: "translateY(105%)", opacity: 0, color: "#ffffff" }, { transform: "translateY(0)", opacity: 1, color: "#ffffff", offset: 0.75 }, { transform: "translateY(0)", opacity: 1, color: middleColor }], { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)", fill: "forwards" })
                 })
             }
         }, Math.max(1, interval) * 1000)
@@ -59,19 +75,20 @@ export default function RotatingHeadline(props) {
     }, [isCanvas, interval, phrases.join("|")])
 
     const fs = fontSize * scale
-    const type: React.CSSProperties = { fontFamily: "Geist, sans-serif", fontWeight: 600, fontSize: fs, lineHeight: 0.98, letterSpacing: "-0.055em", color }
+    const type: React.CSSProperties = { fontFamily: "Geist, sans-serif", fontWeight: 400, fontSize: fs, lineHeight: 1.12, letterSpacing: "-0.035em", color }
     const line: React.CSSProperties = { display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }
     return (
         <div ref={wrap} style={{ position: "relative", width: "100%", ...style }}>
             <h1 aria-label={before + " " + phrases[0] + " " + after} style={{ ...type, margin: 0 }}>
-                <span aria-hidden="true" style={line}>{before}</span>
-                <span aria-hidden="true" style={line}><span ref={word} style={{ display: "inline-block", whiteSpace: "normal" }}>{phrases[i % phrases.length]}</span></span>
-                <span aria-hidden="true" style={line}>{after}</span>
+                <span aria-hidden="true" style={{ ...line, ...first }}>{intro}</span>
+                <span aria-hidden="true" style={line}><span ref={word} style={{ ...styleFor(phrases[i % phrases.length]), display: "inline-block", whiteSpace: "normal" }}>{phrases[i % phrases.length]}</span></span>
+                <span aria-hidden="true" style={{ ...line, ...last }}>{after}</span>
             </h1>
             <div ref={measure} aria-hidden="true" style={{ position: "absolute", visibility: "hidden", pointerEvents: "none", top: 0, left: 0, whiteSpace: "nowrap", ...type, fontSize }}>
-                {[before, after, ...phrases].map((t, k) => <span key={k} style={{ display: "block", width: "max-content" }}>{t}</span>)}
+                <span style={{ ...first, display: "block", width: "max-content" }}>{intro}</span>
+                <span style={{ ...last, display: "block", width: "max-content" }}>{after}</span>
+                {phrases.map((t, k) => <span key={k} style={{ ...styleFor(t), display: "block", width: "max-content" }}>{t}</span>)}
             </div>
         </div>
     )
 }
-

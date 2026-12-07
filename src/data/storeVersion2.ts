@@ -22,11 +22,11 @@ export const storeVersion2 = [
   {
     "title": "Purchase licence",
     "caption": "The free trial and paid licences in one list.",
-    "src": "/Salma-Riyad/framer-original/Pkjc0fYUiZAJoecXHa76CWhDIM.webp"
+    "src": "/Salma-Riyad/media/store/v2-licence.webp"
   },
   {
     "title": "Download app",
     "caption": "Versions become available once the terms are accepted.",
-    "src": "/Salma-Riyad/framer-original/soFXKck1rywkfPB0Dg3Rs7sBgo.webp"
+    "src": "/Salma-Riyad/media/store/v2-download.webp"
   }
 ];

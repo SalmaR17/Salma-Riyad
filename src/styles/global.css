@@ -738,8 +738,8 @@ body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
 .screen-grid+.screen-grid,.inline-film+.screen-grid{padding-top:24px}
 .screen-video{display:block;width:100%;height:auto;border-radius:4px;outline:1px solid rgba(255,255,255,.08)}
 .screen-row figcaption{display:grid;gap:4px}
-.screen-label{font:11px/1.5 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.screen-label{font:11px/1.5 "Geist Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#ceff48}
 .screen-title{font:12px/1.5 'Geist Mono',monospace;color:var(--framer-text)}
-.screen-caption{font:12px/1.5 'Geist Mono',monospace;color:var(--framer-secondary)}
+.screen-caption{font:12px/1.5 "Geist Mono",monospace;color:#c8c8c8}
 @media(min-width:1200px){.case-store .screen-grid+.inline-film{margin-left:40.49%;width:59.51%}}
 @media(min-width:900px) and (max-width:1199px){.case-store .screen-grid+.inline-film{margin-left:39%;width:61%}}

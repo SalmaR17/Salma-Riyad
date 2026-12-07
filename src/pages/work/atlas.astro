@@ -1,126 +1,151 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Stage from '../../components/Stage.astro';
-import Gallery from '../../components/Gallery.astro';
-import {atlasFlow,atlasConcepts,atlasIteration,atlasMain,atlasPreview,atlasCards,atlasStates,atlasErrors,atlasEditing,atlasEdges,atlasSystem} from '../../data/atlas';
-const description='A publisher workflow for bundling an API, its pricing tiers and its access rules into a package, with a live price preview and visible save states.';
+import ScreenGrid from '../../components/ScreenGrid.astro';
+import {sketches,iteration,decisions,flow,edges,system} from '../../data/atlas';
+const description='Bringing API sales into an existing marketplace: the publisher flow for configuring, pricing and publishing API packages, with a live price preview and clear system status.';
 const social={title:'Atlas: making API pricing packages configurable without guesswork',url:'https://salmar17.github.io/Salma-Riyad/work/atlas',image:'https://salmar17.github.io/Salma-Riyad/framer-original/atlas-social.jpg',imageAlt:'Laptop showing the Atlas pricing step with a monthly price preview'};
 ---
 <Base title="Atlas case study — Salma Riyad" description={description} social={social}>
 <div class="shell case-config case-atlas">
-<header class="page-hero"><a class="back" href="/Salma-Riyad/#work">← Selected work</a><div class="eyebrow">Fintech | B2B SaaS | Product design</div><h1>Atlas: making API pricing packages configurable without guesswork</h1><p class="sub">A publisher workflow for bundling an API, its pricing tiers and its access rules into a package, then saving it with confidence.</p><p class="note">Anonymised: “Atlas” is a fictional fintech. Product names, data, codes and visual identity are changed; the UI is rebuilt on IBM’s public Carbon design system.</p></header>
+<header class="page-hero"><a class="back" href="/Salma-Riyad/#work">← Selected work</a><div class="eyebrow">Fintech | B2B SaaS | Product design</div><h1>Atlas: making API pricing packages configurable without guesswork</h1><p class="sub">Bringing API sales into an existing marketplace. I designed the publisher flow for configuring, pricing and publishing API packages, with a live price preview and clear system status.</p><p class="note">Anonymised: “Atlas” is a fictional fintech. Product names, data, codes and visual identity are changed; the UI is rebuilt on IBM’s public Carbon design system.</p></header>
 <div id="prototype"><Stage large variant="atlas"/></div>
-<nav class="jump-links"><a href="#decisions">Key decisions ↓</a><a href="#validation">Validation and AI ↓</a></nav>
+<nav class="jump-links"><a href="#decisions">Key decisions ↓</a><a href="#ai">AI-assisted workflow ↓</a></nav>
 
-<section class="case-row"><div><div class="index">02</div><h2>Project overview</h2><h3>The project at a glance</h3></div><div class="facts">
-<div class="fact"><span>My role</span><span>Product designer, end to end: discovery, flows, interaction and UI, design-system alignment, handoff</span></div>
-<div class="fact"><span>Team</span><span>Product owner, 2 developers (front end, back end), DevOps, business stakeholders</span></div>
-<div class="fact"><span>Timeline</span><span>3 months, 2026 · first release shipped, project ongoing</span></div>
-<div class="fact"><span>Tools</span><span>Figma, IBM Carbon v11, GitHub Copilot agent + Figma MCP</span></div>
-<div class="fact"><span>Problem</span><span>Publishers configured delivery, tiered pricing and details across disconnected screens. They couldn’t see what a tier would cost, or whether their work was saved.</span></div>
-<div class="fact"><span>What I did</span><span>Mapped the journey and business rules, compared three concepts, and designed a 4-step flow with a live price preview, visible save states and error prevention.</span></div>
-<div class="fact"><span>Outcome</span><span>First release shipped: create, edit, pricing-model and error states in one consistent Carbon system, light and dark.</span></div>
+<section class="case-row"><div><div class="index">01</div><h2>Overview</h2><h3>The project at a glance</h3></div><div class="facts">
+<div class="fact"><span>Role</span><span>Product designer. Joined to design the missing flows and plan the path to release.</span></div>
+<div class="fact"><span>Team</span><span>Product owner, 2 developers, DevOps, business stakeholders</span></div>
+<div class="fact"><span>Duration</span><span>3 months, 2026. The project had started 6 months earlier.</span></div>
+<div class="fact"><span>Status</span><span>In development, release planned January 2027</span></div>
+<div class="fact"><span>Scope</span><span>Create, edit and publish packages, pricing-model library, error and edge states, light and dark themes</span></div>
+<div class="fact"><span>Tools</span><span>Figma, IBM Carbon v11, GitHub Copilot, ChatGPT, MCP</span></div>
 </div></section>
 
-<section class="case-row"><div><div class="index">03</div><h2>The challenge</h2><h3>A correct price attached to the wrong API is still a wrong offer</h3></div><div>
-<p>A package bundles three decisions: delivery (which API, how access is approved), pricing (a reusable model plus tier values) and details. A product has up to five packages, and every change stays pending until the package list is saved.</p>
-<ul>
-<li><b>Hidden dependencies.</b> Choosing a model revealed a long tier form (quotas, thresholds, overage rates, billing codes) with no way to check the result.</li>
-<li><b>Two kinds of “save”.</b> Adding a draft and saving the list were separate actions, so work was left unsaved without anyone noticing.</li>
-<li><b>Rules surfaced too late.</b> Max 5 packages, 1 trial, 1 one-off and 2–10 uniquely named tiers only appeared as errors at the end.</li>
-</ul></div></section>
+<section class="case-row"><div><div class="index">02</div><h2>Context</h2><h3>API sales moved into a marketplace that wasn’t built for them</h3></div><div>
+<p>APIs used to sit in a separate catalogue and were only offered for free. The business decided to sell them inside the main marketplace. When I joined, the product team had been working on the integration for six months. I took over the design of the missing flows and planned the workflow from design to handoff and release.</p>
+<ol class="av-timeline" aria-label="Project timeline">
+<li class="is-past"><span class="av-label">Before I joined · 6 months</span><span>Product discovery and requirements</span></li>
+<li><span class="av-label">My part · 3 months</span><span>Audit and plan the design work</span></li>
+<li><span class="av-label">Design</span><span>Flows, UI and states</span></li>
+<li><span class="av-label">Handoff</span><span>Tickets and acceptance criteria</span></li>
+<li><span class="av-label">QA</span><span>Follow-up with developers</span></li>
+<li class="is-next"><span class="av-label">January 2027</span><span>Release (planned)</span></li>
+</ol>
+</div></section>
 
-<section class="case-row"><div><div class="index">04</div><h2>Users and research</h2><h3>Tracing every field through the flow exposed three breakdowns</h3></div><div>
-<p>Methods: stakeholder interviews with product owners and developers · analytics and support-ticket review · field-by-field mapping of delivery → pricing → review · heuristic and accessibility review · competitive scan (Stripe pricing preview, RapidAPI provider plans).</p>
-<p class="eyebrow">USERS</p>
-<ul>
-<li><b>API publisher.</b> Commercial or product manager packaging an API: “Let me set the terms and check what I’m adding before I save.”</li>
-<li><b>Pricing admin.</b> Owns reusable models; needs them safe to reuse and locked once packages depend on them.</li>
-<li><b>Subscriber (indirect).</b> Every configuration error becomes a wrong price or wrong access for them.</li>
+<section class="case-row"><div><div class="index">03</div><h2>Problem</h2><h3>Three gaps made pricing error-prone</h3></div><div>
+<p>Publishers had to configure delivery, pricing and package details without any feedback on the result.</p>
+<div class="av-cards">
+<div class="av-card"><span class="av-label">01</span><strong>Hidden cost</strong><span>A price per API call didn’t show what a tier costs per month.</span></div>
+<div class="av-card"><span class="av-label">02</span><strong>Unclear system status</strong><span>New, edited and live packages looked the same, so unsaved work went unnoticed.</span></div>
+<div class="av-card"><span class="av-label">03</span><strong>Late validation</strong><span>Rules such as the 5-package limit only appeared as errors at the end.</span></div>
+</div>
+</div></section>
+
+<section class="case-row"><div><div class="index">04</div><h2>Discovery</h2><h3>What research showed, and what it changed</h3></div><div>
+<p>I interviewed all stakeholders (product owner, developers, DevOps and business), reviewed support tickets, mapped every field through the flow and benchmarked Stripe and RapidAPI.</p>
+<div class="av-table" role="table" aria-label="Findings and design decisions">
+<div class="av-tr av-th" role="row"><span role="columnheader">Finding</span><span role="columnheader">Design decision</span></div>
+<div class="av-tr" role="row"><span role="cell">Per-call rates are abstract</span><span role="cell">Live price preview next to the inputs</span></div>
+<div class="av-tr" role="row"><span role="cell">The API identifier changed between steps</span><span role="cell">One identifier carried through every step</span></div>
+<div class="av-tr" role="row"><span role="cell">Save states looked the same</span><span role="cell">A status tag for every package state</span></div>
+<div class="av-tr" role="row"><span role="cell">Rules appeared only as errors</span><span role="cell">Constraints stated up front, errors prevented early</span></div>
+</div>
+<p class="av-ai"><span class="av-label">AI support</span>Synthesising interview notes and tickets, competitor analysis. I checked every output against the source.</p>
+</div></section>
+
+<section class="case-row"><div><div class="index">05</div><h2>Information architecture</h2><h3>Mapping the rules and states before the screens</h3></div><div>
+<p>Max 5 packages per product, 1 trial, 1 one-off, at least 1 package. Delivery and pricing model lock once a package is published. Only publishers create and publish packages, so there is no approval step.</p>
+<div class="av-flow" aria-label="Package lifecycle">
+<div class="av-node">Create or edit package</div>
+<div class="av-node">Review</div>
+<div class="av-node">Package list<span class="av-tags"><span class="av-tag">New unsaved</span><span class="av-tag">Unsaved changes</span></span></div>
+<div class="av-node av-action">Save and publish package</div>
+<div class="av-node av-end"><span class="av-tag is-active">Active</span></div>
+</div>
+<p class="av-small">Discard changes removes a new package or restores the last published version.</p>
+<p class="av-ai"><span class="av-label">AI support</span>Feasibility checks and complexity audits of the flow.</p>
+</div></section>
+
+<section class="case-row"><div><div class="index">06</div><h2>Ideation</h2><h3>Three concepts, one deliberate trade-off</h3></div><div>
+<p>I compared the concepts on learnability for first-time publishers, efficiency for repeat edits and build effort.</p>
+<div class="av-compare">
+<div class="av-option"><span class="av-label">A · Rejected</span><strong>One long form</strong><span>Easy to scan, but tiers make it endless.</span></div>
+<div class="av-option is-chosen"><span class="av-label">B · Chosen</span><strong>Stepper with live preview</strong><span>One task per step, cost always visible. Trade-off: an extra Review step.</span></div>
+<div class="av-option"><span class="av-label">C · Kept for editing</span><strong>Summary with drawers</strong><span>Fast for repeat edits, reused as edit links in Review.</span></div>
+</div>
+<p class="av-ai"><span class="av-label">AI support</span>Layout variations, competitor comparison and prototype walkthroughs.</p>
+</div></section>
+<ScreenGrid items={sketches} perRow={2} label="Wireframe and sketches"/>
+
+<section class="case-row"><div><div class="index">07</div><h2>Iteration</h2><h3>When the scope was cut, I simplified instead of restarting</h3></div><div>
+<p>My first version supported many pricing models. Stakeholders found it confusing and senior management rejected the pitch. The business chose a monthly subscription plus a free option. Because the stepper kept delivery, pricing and details separate, I removed options without rebuilding the flow. Tiers stayed as an optional extension.</p>
+</div></section>
+<ScreenGrid items={iteration} perRow={2} label="Iteration 1 and final"/>
+
+<section class="case-row" id="decisions"><div><div class="index">08</div><h2>Solution</h2><h3>Four design decisions that removed guesswork</h3></div><div>
+<ol class="av-list">
+<li><strong>Live price preview.</strong> At €40 a month with 10,000 calls included, 12,000 calls show €44 before anything is saved.</li>
+<li><strong>Expandable package cards.</strong> Publishers compare packages in place. The 5-package limit keeps the list short, so no pagination.</li>
+<li><strong>Visible system status.</strong> New unsaved, Unsaved changes and Active combine colour, icon and text.</li>
+<li><strong>Error prevention.</strong> Limits are stated up front, and every inline error explains how to recover.</li>
+</ol>
+</div></section>
+<ScreenGrid items={decisions} perRow={2} label="Four design decisions"/>
+<div class="case-decision"><h3>End-to-end flow</h3><p>From the package list to a published package.</p></div>
+<ScreenGrid items={flow} perRow={2} label="End-to-end flow"/>
+<div class="case-decision"><h3>Editing and edge cases</h3><p>Collapsed tiers open with Edit tier, locked fields explain why, and manual approval, pricing off and the package limit each have their own state.</p></div>
+<ScreenGrid items={edges} perRow={2} label="Editing and edge cases"/>
+
+<section class="case-row"><div><div class="index">09</div><h2>Design system and accessibility</h2><h3>Built on IBM Carbon v11, light and dark from one set of tokens</h3></div><div>
+<p>Every control is a Carbon component and every colour a theme token. I added three components Carbon lacks: the expandable package card, the price preview and the collapsed tier row.</p>
+<ul class="av-list">
+<li><strong>Contrast.</strong> All text pairs meet 4.5:1 in both themes, except the search placeholder, which I flagged with a fix.</li>
+<li><strong>Touch targets.</strong> 32 to 40 px, above the 24 px minimum.</li>
+<li><strong>Status.</strong> Never shown by colour alone.</li>
 </ul>
-<p class="eyebrow">INSIGHTS</p>
-<ul>
-<li><b>Rates are abstract.</b> €/call values without their monthly effect → show the consequence next to the input.</li>
-<li><b>Identifiers drift.</b> Delivery and review showed different API IDs → carry one identifier through every step.</li>
-<li><b>Save state is invisible.</b> New, edited, draft and live looked the same → give each state a name, colour and icon.</li>
-</ul></div></section>
+</div></section>
+<ScreenGrid items={system} perRow={2} label="Components and dark theme"/>
 
-<section class="case-row"><div><div class="index">05</div><h2>Constraints and flow</h2><h3>Business rules I designed around, not against</h3></div><div>
-<ul>
-<li><b>Capacity.</b> Max 5 packages · max 1 trial · max 1 one-off · at least 1.</li>
-<li><b>Tiers.</b> 2–10 per subscription · unique names · quota can be unlimited.</li>
-<li><b>Edit restrictions.</b> Pricing model and delivery are read-only once saved; models lock when in use.</li>
-<li><b>Lifecycle.</b> New unsaved → Unsaved changes → Draft → Active. Saving ≠ publishing.</li>
-</ul></div></section>
-<Gallery heading="Package flow" items={atlasFlow} mode="carousel" fit="contain"/>
-
-<section class="case-row"><div><div class="index">06</div><h2>Concepts and iteration</h2><h3>I chose a stepper with a live preview over one long form</h3></div><div>
-<ul>
-<li><b>A · One long form.</b> Easy to scan, but nested tiers make it endless. Rejected.</li>
-<li><b>B · Stepper + preview ✓</b> One task at a time with the financial effect beside it. Trade-off: fewer tiers visible at once, one extra review step.</li>
-<li><b>C · Summary + drawers.</b> Fast for repeat edits, hard for first-time publishers. Kept for editing: edit icons per section in Review.</li>
+<section class="case-row"><div><div class="index">10</div><h2>Handoff</h2><h3>From design to QA</h3></div><div>
+<ul class="av-list">
+<li>Wrote the GitHub tickets with requirements, acceptance criteria and linked references.</li>
+<li>Split the work into issues and sub-issues for developers and DevOps.</li>
+<li>Handed over specs, states and error copy, and followed up until QA.</li>
 </ul>
-<p>Hand sketches: package list, pricing with preview, and the unsaved state after Review.</p></div></section>
-<Gallery heading="Wireframe and sketches" items={atlasConcepts} mode="viewer" fit="contain"/>
-<div class="case-decision"><h3>Iteration 1 → Final</h3><p>One form instead of two panels, visible business rules, Carbon actions. The preview stayed.</p></div>
-<Gallery heading="Iteration 1 and final" items={atlasIteration} mode="carousel" fit="contain"/>
+</div></section>
 
-<section class="case-row" id="decisions"><div><div class="index">07</div><h2>Key decisions</h2><h3>Four decisions that removed guesswork</h3></div><div><p>The main flow, from the package list to a saved draft, in ten screens.</p></div></section>
-<Gallery heading="Main flow" items={atlasMain} mode="viewer" fit="contain"/>
-<div class="case-decision"><h3>01 | Live price preview</h3><p>€40 base + 10,000 calls → at 12,000 calls the preview shows €44 and breaks it down per tier. A wrong decimal is visible before saving.</p></div>
-<Gallery heading="01 — Live price preview" items={atlasPreview} mode="carousel" fit="contain"/>
-<div class="case-decision"><h3>02 | Expandable cards, not table rows</h3><p>Delivery and pricing read in place, so packages can be compared without a detail page. Lower density is fine with a 5-package cap, which also removed pagination.</p></div>
-<Gallery heading="02 — Expandable cards" items={atlasCards} mode="carousel" fit="contain"/>
-<div class="case-decision"><h3>03 | States you can see at a glance</h3><p>Tags (New unsaved · Unsaved changes · Draft · Active) plus banners with icons. Never colour alone.</p></div>
-<Gallery heading="03 — Visible states" items={atlasStates} mode="carousel" fit="contain"/>
-<div class="case-decision"><h3>04 | Prevent, then explain</h3><p>Limits are stated up front; the 6th package, duplicate tier names and missing model names get inline errors that say how to recover.</p></div>
-<Gallery heading="04 — Prevent, then explain" items={atlasErrors} mode="carousel" fit="contain"/>
+<section class="case-row" id="ai"><div><div class="index">11</div><h2>AI-assisted workflow</h2><h3>AI sped up the work; the design decisions stayed mine</h3></div><div>
+<p>GitHub Copilot in VS Code (Claude Opus 5.5 agents) and ChatGPT, both company-approved and connected to Figma and GitHub through MCP. I granted each access and reviewed every step.</p>
+<div class="av-table av-table-3" role="table" aria-label="How AI was used in each step">
+<div class="av-tr av-th" role="row"><span role="columnheader">Step</span><span role="columnheader">AI</span><span role="columnheader">My role</span></div>
+<div class="av-tr" role="row"><span role="cell">Discovery</span><span role="cell">Synthesised notes and tickets, competitor analysis</span><span role="cell">Validated findings against sources</span></div>
+<div class="av-tr" role="row"><span role="cell">Architecture</span><span role="cell">Feasibility and complexity audits</span><span role="cell">Defined rules, states and naming</span></div>
+<div class="av-tr" role="row"><span role="cell">Ideation</span><span role="cell">Layout variations, prototype walkthroughs</span><span role="cell">Chose the concept and trade-offs</span></div>
+<div class="av-tr" role="row"><span role="cell">Reviews</span><span role="cell">Turned 21 stakeholder comments into a change list, mock-ups for reviews</span><span role="cell">Prioritised what to act on</span></div>
+<div class="av-tr" role="row"><span role="cell">Design QA</span><span role="cell">Audited ~50 screens against Carbon v11, bound ~260 colours to tokens, checked contrast</span><span role="cell">Reviewed every change in screenshots</span></div>
+<div class="av-tr" role="row"><span role="cell">Handoff</span><span role="cell">Drafted tickets, acceptance criteria and sub-issues</span><span role="cell">Edited and owned every ticket</span></div>
+</div>
+<p class="av-small">What AI got wrong: inverted layer tokens, outdated dark-theme colours and a collapsed table. I caught each in review.</p>
+</div></section>
 
-<section class="case-row"><div><div class="index">08</div><h2>Editing and reusable models</h2><h3>Saved packages and shared models follow different rules</h3></div><div><p>Editing reuses the same steps, but Review becomes the hub: an edit icon per section, locked fields stay visible with a reason, and edits show as “Unsaved changes” until the list is saved. Pricing models live in their own library and lock once packages use them.</p></div></section>
-<Gallery heading="Editing and pricing models" items={atlasEditing} mode="viewer" fit="contain"/>
-
-<section class="case-row"><div><div class="index">09</div><h2>Edge cases and handoff</h2><h3>Designing the paths that usually break</h3></div><div>
-<ul>
-<li><b>Which rate applies?</b> The preview breaks the bill down per tier, so volume vs graduated pricing is never a guess.</li>
-<li><b>Threshold ≠ overage.</b> Hard cap and paid overage sit in a separate Quotas group, and Review spells out which applies.</li>
-<li><b>Where are limits enforced?</b> The UI prevents them; the server stays the source of truth with the same messages.</li>
-<li><b>How is “unlimited” stored?</b> As its own state, never 0. 0 calls and unlimited calls must not be confused.</li>
-</ul></div></section>
-<Gallery heading="Edge cases" items={atlasEdges} mode="carousel" fit="contain"/>
-
-<section class="case-row"><div><div class="index">10</div><h2>Design system and accessibility</h2><h3>Built on IBM Carbon v11, light and dark from one set of tokens</h3></div><div>
-<p>Every control is a linked Carbon instance and every colour a theme token, so dark mode is the same screens on the Gray 100 theme. I extended Carbon with two components: the expandable package card and the price preview.</p>
-<ul>
-<li><b>Contrast.</b> All text pairs pass 4.5:1 in both themes, except the search placeholder, which I flagged with a fix. The lowest passing pairs are links (4.55:1) and helper text (4.57:1).</li>
-<li><b>Targets.</b> Row actions 40 × 40 px, section edit icons 32 × 32 px, above the 24 × 24 px minimum.</li>
-<li><b>Status.</b> Notifications pair colour with icon and title; tags always carry text.</li>
-</ul></div></section>
-<Gallery heading="Components and dark theme" items={atlasSystem} mode="carousel" fit="contain"/>
-
-<section class="case-row" id="validation"><div><div class="index">11</div><h2>Validation, AI and what’s next</h2><h3>Shipped, with a test plan and open questions</h3></div><div>
-<p class="eyebrow">USABILITY TEST (PLANNED AFTER RELEASE)</p>
-<p>Can publishers predict the charge at 12,000 calls, tell threshold from overage, and say when the package is saved? Not run yet: it’s an internal tool with limited access to publishers, so testing is planned after the release.</p>
-<p class="eyebrow">WHAT I’LL MEASURE</p>
-<p>Task completion, errors on the pricing step, and tickets about unsaved packages before vs after release.</p>
-<p class="eyebrow">HOW I USED AI</p>
-<p>GitHub Copilot (company-approved) connected to Figma through the Figma MCP server, to read, audit and edit the design file. AI sped up the systematic work; I made the design calls.</p>
-<ul>
-<li><b>Where it fit.</b> Turning 21 stakeholder review comments into a tracked change list; checking every screen against Carbon v11 and swapping outdated components; binding ~260 hard-coded colours to theme tokens so dark mode came from the same screens; measuring contrast; auditing ~50 screens for consistent step names, buttons and states.</li>
-<li><b>How I verified.</b> Screenshot review after every change, and re-run audits as acceptance checks: 0 outdated components, 0 old step names, contrast ≥ 4.5:1 except one flagged placeholder.</li>
-<li><b>What AI got wrong.</b> It inverted the layer tokens (white page, grey cards), carried dark-theme colours in from an outdated button library, and let a table collapse. I caught each in review and directed the fix.</li>
-<li><b>What stayed mine.</b> Which feedback mattered, the concept, business rules, copy and naming, and what “done” meant. AI did not generate research findings, decisions or metrics.</li>
+<section class="case-row"><div><div class="index">12</div><h2>Outcome</h2><h3>What happens next, and what I learned</h3></div><div>
+<p>In development, with release planned for January 2027. After launch I’ll track task completion, pricing errors and support requests about unsaved packages.</p>
+<ul class="av-list">
+<li><strong>Designing into an existing system.</strong> The marketplace wasn’t built for APIs, so consistent naming and states mattered more than any single screen.</li>
+<li><strong>Designing for change.</strong> A modular flow absorbed a major scope cut without a redesign.</li>
+<li><strong>Financial rules.</strong> Every number needs its consequence next to it, and publishing must be explicit.</li>
+<li><strong>Working with AI.</strong> It sped up audits across many screens, but reviewing its output was part of the job.</li>
 </ul>
-<p class="eyebrow">OPEN QUESTIONS</p>
-<ul>
-<li><b>Price changes on live packages.</b> Do subscribers keep their old price or move at the next billing period?</li>
-<li><b>Save vs publish.</b> Who approves publication, and should the list show “ready to publish”?</li>
-<li><b>Audit trail.</b> Pricing is financial data: who changed which price, and when?</li>
-</ul></div></section>
-
-<section class="case-row"><div><div class="index">12</div><h2>Reflection</h2><h3>Make the state visible, not just the form</h3></div><div>
-<p>Most of the problems in this flow came from things people couldn’t see: what a rate would cost per month, which API a package pointed to, and whether their work was saved. So most of my decisions were about showing the right thing at the right moment: the price next to the input, the rule before the error, and a named state on every package.</p>
-<p>Working with AI on the design file was useful for the repetitive checks across many screens, but only because I reviewed every change. It made real mistakes, and catching them was part of the job. The next step is the usability test after release, to see if publishers can predict a charge and know when a package is saved without help.</p>
 </div></section>
 
 <div class="case-next"><span>NEXT PROJECT</span><a href="/Salma-Riyad/work/invos-configurator">InvOS Configurator →</a></div>
-</div></Base>
+</div>
+<dialog class="screen-lightbox" aria-label="Enlarged screen"><button type="button" class="screen-close" aria-label="Close">Close ×</button><img alt=""/></dialog>
+<script is:inline>
+(()=>{const d=document.querySelector('.screen-lightbox');if(!d)return;const img=d.querySelector('img');
+document.querySelectorAll('.screen-open').forEach(b=>b.addEventListener('click',()=>{img.src=b.dataset.full;img.alt=b.dataset.alt||'';d.showModal();}));
+d.querySelector('.screen-close').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close();});})();
+</script>
+</Base>

@@ -45,13 +45,13 @@ export default function RotatingHeadline(props) {
         const t = setInterval(() => {
             const el = word.current
             if (!el || !el.animate) { setI((v) => (v + 1) % phrases.length); return }
-            const out = el.animate([{ transform: "translateY(0)", opacity: 1 }, { transform: "translateY(-105%)", opacity: 0 }], { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" })
+            const out = el.animate([{ transform: "translateY(0)", opacity: 1, color }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff", offset: 0.35 }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff" }], { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" })
             out.onfinish = () => {
                 if (!alive) return
                 setI((v) => (v + 1) % phrases.length)
                 requestAnimationFrame(() => {
                     const e2 = word.current
-                    if (e2 && e2.animate) e2.animate([{ transform: "translateY(105%)", opacity: 0 }, { transform: "translateY(0)", opacity: 1 }], { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)", fill: "forwards" })
+                    if (e2 && e2.animate) e2.animate([{ transform: "translateY(105%)", opacity: 0, color: "#ffffff" }, { transform: "translateY(0)", opacity: 1, color: "#ffffff", offset: 0.75 }, { transform: "translateY(0)", opacity: 1, color }], { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)", fill: "forwards" })
                 })
             }
         }, Math.max(1, interval) * 1000)

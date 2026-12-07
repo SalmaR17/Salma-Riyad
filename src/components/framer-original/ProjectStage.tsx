@@ -61,7 +61,7 @@ function CroppedMedia({ m, play }: { m: Crop; play: boolean }) {
     return (
         <div style={{ position: "relative", width: "100%", aspectRatio: cw + " / " + ch, overflow: "hidden" }}>
             {isVideo(m.src) ? (
-                <video ref={ref} key={m.src} src={active ? (m.start ? `${m.src}#t=${m.start}` : m.src) : undefined} aria-label={m.alt} muted playsInline preload="none"
+                <video ref={ref} key={m.src} src={active ? (m.start ? `${m.src}#t=${m.start}` : m.src) : undefined} aria-label={m.alt} muted playsInline preload={m.start ? "auto" : "none"}
                     autoPlay={active && play && !m.start} loop={play && !m.start} disablePictureInPicture style={style} />
             ) : (
                 <img src={m.src} alt={m.alt || ""} loading="lazy" style={style} />

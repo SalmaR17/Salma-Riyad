@@ -665,3 +665,21 @@ body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
 .av-list strong{font-weight:500;color:var(--framer-text)}
 @media(max-width:700px){.av-timeline{grid-template-columns:1fr 1fr}.av-cards,.av-compare{grid-template-columns:1fr}.av-table-3 .av-tr{grid-template-columns:1fr}.av-table-3 .av-th{display:none}.av-table-3 .av-tr span:not(:first-child){padding-left:12px}}
 .case-atlas .case-row:has(+ .screen-grid){padding-bottom:28px}
+/* Home: the last project already ends with a divider, so the About strip needs no second line */
+#work+.about-strip{border-top:0;padding-top:24px}
+
+/* Link and icon-button hover, matched to the Framer site:
+   text links get a lime highlight with dark text; icon buttons get a soft lime tint.
+   box-shadow draws the 2px/6px padding so nothing shifts on hover. */
+.nav-links a,.scroll-cue,.text-link,.back,.jump-links a,.case-next a,.contact-mail,
+.home-contact-info>a,.home-contact-info nav a,.footer a:not(.framer-social-icon),.simple-page-footer a:not(.framer-social-icon){
+  border-radius:2px;transition:background-color .2s ease,color .2s ease,box-shadow .2s ease}
+.nav-links a:hover,.scroll-cue:hover,.text-link:hover,.back:hover,.jump-links a:hover,.case-next a:hover,.contact-mail:hover,
+.home-contact-info>a:hover,.home-contact-info nav a:hover,.footer a:not(.framer-social-icon):hover,.simple-page-footer a:not(.framer-social-icon):hover,
+.nav-links a:focus-visible,.text-link:focus-visible,.scroll-cue:focus-visible{
+  background:#ceff48;color:#111!important;text-decoration:none;
+  box-shadow:-6px 0 0 2px #ceff48,6px 0 0 2px #ceff48,0 0 0 2px #ceff48}
+.text-link,.contact-mail{border-bottom:0}
+.framer-social-icon{border-radius:4px;transition:background-color .2s ease}
+.framer-social-icon:hover,.framer-social-icon:focus-visible{background-color:rgba(206,255,72,.16)}
+@media(prefers-reduced-motion:reduce){.framer-social-icon,.text-link,.nav-links a{transition:none}}

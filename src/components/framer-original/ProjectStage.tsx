@@ -153,12 +153,21 @@ export default function ProjectStage(props) {
         <div ref={wrap} onPointerEnter={() => setHover(true)} onPointerLeave={() => setHover(false)}
             style={{ ...style, position: "relative", width: "100%", height: "100%" }}>
             {cloud && <canvas ref={cv} aria-hidden="true" style={{ position: "absolute", top: -56, left: -10, width: "calc(100% + 10px)", height: "calc(100% + 112px)", pointerEvents: "none" }} />}
+            {over ? <>
             <div style={{ ...screen, ...pos.main, zIndex: 1, transform: hover ? "translateY(-4px)" : "none" }}>
                 <CroppedMedia m={main} play={!isStatic} />
             </div>
             <div style={{ ...screen, ...pos.over, zIndex: 2, transform: hover ? "translateY(-10px)" : "none" }}>
                 <CroppedMedia m={over} play={!isStatic} />
             </div>
+            </> : (
+            // One screen only: scaled to fill the card, like the Atlas image.
+            <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <div style={{ ...screen, position: "relative", width: "100%", maxHeight: "100%", zIndex: 1, transform: hover ? "translateY(-6px)" : "none" }}>
+                    <CroppedMedia m={main} play={!isStatic} />
+                </div>
+            </div>
+            )}
         </div>
     )
 }

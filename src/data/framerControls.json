@@ -269,7 +269,7 @@
     "store": {
       "layout": "store",
       "main": {
-        "src": "/Salma-Riyad/framer-original/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
+        "src": "/framer-original/vSdhsqs0lfHdt0IyaYG3mF18yU0.mp4",
         "alt": "InvOS Store prototype: app details and licensing",
         "w": 1920,
         "h": 1080,
@@ -286,7 +286,7 @@
     "config": {
       "layout": "config",
       "main": {
-        "src": "/Salma-Riyad/framer-original/lYBYEXErHevsDFbmHJR2AAHMMAw.gif",
+        "src": "/framer-original/lYBYEXErHevsDFbmHJR2AAHMMAw.gif",
         "alt": "Redesigned graphic view with iXi offering help",
         "w": 1080,
         "h": 608,
@@ -297,7 +297,7 @@
         "start": 0
       },
       "over": {
-        "src": "/Salma-Riyad/framer-original/pMpI4p71vTinfxBZiPQHNE5WLc.png",
+        "src": "/framer-original/pMpI4p71vTinfxBZiPQHNE5WLc.png",
         "alt": "iXi suggesting three compatible I/O modules",
         "w": 1920,
         "h": 1080,

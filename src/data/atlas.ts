@@ -1,4 +1,4 @@
-const f=(n:string)=>`/Salma-Riyad/framer-original/atlas-${n}.webp`;
+const f=(n:string)=>`/framer-original/atlas-${n}.webp`;
 type Item={src:string;w:number;h:number;alt:string;caption?:string;label?:string;title?:string};
 const i=(n:string,w:number,h:number,alt:string,caption?:string):Item=>({src:f(n),w,h,alt,caption});
 

@@ -1,42 +1,42 @@
 {
   "InvOS Store / Research board · six areas": [
     {
-      "image": "/Salma-Riyad/framer-original/6orwZX2KKTNnJe0faHevOIqFPE.png",
+      "image": "/framer-original/6orwZX2KKTNnJe0faHevOIqFPE.png",
       "label": "Research",
       "title": "Current InvOS Store",
       "caption": "The store interface at the start of the project.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/QnnaI7LXBRKx6Feo0YA14AuWU.png",
+      "image": "/framer-original/QnnaI7LXBRKx6Feo0YA14AuWU.png",
       "label": "Research",
       "title": "User pain points",
       "caption": "Difficulties identified during product discovery and evaluation.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/Q56tZrxAPDc1rYr0auISjPahc8.png",
+      "image": "/framer-original/Q56tZrxAPDc1rYr0auISjPahc8.png",
       "label": "Research",
       "title": "User research, ideation workshops & usability testing",
       "caption": "Research and workshop material used to study the marketplace journey.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/oIAuifVzszpVHkkOmM6gEQqkg.png",
+      "image": "/framer-original/oIAuifVzszpVHkkOmM6gEQqkg.png",
       "label": "Research",
       "title": "Task flow audit",
       "caption": "The steps between finding a product and taking action.",
       "fit": "contain"
     },
     {
-      "image": "/Salma-Riyad/framer-original/pj4V2VxLnoaXvKnNfzSQ0qKMrDs.png",
+      "image": "/framer-original/pj4V2VxLnoaXvKnNfzSQ0qKMrDs.png",
       "label": "Research",
       "title": "Dark theme website audit",
       "caption": "A review of the existing dark-theme experience.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/YeZAjKxJcU2Ap5tItEdNvnOhwE.png",
+      "image": "/framer-original/YeZAjKxJcU2Ap5tItEdNvnOhwE.png",
       "label": "Research",
       "title": "Competitor analysis",
       "caption": "Product discovery and detail patterns from other industrial platforms.",
@@ -45,28 +45,28 @@
   ],
   "InvOS Store / Design explorations": [
     {
-      "image": "/Salma-Riyad/framer-original/cGqpqWISGmkRl15rNmiHCpUpFHU.webp",
+      "image": "/framer-original/cGqpqWISGmkRl15rNmiHCpUpFHU.webp",
       "label": "Wireframe",
       "title": "Catalogue",
       "caption": "App cards in a grid below the filter bar and search.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/0wWBYbjBrubajkXbF99A8kTolY.webp",
+      "image": "/framer-original/0wWBYbjBrubajkXbF99A8kTolY.webp",
       "label": "Wireframe",
       "title": "Filters",
       "caption": "A filter dropdown open, with selected filters shown as chips.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/1iooEEPdfjyvJlYtb4gGkFBZo.webp",
+      "image": "/framer-original/1iooEEPdfjyvJlYtb4gGkFBZo.webp",
       "label": "Wireframe",
       "title": "Product page",
       "caption": "Tabs organise the product details, with media below.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/DZbwJmsEq2M3hau9mCvMa5SR4f8.webp",
+      "image": "/framer-original/DZbwJmsEq2M3hau9mCvMa5SR4f8.webp",
       "label": "Wireframe",
       "title": "Product page actions",
       "caption": "A list tab with an action next to each item.",
@@ -75,7 +75,7 @@
   ],
   "InvOS Store / Design system": [
     {
-      "image": "/Salma-Riyad/framer-original/KehLgKxvXMvWCitVEBZk7cOVD8.webp",
+      "image": "/framer-original/KehLgKxvXMvWCitVEBZk7cOVD8.webp",
       "label": "",
       "title": "Design system",
       "caption": "Cards, tiles and a slider adapted to the dark theme.",
@@ -84,49 +84,49 @@
   ],
   "InvOS Store / Version 1 · screen gallery": [
     {
-      "image": "/Salma-Riyad/framer-original/8XuWlIk1DgXYkxqTEsTGaO6tV0.webp",
+      "image": "/framer-original/8XuWlIk1DgXYkxqTEsTGaO6tV0.webp",
       "label": "Catalogue",
       "title": "Store home",
       "caption": "The app catalogue with filters above the cards.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/2eZtxqBSoKOzgUSly9bQ9opuPn8.webp",
+      "image": "/framer-original/2eZtxqBSoKOzgUSly9bQ9opuPn8.webp",
       "label": "Catalogue",
       "title": "Free access",
       "caption": "A pop-up offering free trials of two products.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/xn79T6Iu5vdQTnjAb8LTxbMGow.webp",
+      "image": "/framer-original/xn79T6Iu5vdQTnjAb8LTxbMGow.webp",
       "label": "Catalogue",
       "title": "Category filter",
       "caption": "Filtering the catalogue by category.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/WoMSteEu7QKNPMbcWVBy5kijBZc.webp",
+      "image": "/framer-original/WoMSteEu7QKNPMbcWVBy5kijBZc.webp",
       "label": "Product page",
       "title": "Product details",
       "caption": "Description, licensing and ready-made solutions in expandable sections.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/dQE03vCMtPuAugTqKUVkAgg3KM.webp",
+      "image": "/framer-original/dQE03vCMtPuAugTqKUVkAgg3KM.webp",
       "label": "Licences",
       "title": "Purchase licence",
       "caption": "A pop-up listing the licences available for the app.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/n8PQKNUPWeDPJl7wPHTOskCTLw.webp",
+      "image": "/framer-original/n8PQKNUPWeDPJl7wPHTOskCTLw.webp",
       "label": "Licences",
       "title": "Confirm purchase",
       "caption": "Confirming the purchase of all selected licences.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/YQRoPKl9RuJUGnnGeJOaNheiA8.webp",
+      "image": "/framer-original/YQRoPKl9RuJUGnnGeJOaNheiA8.webp",
       "label": "Download",
       "title": "Download app",
       "caption": "Choosing a version to download after accepting the terms.",
@@ -135,42 +135,42 @@
   ],
   "InvOS Store / Version 2 · screen gallery": [
     {
-      "image": "/Salma-Riyad/framer-original/vLLALTY8S9KEG4C3IpU4UUKqE4Q.webp",
+      "image": "/framer-original/vLLALTY8S9KEG4C3IpU4UUKqE4Q.webp",
       "label": "Catalogue",
       "title": "Store home",
       "caption": "App cards with a download action, plus search and view options.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/eQO0XO7EEhorl6AfQicBrjbkfk.webp",
+      "image": "/framer-original/eQO0XO7EEhorl6AfQicBrjbkfk.webp",
       "label": "Catalogue",
       "title": "Category filter",
       "caption": "Filters open in a dropdown under each tab.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/OQZ9ECBu4JeJcoOfzCKQ9O82co.webp",
+      "image": "/framer-original/OQZ9ECBu4JeJcoOfzCKQ9O82co.webp",
       "label": "Product page",
       "title": "Product information",
       "caption": "Licence and download actions sit at the top, with details in tabs below.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/eSyoOai0H5TDOaVGeRTBYuY6gs.webp",
+      "image": "/framer-original/eSyoOai0H5TDOaVGeRTBYuY6gs.webp",
       "label": "Product page",
       "title": "Licence comparison",
       "caption": "A table compares the licence types side by side.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/media/store/v2-licence.webp",
+      "image": "/media/store/v2-licence.webp",
       "label": "Licences",
       "title": "Purchase licence",
       "caption": "The free trial and paid licences in one list.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/media/store/v2-download.webp",
+      "image": "/media/store/v2-download.webp",
       "label": "Download",
       "title": "Download app",
       "caption": "Versions become available once the terms are accepted.",
@@ -179,14 +179,14 @@
   ],
   "InvOS Configurator / Before and after": [
     {
-      "image": "/Salma-Riyad/framer-original/kZQOHVZg7e6xSYijqu9by0uRpM.png",
+      "image": "/framer-original/kZQOHVZg7e6xSYijqu9by0uRpM.png",
       "label": "Before",
       "title": "Original configurator",
       "caption": "Crowded toolbar with mixed priorities.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/CkrC9G7rCk1Lhaji117NjF2Vd7I.png",
+      "image": "/framer-original/CkrC9G7rCk1Lhaji117NjF2Vd7I.png",
       "label": "After",
       "title": "Graphic view",
       "caption": "Common actions in one labelled row.",
@@ -195,35 +195,35 @@
   ],
   "InvOS Configurator / Research board": [
     {
-      "image": "/Salma-Riyad/framer-original/DYF88duNL4vcrBWwEufjgfKd6ak.png",
+      "image": "/framer-original/DYF88duNL4vcrBWwEufjgfKd6ak.png",
       "label": "Research",
       "title": "Button overview",
       "caption": "Mapping every toolbar button and where the journey broke.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/S1CdpYNmcfn04lcpecIJn2gdbUs.png",
+      "image": "/framer-original/S1CdpYNmcfn04lcpecIJn2gdbUs.png",
       "label": "Research",
       "title": "Usability test",
       "caption": "5 participants from engineering, sales, product and development.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/RMuatHieeaARJ5JgnDrgoqxOlVg.png",
+      "image": "/framer-original/RMuatHieeaARJ5JgnDrgoqxOlVg.png",
       "label": "Research",
       "title": "Test scenarios",
       "caption": "Build, share and find documentation.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/bFFhpeIKkriVahyWbBLUxOm0qM.png",
+      "image": "/framer-original/bFFhpeIKkriVahyWbBLUxOm0qM.png",
       "label": "Research",
       "title": "Findings and clusters",
       "caption": "Feedback grouped into themes.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/sQObCnhTqckPhtVEeRtcY36vdY.png",
+      "image": "/framer-original/sQObCnhTqckPhtVEeRtcY36vdY.png",
       "label": "Research",
       "title": "Sorting toolbar actions",
       "caption": "Every action sorted by use and view.",
@@ -232,7 +232,7 @@
   ],
   "InvOS Configurator / User flow": [
     {
-      "image": "/Salma-Riyad/framer-original/1Aj6fU4nSXF1WAe5Oabi7RjdI.png",
+      "image": "/framer-original/1Aj6fU4nSXF1WAe5Oabi7RjdI.png",
       "label": "Process",
       "title": "New flow sketch",
       "caption": "From start to order.",
@@ -241,14 +241,14 @@
   ],
   "InvOS Configurator / 01 — Clearer toolbar": [
     {
-      "image": "/Salma-Riyad/framer-original/QE7th1ykXI63qa3M3K40XVXp64.png",
+      "image": "/framer-original/QE7th1ykXI63qa3M3K40XVXp64.png",
       "label": "Redesign",
       "title": "Graphic view",
       "caption": "Actions grouped by task in one labelled row.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/aRH5leNZILBBstqdluYIOVSqzA.png",
+      "image": "/framer-original/aRH5leNZILBBstqdluYIOVSqzA.png",
       "label": "Redesign",
       "title": "List view",
       "caption": "Price, distributor check and cart in the same bar.",
@@ -257,21 +257,21 @@
   ],
   "InvOS Configurator / 02 — One way to build": [
     {
-      "image": "/Salma-Riyad/framer-original/bP636ZEWBPMK9iIqJkUY0ethvw.png",
+      "image": "/framer-original/bP636ZEWBPMK9iIqJkUY0ethvw.png",
       "label": "Redesign",
       "title": "Add products",
       "caption": "A side panel with search and filters for adding products.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/DEEwWBL0pr85H8sScVxcNGTPY.png",
+      "image": "/framer-original/DEEwWBL0pr85H8sScVxcNGTPY.png",
       "label": "Redesign",
       "title": "Connections",
       "caption": "Connected products on the canvas, with each card showing its state.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/hUAUKVxMvnakUutJrzb53uoyd4.png",
+      "image": "/framer-original/hUAUKVxMvnakUutJrzb53uoyd4.png",
       "label": "Redesign",
       "title": "Product menu",
       "caption": "The same menu on every card: configure, connect, duplicate, details and delete.",
@@ -280,7 +280,7 @@
   ],
   "InvOS Configurator / 03 — Feedback where it happens": [
     {
-      "image": "/Salma-Riyad/framer-original/yGDiCBwckBZok1YuFBrE91jr9I.png",
+      "image": "/framer-original/yGDiCBwckBZok1YuFBrE91jr9I.png",
       "label": "Redesign",
       "title": "Errors and warnings",
       "caption": "Each message opens next to the product, with a reason and a suggested replacement.",
@@ -289,21 +289,21 @@
   ],
   "InvOS Configurator / 04 — Information in context": [
     {
-      "image": "/Salma-Riyad/framer-original/NVpTrZJ0nEeS69vR0vPMj52LQ.png",
+      "image": "/framer-original/NVpTrZJ0nEeS69vR0vPMj52LQ.png",
       "label": "Redesign",
       "title": "Product details",
       "caption": "Details and downloads in a panel next to the product.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/WR5kdMIQALb9LhTVmoojk8dp3uI.png",
+      "image": "/framer-original/WR5kdMIQALb9LhTVmoojk8dp3uI.png",
       "label": "Redesign",
       "title": "Download project",
       "caption": "All project files in one pop-up.",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/GH2WCH4u8ZjZY6z3Ev2zFxekg.png",
+      "image": "/framer-original/GH2WCH4u8ZjZY6z3Ev2zFxekg.png",
       "label": "Redesign",
       "title": "Project list",
       "caption": "Saved projects with search, sorting and opening by ID.",
@@ -312,7 +312,7 @@
   ],
   "InvOS Configurator / Component set": [
     {
-      "image": "/Salma-Riyad/framer-original/qjYZ04BM1q49erDbgdO9Wp9uk.png",
+      "image": "/framer-original/qjYZ04BM1q49erDbgdO9Wp9uk.png",
       "label": "Design system",
       "title": "Component set",
       "caption": "Cards, connections, menus, messages, toolbar and dialogs.",
@@ -321,42 +321,42 @@
   ],
   "InvOS Configurator / Early sketches": [
     {
-      "image": "/Salma-Riyad/framer-original/ID68YU0faAe59JS6VYiEPJq4J84.png",
+      "image": "/framer-original/ID68YU0faAe59JS6VYiEPJq4J84.png",
       "label": "Low-fi",
       "title": "Early sketches",
       "caption": "Conflict on the canvas",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/gvVtzskHlEcTS0LYbRhWHMSgChU.png",
+      "image": "/framer-original/gvVtzskHlEcTS0LYbRhWHMSgChU.png",
       "label": "Low-fi",
       "title": "Early sketches",
       "caption": "iXi explains the problem",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/XDlXHjYC79pO0vZlpnBu883QiU.png",
+      "image": "/framer-original/XDlXHjYC79pO0vZlpnBu883QiU.png",
       "label": "Low-fi",
       "title": "Early sketches",
       "caption": "One clarifying question",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/hIiJJZurNLhbHpnjljkwNmO6t4.png",
+      "image": "/framer-original/hIiJJZurNLhbHpnjljkwNmO6t4.png",
       "label": "Low-fi",
       "title": "Early sketches",
       "caption": "Compatible options",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/4H1RYH8sy7XWXa0yK64nF3IWfw.png",
+      "image": "/framer-original/4H1RYH8sy7XWXa0yK64nF3IWfw.png",
       "label": "Low-fi",
       "title": "Early sketches",
       "caption": "Review before applying",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/a9MOKdGPuBRRkC3xCC7yByVmcw.png",
+      "image": "/framer-original/a9MOKdGPuBRRkC3xCC7yByVmcw.png",
       "label": "Low-fi",
       "title": "Early sketches",
       "caption": "Change applied",
@@ -365,8 +365,8 @@
   ],
   "InvOS Configurator / Prototype walkthrough": [
     {
-      "image": "/Salma-Riyad/framer-original/nArXieTNND5emTYY0f0HAhQlqs.gif",
-      "video": "/Salma-Riyad/framer-original/abGL1GVh9bmiTFFscF0Yg92U1I.mp4",
+      "image": "/framer-original/nArXieTNND5emTYY0f0HAhQlqs.gif",
+      "video": "/framer-original/abGL1GVh9bmiTFFscF0Yg92U1I.mp4",
       "label": "Prototype",
       "title": "Prototype walkthrough",
       "caption": "From the error to the approved change.",
@@ -375,49 +375,49 @@
   ],
   "InvOS Configurator / iXi hi-fi screens": [
     {
-      "image": "/Salma-Riyad/framer-original/OZh5totauqHP4iqxA8WFhZ2z6Jk.png",
+      "image": "/framer-original/OZh5totauqHP4iqxA8WFhZ2z6Jk.png",
       "label": "Hi-fi · 00",
       "title": "Intro",
       "caption": "",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/N59I5XxHkguHFuPggWQQNbCAMw.png",
+      "image": "/framer-original/N59I5XxHkguHFuPggWQQNbCAMw.png",
       "label": "Hi-fi · 01",
       "title": "Conflict on the canvas",
       "caption": "",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/a4PcIpXSrUV34lY7fPkxjzzy3dA.png",
+      "image": "/framer-original/a4PcIpXSrUV34lY7fPkxjzzy3dA.png",
       "label": "Hi-fi · 02",
       "title": "iXi explains",
       "caption": "",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/FOxjSAacpWg65RfQ6QOegt5c.png",
+      "image": "/framer-original/FOxjSAacpWg65RfQ6QOegt5c.png",
       "label": "Hi-fi · 03",
       "title": "One question",
       "caption": "",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/pMpI4p71vTinfxBZiPQHNE5WLc.png",
+      "image": "/framer-original/pMpI4p71vTinfxBZiPQHNE5WLc.png",
       "label": "Hi-fi · 04",
       "title": "Compatible options",
       "caption": "",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/1AqiWLz42xL5Mhd5AUXyF0Wl98.png",
+      "image": "/framer-original/1AqiWLz42xL5Mhd5AUXyF0Wl98.png",
       "label": "Hi-fi · 05",
       "title": "Review and approve",
       "caption": "",
       "fit": "default"
     },
     {
-      "image": "/Salma-Riyad/framer-original/lKQuf0PiJcygEUoYICW51t6L52Y.png",
+      "image": "/framer-original/lKQuf0PiJcygEUoYICW51t6L52Y.png",
       "label": "Hi-fi · 06",
       "title": "Applied and logged",
       "caption": "",

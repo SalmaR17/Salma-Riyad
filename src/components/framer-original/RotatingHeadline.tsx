@@ -20,7 +20,6 @@ export default function RotatingHeadline(props) {
     const middle = typography(props.middleStyle, "Geist", 700, color)
     const last = typography(props.lastStyle, "Geist", 400, color)
     const accent = typography(props.accentStyle, "Geist", 400, "#FFFFFF", true)
-    const middleColor = String(middle.color)
     const ending = props.accentText ?? "design"
     const intro = props.useAccent !== false && ending && before.endsWith(ending)
         ? <>{before.slice(0, -ending.length)}<span style={accent}>{ending}</span></> : before
@@ -61,13 +60,13 @@ export default function RotatingHeadline(props) {
         const t = setInterval(() => {
             const el = word.current
             if (!el || !el.animate) { setI((v) => (v + 1) % phrases.length); return }
-            const out = el.animate([{ transform: "translateY(0)", opacity: 1, color: middleColor }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff", offset: 0.35 }, { transform: "translateY(-105%)", opacity: 0, color: "#ffffff" }], { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" })
+            const out = el.animate([{ transform: "translateY(0)", opacity: 1 }, { transform: "translateY(-105%)", opacity: 0, offset: 0.35 }, { transform: "translateY(-105%)", opacity: 0 }], { duration: 240, easing: "cubic-bezier(0.7,0,0.84,0)", fill: "forwards" })
             out.onfinish = () => {
                 if (!alive) return
                 setI((v) => (v + 1) % phrases.length)
                 requestAnimationFrame(() => {
                     const e2 = word.current
-                    if (e2 && e2.animate) e2.animate([{ transform: "translateY(105%)", opacity: 0, color: "#ffffff" }, { transform: "translateY(0)", opacity: 1, color: "#ffffff", offset: 0.75 }, { transform: "translateY(0)", opacity: 1, color: middleColor }], { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)", fill: "forwards" })
+                    if (e2 && e2.animate) e2.animate([{ transform: "translateY(105%)", opacity: 0 }, { transform: "translateY(0)", opacity: 1, offset: 0.75 }, { transform: "translateY(0)", opacity: 1 }], { duration: 420, easing: "cubic-bezier(0.16,1,0.3,1)", fill: "forwards" })
                 })
             }
         }, Math.max(1, interval) * 1000)
@@ -82,11 +81,11 @@ export default function RotatingHeadline(props) {
             <h1 aria-label={before + " " + phrases[0] + " " + after} style={{ ...type, margin: 0 }}>
                 <span aria-hidden="true" style={{ ...line, ...first }}>{intro}</span>
                 <span aria-hidden="true" style={line}><span ref={word} style={{ ...styleFor(phrases[i % phrases.length]), display: "inline-block", whiteSpace: "normal" }}>{phrases[i % phrases.length]}</span></span>
-                <span aria-hidden="true" style={{ ...line, ...last }}>{after}</span>
+                <span aria-hidden="true" style={{ ...line, ...last, letterSpacing: "-0.01em" }}>{after}</span>
             </h1>
             <div ref={measure} aria-hidden="true" style={{ position: "absolute", visibility: "hidden", pointerEvents: "none", top: 0, left: 0, whiteSpace: "nowrap", ...type, fontSize }}>
                 <span style={{ ...first, display: "block", width: "max-content" }}>{intro}</span>
-                <span style={{ ...last, display: "block", width: "max-content" }}>{after}</span>
+                <span style={{ ...last, letterSpacing: "-0.01em", display: "block", width: "max-content" }}>{after}</span>
                 {phrases.map((t, k) => <span key={k} style={{ ...styleFor(t), display: "block", width: "max-content" }}>{t}</span>)}
             </div>
         </div>

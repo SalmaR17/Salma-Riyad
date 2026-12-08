@@ -743,3 +743,14 @@ body.theme-light .framer-social-links svg {--21h8s6:rgb(70,102,40)}
 .screen-caption{font:12px/1.5 "Geist Mono",monospace;color:#c8c8c8}
 @media(min-width:1200px){.case-store .screen-grid+.inline-film{margin-left:40.49%;width:59.51%}}
 @media(min-width:900px) and (max-width:1199px){.case-store .screen-grid+.inline-film{margin-left:39%;width:61%}}
+
+/* ---------- Dec 9: one numbered-point style, one card, one results style ---------- */
+.av-cards.av-cards-2{grid-template-columns:repeat(2,1fr)}
+.case-store .av-card,.case-config .av-card{font-family:Geist,sans-serif}
+.case-store .av-card strong,.case-config .av-card strong{font-family:Geist,sans-serif}
+.case-decision .av-label{margin-bottom:8px}
+.case-result-grid b{font-size:32px;font-weight:400;line-height:1.2;font-feature-settings:"tnum"}
+.case-result-grid small{font-size:15px;line-height:1.4;color:var(--type-secondary)}
+.case-store .case-result-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.case-store .case-result-grid b,.case-store .case-result-grid small{font-family:Geist,sans-serif}
+@media(max-width:700px){.av-cards.av-cards-2{grid-template-columns:1fr}}

@@ -44,7 +44,7 @@ const systemRaw:Item[]=[
 const tag=(items:Item[],label:(it:Item,ix:number)=>string)=>items.map((it,ix)=>({...it,label:label(it,ix),title:it.caption,caption:it.alt}));
 export const sketches=tag(sketchesRaw,(_,ix)=>ix===0?'Wireframe':'Sketch');
 export const iteration=tag(iterationRaw,()=> 'Iteration');
-export const decisions=tag(decisionsRaw,()=> 'Decision');
+export const decisions=tag(decisionsRaw,(_,ix)=>`Decision ${String(ix+1).padStart(2,'0')}`).map(it=>({...it,title:(it.title||'').replace(/^\d+ · /,'')}));
 export const flow=tag(flowRaw,()=> 'Flow');
 export const edges=tag(edgesRaw,()=> 'Edge case');
 export const system=tag(systemRaw,(_,ix)=>ix===0?'Components':'Dark theme');

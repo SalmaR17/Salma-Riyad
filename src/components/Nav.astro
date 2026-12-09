@@ -1,1 +1,7 @@
-<div class="nav shell"><a class="brand" href="/">SALMA RIYAD</a><nav class="nav-links" aria-label="Main navigation"><a href="/#work">Work</a><a href="/about">About</a><a href="/contact">Contact</a></nav></div>
+---
+import fs from 'node:fs';
+// Resume shows once the CV PDF is added at public/resume.pdf
+const hasResume = fs.existsSync(new URL('../../public/resume.pdf', import.meta.url));
+const { overlay = false } = Astro.props;
+---
+<header class:list={['site-nav', { 'site-nav-overlay': overlay }]}><a class="site-nav-brand" href="/">Salma Riyad</a><nav class="site-nav-links" aria-label="Main navigation"><a href="/#work">Work</a><a href="/about">About</a><a href="/contact">Contact</a>{hasResume && <a href="/resume.pdf" target="_blank" rel="noopener">Resume</a>}</nav></header>

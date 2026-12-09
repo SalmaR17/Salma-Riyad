@@ -2,19 +2,12 @@
 import Base from '../layouts/Base.astro';
 import SocialLinks from '../components/SocialLinks.astro';
 ---
-<Base title="About — Salma Riyad" hideFooter={true} description="Product designer working on industrial software and financial platforms.">
-<section class="site-subpage about-page">
-
-<div class="shell about-page-grid">
-<div class="about-page-copy">
-<div class="eyebrow">ABOUT SALMA</div>
-<h1>Curious by nature.<br/>Structured by design.</h1>
-<p>I’m Salma, a product designer specialising in complex B2B and enterprise experiences. My experience spans industrial technology, financial platforms and AI-powered products at Bosch Rexroth and Deutsche Börse.</p>
-<p>I enjoy untangling complex workflows, challenging unnecessary complexity and translating technical requirements into intuitive experiences.</p>
-<a class="text-link" href="/#work">Explore selected work →</a>
-</div>
-<div class="about-page-image"><img src="/framer-original/SPvd9YPEsUtvHJaIy1EsyYL6GGA.png" alt="Black-and-white portrait of Salma Riyad smiling" loading="eager" /></div>
-</div>
-<div class="shell simple-page-footer"><span>© 2026 SALMA RIYAD</span><SocialLinks/></div>
+<Base title="About — Salma Riyad" hideFooter={true} navOverlay={true} description="Product designer working on industrial software and financial platforms.">
+<section class="sx-about" aria-label="About Salma">
+<span class="sx-ln sx-about-v1" aria-hidden="true"></span><span class="sx-ln sx-about-v2" aria-hidden="true"></span><span class="sx-ln sx-about-hr" aria-hidden="true"></span><span class="sx-ln sx-about-hl" aria-hidden="true"></span>
+<h1 class="sx-about-title"><span class="sx-sans">Curious</span><br/><span class="sx-sans">by</span> <span class="sx-mono">nature</span><span class="sx-dot">.</span><br/><span class="sx-sans">Structured</span><br/><span class="sx-sans">by</span> <span class="sx-mono">design</span><span class="sx-dot">.</span></h1>
+<div class="sx-about-photo"><img src="/framer-original/SPvd9YPEsUtvHJaIy1EsyYL6GGA.png" alt="Black-and-white portrait of Salma Riyad smiling" loading="eager" /></div>
+<div class="sx-side sx-about-side"><p class="sx-body">Product designer with almost 3 years of UX/UI work on B2B platforms in fintech “<em>Deutsche Börse Group</em>”, e-commerce and industrial automation “<em>Bosch Rexroth AG</em>”. I own journeys from research to handoff, extend design systems and use AI daily. Available for a full-time role.</p><a class="sx-cta" href="/#work">Explore the work <span aria-hidden="true">→</span></a></div>
 </section>
+<div class="shell simple-page-footer"><span>© 2026 SALMA RIYAD</span><SocialLinks/></div>
 </Base>

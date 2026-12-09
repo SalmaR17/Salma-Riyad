@@ -29,6 +29,9 @@ export default function RotatingHeadline(props) {
     }
     const [i, setI] = React.useState(0)
     const [scale, setScale] = React.useState(1)
+    const [fits, setFits] = React.useState<number[]>([])
+    const ls = props.letterSpacing ?? "-0.035em"
+    const lastLs = props.lastLetterSpacing ?? "-0.01em"
     const wrap = React.useRef(null)
     const measure = React.useRef(null)
     const word = React.useRef(null)
@@ -40,9 +43,13 @@ export default function RotatingHeadline(props) {
         if (!el || !m) return
         const fit = () => {
             let widest = 0
-            for (const c of Array.from(m.children)) widest = Math.max(widest, (c as HTMLElement).offsetWidth)
+            const kids = Array.from(m.children) as HTMLElement[]
+            const pool = props.fitMiddle ? kids.slice(0, 2) : kids
+            for (const c of pool) widest = Math.max(widest, c.offsetWidth)
             const avail = el.offsetWidth
-            setScale(widest > avail && widest > 0 ? Math.max(minScale, avail / widest) : 1)
+            const sc = widest > avail && widest > 0 ? Math.max(minScale, avail / widest) : 1
+            setScale(sc)
+            if (props.fitMiddle) setFits(kids.slice(2).map(c => c.offsetWidth * sc > avail ? avail / (c.offsetWidth * sc) : 1))
         }
         fit()
         const ro = new ResizeObserver(fit)
@@ -50,7 +57,7 @@ export default function RotatingHeadline(props) {
         const fonts = (document as any).fonts
         if (fonts && fonts.ready) fonts.ready.then(fit)
         return () => ro.disconnect()
-    }, [before, after, fontSize, minScale, phrases.join("|"), ending, props.useAccent, JSON.stringify([props.firstStyle, props.middleStyle, props.lastStyle, props.accentStyle, props.phraseStyles])])
+    }, [before, after, fontSize, minScale, phrases.join("|"), ending, props.useAccent, props.fitMiddle, ls, lastLs, JSON.stringify([props.firstStyle, props.middleStyle, props.lastStyle, props.accentStyle, props.phraseStyles])])
 
     React.useEffect(() => {
         if (isCanvas || phrases.length < 2) return
@@ -74,18 +81,18 @@ export default function RotatingHeadline(props) {
     }, [isCanvas, interval, phrases.join("|")])
 
     const fs = fontSize * scale
-    const type: React.CSSProperties = { fontFamily: "Geist, sans-serif", fontWeight: 400, fontSize: fs, lineHeight: 1.12, letterSpacing: "-0.035em", color }
+    const type: React.CSSProperties = { fontFamily: "Geist, sans-serif", fontWeight: 400, fontSize: fs, lineHeight: props.lineHeight ?? 1.12, letterSpacing: ls, color }
     const line: React.CSSProperties = { display: "block", overflow: "hidden", paddingBottom: "0.1em", marginBottom: "-0.1em" }
     return (
         <div ref={wrap} style={{ position: "relative", width: "100%", ...style }}>
             <h1 aria-label={before + " " + phrases[0] + " " + after} style={{ ...type, margin: 0 }}>
                 <span aria-hidden="true" style={{ ...line, ...first }}>{intro}</span>
-                <span aria-hidden="true" style={line}><span ref={word} style={{ ...styleFor(phrases[i % phrases.length]), display: "inline-block", whiteSpace: "normal" }}>{phrases[i % phrases.length]}</span></span>
-                <span aria-hidden="true" style={{ ...line, ...last, letterSpacing: "-0.01em" }}>{after}</span>
+                <span aria-hidden="true" style={line}><span ref={word} style={{ ...styleFor(phrases[i % phrases.length]), display: "inline-block", whiteSpace: props.fitMiddle ? "nowrap" : "normal", ...(props.fitMiddle ? { fontSize: fs * (fits[i % phrases.length] ?? 1) } : {}) }}>{phrases[i % phrases.length]}</span></span>
+                <span aria-hidden="true" style={{ ...line, ...last, letterSpacing: lastLs }}>{after}</span>
             </h1>
             <div ref={measure} aria-hidden="true" style={{ position: "absolute", visibility: "hidden", pointerEvents: "none", top: 0, left: 0, whiteSpace: "nowrap", ...type, fontSize }}>
                 <span style={{ ...first, display: "block", width: "max-content" }}>{intro}</span>
-                <span style={{ ...last, letterSpacing: "-0.01em", display: "block", width: "max-content" }}>{after}</span>
+                <span style={{ ...last, letterSpacing: lastLs, display: "block", width: "max-content" }}>{after}</span>
                 {phrases.map((t, k) => <span key={k} style={{ ...styleFor(t), display: "block", width: "max-content" }}>{t}</span>)}
             </div>
         </div>

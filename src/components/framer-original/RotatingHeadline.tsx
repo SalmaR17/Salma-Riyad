@@ -21,7 +21,10 @@ export default function RotatingHeadline(props) {
     const last = typography(props.lastStyle, "Geist", 400, color)
     const accent = typography(props.accentStyle, "Geist", 400, "#FFFFFF", true)
     const ending = props.accentText ?? "design"
-    const intro = props.useAccent !== false && ending && before.endsWith(ending)
+    const reveal = props.revealEnding && before.endsWith(props.revealEnding) ? props.revealEnding : ""
+    const intro = reveal
+        ? <>{before.slice(0, -reveal.length)}<span className="rh-reveal"><span className="rh-reveal-word">{reveal}</span></span></>
+        : props.useAccent !== false && ending && before.endsWith(ending)
         ? <>{before.slice(0, -ending.length)}<span style={accent}>{ending}</span></> : before
     const styleFor = (phrase) => {
         const override = props.phraseStyles?.find(entry => entry.phrase === phrase)
@@ -57,7 +60,7 @@ export default function RotatingHeadline(props) {
         const fonts = (document as any).fonts
         if (fonts && fonts.ready) fonts.ready.then(fit)
         return () => ro.disconnect()
-    }, [before, after, fontSize, minScale, phrases.join("|"), ending, props.useAccent, props.fitMiddle, ls, lastLs, JSON.stringify([props.firstStyle, props.middleStyle, props.lastStyle, props.accentStyle, props.phraseStyles])])
+    }, [before, after, fontSize, minScale, reveal, phrases.join("|"), ending, props.useAccent, props.fitMiddle, ls, lastLs, JSON.stringify([props.firstStyle, props.middleStyle, props.lastStyle, props.accentStyle, props.phraseStyles])])
 
     React.useEffect(() => {
         if (isCanvas || phrases.length < 2) return
@@ -91,7 +94,7 @@ export default function RotatingHeadline(props) {
                 <span aria-hidden="true" style={{ ...line, ...last, letterSpacing: lastLs }}>{after}</span>
             </h1>
             <div ref={measure} aria-hidden="true" style={{ position: "absolute", visibility: "hidden", pointerEvents: "none", top: 0, left: 0, whiteSpace: "nowrap", ...type, fontSize }}>
-                <span style={{ ...first, display: "block", width: "max-content" }}>{intro}</span>
+                <span style={{ ...first, display: "block", width: "max-content" }}>{reveal ? before : intro}</span>
                 <span style={{ ...last, letterSpacing: lastLs, display: "block", width: "max-content" }}>{after}</span>
                 {phrases.map((t, k) => <span key={k} style={{ ...styleFor(t), display: "block", width: "max-content" }}>{t}</span>)}
             </div>

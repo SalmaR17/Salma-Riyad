@@ -1,0 +1,46 @@
+---
+import fs from 'node:fs';
+import SocialLinks from './SocialLinks.astro';
+// Same links as the header (Nav.astro); Resume shows once public/resume.pdf exists
+const hasResume = fs.existsSync(new URL('../../public/resume.pdf', import.meta.url));
+const email = 'salma-riyad@outlook.com';
+---
+<footer class="hf" data-home-footer>
+  <div class="hf-panel">
+    <div class="hf-top">
+      <p class="hf-question">Have a product design role or a project in mind?</p>
+      <a class="hf-link hf-email" href={`mailto:${email}`}>{email}</a>
+    </div>
+    <div class="hf-mid">
+      <div class="hf-cta">
+        <h2 class="hf-title"><span class="hf-title-1">Let’s talk</span><span class="hf-title-2">design.</span></h2>
+        <a class="hf-link hf-mail" href={`mailto:${email}`}>Email me <span aria-hidden="true">→</span></a>
+      </div>
+      <nav class="hf-nav" aria-label="Footer">
+        <a class="hf-link" href="/#work">Work</a>
+        <a class="hf-link" href="/about">About</a>
+        <a class="hf-link" href="/contact">Contact</a>
+        {hasResume && <a class="hf-link" href="/resume.pdf" target="_blank" rel="noopener">Resume</a>}
+      </nav>
+    </div>
+    <div class="hf-bottom">
+      <span class="hf-copy">© 2026 Salma Riyad</span>
+      <SocialLinks/>
+    </div>
+  </div>
+</footer>
+<script>
+  // Slide the lime panel up once its slot reaches the viewport. Only the panel moves (transform), so nothing reflows.
+  const footer = document.querySelector('[data-home-footer]');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (footer && !reduced && 'IntersectionObserver' in window) {
+    footer.classList.add('hf-armed');
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        footer.classList.add('hf-in');
+        io.disconnect();
+      }
+    }, { rootMargin: '0px 0px -12% 0px' });
+    io.observe(footer);
+  }
+</script>

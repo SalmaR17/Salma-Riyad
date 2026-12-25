@@ -1,10 +1,22 @@
 ---
-// Temporary review page for the redesign. Not linked, not indexed. Remove before going live.
+// New Home, built section by section. Not linked, not indexed. Replaces index.astro when Salma approves going live.
 import Site from '../layouts/Site.astro';
-import ProjectVideo from '../components/ProjectVideo.astro';
+import ProjectRow from '../components/ProjectRow.astro';
+import { projects } from '../data/projects';
 ---
-<Site title="Redesign preview — Salma Riyad" draft={true}>
-  <div style="padding:24px var(--margin) 0">
-    <ProjectVideo src="/media/atlas/hero.mp4" poster="/media/atlas/hero-poster.webp" alt="Atlas on a laptop: creating a package, setting its price, switching from light to dark mode and publishing" />
-  </div>
+<Site draft={true}>
+  <section class="home-hero">
+    <h1 class="t-display">I design digital products for complex worlds.</h1>
+    <div class="home-hero-row">
+      <p class="home-hero-role">Product Designer</p>
+      <div class="home-hero-intro">
+        <p class="t-intro">I design complex B2B and enterprise products, turning many users, rules and data into clear, scalable experiences, from research to handoff.</p>
+        <a class="link" href="#work">Explore the work ↓</a>
+      </div>
+    </div>
+  </section>
+  <section class="home-work" id="work">
+    <h2 class="t-section">Selected work</h2>
+    <div class="project-list">{projects.map((project) => <ProjectRow project={project} />)}</div>
+  </section>
 </Site>

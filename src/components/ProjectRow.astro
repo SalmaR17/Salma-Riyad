@@ -1,0 +1,15 @@
+---
+import ProjectVideo from './ProjectVideo.astro';
+const { project: p } = Astro.props;
+---
+<a class="project-row" href={p.href}>
+  {p.video
+    ? <ProjectVideo src={p.video} poster={p.image} alt={p.alt} />
+    : <div class="project-media"><img src={p.image} width="1920" height="1200" alt={p.alt} loading="lazy" decoding="async" /></div>}
+  <div class="project-info">
+    <h3 class="project-title"><span class="num">{p.n}</span> {p.title}</h3>
+    <p class="project-text">{p.text}</p>
+    <ul class="project-tags">{p.tags.map((t: string) => <li>{t}</li>)}</ul>
+    <span class="project-more">View project <span class="arrow" aria-hidden="true">→</span></span>
+  </div>
+</a>

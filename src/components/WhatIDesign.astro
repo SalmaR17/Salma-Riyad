@@ -1,0 +1,15 @@
+---
+const lines = ['Digital products', 'Design systems', 'User journeys', 'Dashboards', 'Enterprise tools', 'AI experiences'];
+---
+<section class="home-design">
+  <h2 class="home-label">What I design</h2>
+  <ul class="design-list t-section" data-design-list>
+    {lines.map((l, i) => <li class:list={{ active: i === 0 }}>{l}</li>)}
+  </ul>
+</section>
+<script>
+  // The last line pointed at stays red
+  const list = document.querySelector('[data-design-list]');
+  const items = list ? [...list.children] : [];
+  items.forEach((li) => li.addEventListener('pointerenter', () => items.forEach((x) => x.classList.toggle('active', x === li))));
+</script>

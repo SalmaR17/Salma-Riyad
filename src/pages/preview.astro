@@ -2,6 +2,7 @@
 // New Home, built section by section. Not linked, not indexed. Replaces index.astro when Salma approves going live.
 import Site from '../layouts/Site.astro';
 import ProjectRow from '../components/ProjectRow.astro';
+import WhatIDesign from '../components/WhatIDesign.astro';
 import { projects } from '../data/projects';
 ---
 <Site draft={true}>
@@ -18,5 +19,11 @@ import { projects } from '../data/projects';
   <section class="home-work" id="work">
     <h2 class="t-section">Selected work</h2>
     <div class="project-list">{projects.map((project) => <ProjectRow project={project} />)}</div>
+  </section>
+  <WhatIDesign />
+  <section class="home-about">
+    <p class="home-label">About</p>
+    <h2 class="t-section">Curious by nature.<br />Structured by design.</h2>
+    <a class="button" href="/about">More about me</a>
   </section>
 </Site>

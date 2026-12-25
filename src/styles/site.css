@@ -141,4 +141,17 @@ button{font:inherit;letter-spacing:inherit;color:inherit}
 .project-media.screen{display:grid;place-items:center}
 .project-media.screen>video{width:88%;height:auto;border-radius:var(--radius-screen)}
 
+/* home: what I design, about */
+.home-label{font-size:16px;line-height:24px;font-weight:500;color:var(--text-secondary)}
+.home-design{display:flex;flex-wrap:wrap;gap:24px 0;padding:var(--space-closing) var(--margin) 0}
+.home-design>h2{flex:1 1 200px}
+.design-list{flex:3 1 340px;min-width:0;line-height:1;color:var(--display-inactive)}
+.design-list li{width:fit-content;max-width:100%;padding-right:.1em;transition:color var(--t-hover) var(--ease)}
+.design-list .active{color:var(--accent)}
+.home-about{padding:var(--space-closing) var(--margin) 0}
+.home-about h2{margin-top:48px}
+@media (max-width:480px){.home-about h2{font-size:min(9.2vw,40px)}}      /* keeps it on two lines */
+.button{display:inline-flex;align-items:center;min-height:44px;margin-top:48px;padding:0 16px;background:var(--ink);color:#fff;border-radius:var(--radius-button);font-size:14px;transition:transform var(--t-press) var(--ease)}
+.button:active{transform:scale(.97)}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}.project-row:hover .project-media>*,.project-row:hover .arrow{transform:none}}

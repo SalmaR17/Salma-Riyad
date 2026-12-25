@@ -3,14 +3,34 @@
 const { src, poster, alt, screen = false } = Astro.props;
 ---
 <div class:list={["project-media", { screen }]}>
-  <video src={src} poster={poster} width="1920" height="1200" muted loop playsinline autoplay preload="metadata" role="img" aria-label={alt} data-project-video></video>
+  <video src={src} poster={poster} width="1920" height="1200" muted loop playsinline autoplay preload="auto" role="img" aria-label={alt} data-project-video></video>
 </div>
 <script>
   const still = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const videos = document.querySelectorAll<HTMLVideoElement>('[data-project-video]');
-  const apply = () => videos.forEach((v) => {
-    if (still.matches) { v.autoplay = false; v.pause(); v.currentTime = 0; } else v.play().catch(() => {});
+  const videos = [...document.querySelectorAll<HTMLVideoElement>('[data-project-video]')];
+  const inView = new WeakSet<HTMLVideoElement>();
+  const sync = (v: HTMLVideoElement) => {
+    if (still.matches) { v.autoplay = false; v.pause(); v.currentTime = 0; return; }
+    if (!inView.has(v)) { v.pause(); return; }
+    v.muted = true; // some browsers only allow autoplay when this is set from script
+    v.play().catch(() => {});
+  };
+  const all = () => videos.forEach(sync);
+  // Play while on screen, so the browser isn't running several videos nobody sees
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+    const v = e.target as HTMLVideoElement;
+    if (e.isIntersecting) inView.add(v); else inView.delete(v);
+    sync(v);
+  }), { rootMargin: '200px 0px' });
+  videos.forEach((v) => {
+    io.observe(v);
+    v.addEventListener('canplay', () => { if (v.paused) sync(v); });
+    // Only fires when the browser couldn't loop by itself
+    v.addEventListener('ended', () => { v.load(); sync(v); });
   });
-  apply();
-  still.addEventListener('change', apply);
+  still.addEventListener('change', all);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) all(); });
+  window.addEventListener('pageshow', all);
+  // If autoplay was blocked (battery saver, for example), the first touch, click or key starts it
+  ['pointerup', 'keydown'].forEach((t) => window.addEventListener(t, all, { once: true, passive: true }));
 </script>

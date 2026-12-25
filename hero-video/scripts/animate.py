@@ -1,5 +1,5 @@
 """Atlas hero: 7 second loop. Change timing in state(), colours in compose.py (BG).
-python animate.py mp4 | gif | poster | frames OUT_DIR t1 t2 ..."""
+python animate.py mp4 | gif | poster | screen | frames OUT_DIR t1 t2 ..."""
 import sys, os, subprocess, numpy as np, cv2
 from PIL import Image
 from concurrent.futures import ThreadPoolExecutor
@@ -69,17 +69,23 @@ class Renderer:
         s.k = w/W; s.base = shrink(PL8, (w, round(H*s.k))); s.o = [round(v*s.k) for v in (RX, RY, RX1, RY1)]
     def __call__(s, t):
         f = s.base.copy(); x, y, x1, y1 = s.o; f[y:y1, x:x1] = shrink(master_region(t), (x1-x, y1-y)); return f
-def frames(w, fps):
-    R = Renderer(w); n = round(DUR*fps); cv2.setNumThreads(1)
+class Screen:
+    """The UI only, without the laptop."""
+    def __init__(s, w): s.size = (w, round(w/1.6))
+    def __call__(s, t): scr, c = state(t); return shrink(cursor(scr, *c), s.size)
+def frames(w, fps, kind=None):
+    R = (kind or Renderer)(w); n = round(DUR*fps); cv2.setNumThreads(1)
     with ThreadPoolExecutor(os.cpu_count()) as ex:
         for i in range(0, n, 16): yield from ex.map(lambda j: R(j/fps), range(i, min(i+16, n)))
 
-def mp4():
+def mp4(name='hero', kind=None):
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', '1920x1200', '-r', '60', '-i', '-',
         '-vf', 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int+bicubic,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '15', '-profile:v', 'high',
-        '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv', '-movflags', '+faststart', '-an', f'{OUT}/hero.mp4'], stdin=subprocess.PIPE)
-    for f in frames(1920, 60): p.stdin.write(f.tobytes())
+        '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv', '-movflags', '+faststart', '-an', f'{OUT}/{name}.mp4'], stdin=subprocess.PIPE)
+    for f in frames(1920, 60, kind): p.stdin.write(f.tobytes())
     p.stdin.close(); assert p.wait() == 0
+def screen():
+    mp4('screen', Screen); cv2.imwrite(f'{OUT}/screen-poster.png', Screen(1920)(0))
 def gif(w=1600):
     fs = list(frames(w, 20)); assert len(fs) == 140
     # one palette from light, dark, wipe and crossfade frames; the exact background colour is locked in
@@ -104,6 +110,7 @@ def gif(w=1600):
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True); cmd = sys.argv[1]
     if cmd == 'mp4': mp4()
+    if cmd == 'screen': screen()
     if cmd == 'gif': gif(*map(int, sys.argv[2:]))
     if cmd == 'poster': cv2.imwrite(f'{OUT}/hero-poster.png', Renderer(1920)(0))
     if cmd == 'frames':

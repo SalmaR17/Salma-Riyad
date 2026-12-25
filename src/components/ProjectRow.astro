@@ -4,7 +4,7 @@ const { project: p } = Astro.props;
 ---
 <a class="project-row" href={p.href}>
   {p.video
-    ? <ProjectVideo src={p.video} poster={p.image} alt={p.alt} />
+    ? <ProjectVideo screen src={p.video} poster={p.image} alt={p.alt} />
     : <div class="project-media"><img src={p.image} width="1920" height="1200" alt={p.alt} loading="lazy" decoding="async" /></div>}
   <div class="project-info">
     <h3 class="project-title"><span class="num">{p.n}</span> {p.title}</h3>

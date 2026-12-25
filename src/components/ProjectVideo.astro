@@ -1,8 +1,8 @@
 ---
-// Looping project video in the shared grey box. Reduced motion shows the still first frame instead.
-const { src, poster, alt } = Astro.props;
+// Looping project video in the shared grey box. `screen` is for videos of the UI only, which sit inside the box with space around them. Reduced motion shows the still first frame instead.
+const { src, poster, alt, screen = false } = Astro.props;
 ---
-<div class="project-media">
+<div class:list={["project-media", { screen }]}>
   <video src={src} poster={poster} width="1920" height="1200" muted loop playsinline autoplay preload="metadata" role="img" aria-label={alt} data-project-video></video>
 </div>
 <script>

@@ -1,14 +1,42 @@
 ---
-import socials from '../data/framerSocials.json';
-const links = [['LinkedIn', 'linkedin'], ['Instagram', 'instagram'], ['GitHub', 'github']] as const;
+import fs from 'node:fs';
+import SocialLinks from './SocialLinks.astro';
+// Same links as the header; Resume shows once public/resume.pdf exists
+const hasResume = fs.existsSync(new URL('../../public/resume.pdf', import.meta.url));
+const email = 'salma-riyad@outlook.com';
 ---
-<footer class="site-footer">
-  <div class="site-footer-name" aria-hidden="true">Salma Riyad</div>
-  <div class="site-footer-row">
-    <span>© 2026 Salma Riyad</span>
-    <div class="site-footer-links">
-      {links.map(([label, key]) => <a class="link" href={socials.icons[key].href} target="_blank" rel="noopener noreferrer">{label}</a>)}
+<footer class="site-footer on-black" data-footer>
+  <div class="footer-panel">
+    <div class="footer-top">
+      <p>Have a product design role or a project in mind?</p>
+      <a class="footer-link footer-email" href={`mailto:${email}`}>{email}</a>
     </div>
-    <a class="link" href="#top">Back to top ↑</a>
+    <div class="footer-mid">
+      <div class="footer-cta">
+        <h2 class="footer-title"><span>Let’s talk</span> <span>design.</span></h2>
+        <a class="footer-link footer-mail" href={`mailto:${email}`}>Email me <span aria-hidden="true">→</span></a>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a class="footer-link" href="/#work">Work</a>
+        <a class="footer-link" href="/about">About</a>
+        <a class="footer-link" href="/contact">Contact</a>
+        {hasResume && <a class="footer-link" href="/resume.pdf" target="_blank" rel="noopener">Resume</a>}
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Salma Riyad</span>
+      <SocialLinks />
+    </div>
   </div>
 </footer>
+<script>
+  // The panel slides up once its place reaches the viewport, or as soon as something in it gets focus.
+  const footer = document.querySelector('[data-footer]');
+  if (footer && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    footer.classList.add('armed');
+    const show = () => { footer.classList.add('in'); io.disconnect(); };
+    const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) show(); }, { rootMargin: '0px 0px -12% 0px' });
+    io.observe(footer);
+    footer.addEventListener('focusin', show, { once: true });
+  }
+</script>

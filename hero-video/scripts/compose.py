@@ -2,7 +2,7 @@
 python compose.py stills   -> stills/pricing-light.png, stills/pricing-dark.png"""
 import sys, os, numpy as np, cv2
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BG = (0xF7, 0xF6, 0xF3)
+BG = (0xEC, 0xEC, 0xEA)                 # same grey as the project box on the site
 W, H = 4000, 2500                       # master frame
 DX, DY, DW, DH = 560, 209, 2880, 1800   # display inside the master (1440x900 at 2x)
 BAR, SIDE = 48, 232                     # fixed top bar and side menu, in 1440 px space
@@ -24,7 +24,7 @@ def plate():
     # fade the faint shadow residue to nothing before the borders, so the edge is exactly the hex colour
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     edge = np.minimum(np.minimum(xx, W-1-xx)/250, np.minimum(yy, H-1-yy)/110)
-    e = np.clip(edge, 0, 1); al *= e*e*(3-2*e); al = np.where(al < .012, 0, al)
+    e = np.clip(edge, 0, 1); al *= e*e*(3-2*e); al = np.clip(al-.012, 0, 1)/.988
     bg = np.array(BG[::-1], np.float32)
     # the render is straight alpha (PNG)
     return im[..., :3]*255*al[..., None] + bg*(1-al[..., None]), mask[..., None]

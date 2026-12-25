@@ -1,0 +1,14 @@
+---
+import socials from '../data/framerSocials.json';
+const links = [['LinkedIn', 'linkedin'], ['Instagram', 'instagram'], ['GitHub', 'github']] as const;
+---
+<footer class="site-footer">
+  <div class="site-footer-name" aria-hidden="true">Salma Riyad</div>
+  <div class="site-footer-row">
+    <span>© 2026 Salma Riyad</span>
+    <div class="site-footer-links">
+      {links.map(([label, key]) => <a class="link" href={socials.icons[key].href} target="_blank" rel="noopener noreferrer">{label}</a>)}
+    </div>
+    <a class="link" href="#top">Back to top ↑</a>
+  </div>
+</footer>

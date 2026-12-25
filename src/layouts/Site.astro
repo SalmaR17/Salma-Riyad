@@ -3,7 +3,7 @@ import '../styles/site.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 const { title = 'Salma Riyad — Product Designer', description = 'Product designer for complex B2B tools in industrial software and finance.', draft = false, smallFooter = false, social: given = null } = Astro.props;
-const social = given ?? { title, url: new URL(Astro.url.pathname, 'https://www.salmariyad.com').href, image: 'https://www.salmariyad.com/og-image.jpg', imageAlt: 'Salma Riyad, Product Designer: product designer for complex B2B tools in industrial software and finance.' };
+const social = given ?? { title, url: new URL(Astro.url.pathname, 'https://www.salmariyad.com').href, image: 'https://www.salmariyad.com/og-image.jpg?v=2', imageAlt: 'Salma Riyad, Product Designer: product designer for complex B2B tools in industrial software and finance.' };
 ---
 <!doctype html>
 <html lang="en">

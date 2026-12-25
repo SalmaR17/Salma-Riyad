@@ -179,6 +179,14 @@ button{font:inherit;letter-spacing:inherit;color:inherit}
 .case-text{display:flex;flex-direction:column;gap:12px;max-width:680px}
 .case-text p,.case-part>p{max-width:680px;text-wrap:pretty}
 .case-note{max-width:680px;color:var(--text-secondary);text-wrap:pretty}
+.case-list{display:flex;flex-direction:column;gap:12px;max-width:680px;text-wrap:pretty}
+.case-list strong{font-weight:600}
+.case-note strong{display:block;font-weight:600;color:var(--ink)}
+.case-jump{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:16px}
+.case-steps{display:flex;flex-wrap:wrap;gap:8px 12px}
+.case-steps li{display:flex;gap:12px}
+.case-steps li:not(:last-child)::after{content:'→' / '';color:var(--text-secondary)}
+.case-steps small{display:block;font-size:14px;line-height:20px;color:var(--text-secondary)}
 .case-part{margin-top:80px}
 .case-part h3{max-width:340px}
 .case-table{width:100%;border-collapse:collapse}
@@ -196,7 +204,8 @@ button{font:inherit;letter-spacing:inherit;color:inherit}
 .case-gallery{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--margin);padding:48px var(--margin) 16px}
 .case-gallery figure{flex:0 0 min(920px,84vw);scroll-snap-align:start}
 .case-gallery .case-shot{height:clamp(260px,44vw,620px)}
-.case-gallery figcaption{padding-top:12px;color:var(--text-secondary)}
+.case-gallery figcaption{display:grid;padding-top:12px;color:var(--text-secondary);text-wrap:pretty}
+.case-gallery figcaption strong{color:var(--ink);font-weight:600}
 .case-gallery .case-shot:focus-visible,.decision-screen .case-shot:focus-visible{outline-offset:-2px}
 
 .decisions{display:grid;grid-template-columns:4fr 8fr;gap:24px var(--gap);padding:48px var(--margin) 0}
@@ -234,6 +243,9 @@ html:has(dialog[open]){overflow:hidden}
 }
 @media (max-width:700px){
   .case-intro,.case-cols,.case-cols-2{grid-template-columns:1fr}
+  .case-steps{flex-direction:column}
+  .case-steps li:not(:last-child)::after{content:none}
+  .case-steps li+li::before{content:'↓' / '';color:var(--text-secondary)}
   .case-table{font-size:14px;line-height:20px}
   .case-table th,.case-table td{padding-right:12px}
 }

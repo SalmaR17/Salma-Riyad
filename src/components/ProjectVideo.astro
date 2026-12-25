@@ -1,9 +1,9 @@
 ---
 // Looping project video in the shared grey box. `screen` is for videos of the UI only, which sit inside the box with space around them. Reduced motion shows the still first frame instead.
-const { src, poster, alt, screen = false } = Astro.props;
+const { src, poster, alt, screen = false, width = 1920, height = 1200, preload = 'auto' } = Astro.props;
 ---
-<div class:list={["project-media", { screen }]}>
-  <video src={src} poster={poster} width="1920" height="1200" muted loop playsinline autoplay preload="auto" role="img" aria-label={alt} data-project-video></video>
+<div class:list={["project-media", { screen }]} style={`aspect-ratio:${width}/${height}`}>
+  <video src={src} poster={poster} width={width} height={height} muted loop playsinline autoplay preload={preload} role="img" aria-label={alt} data-project-video></video>
 </div>
 <script>
   const still = window.matchMedia('(prefers-reduced-motion: reduce)');

@@ -3,8 +3,15 @@ import fs from 'node:fs';
 import SocialLinks from './SocialLinks.astro';
 // Same links as the header; Resume shows once public/resume.pdf exists
 const hasResume = fs.existsSync(new URL('../../public/resume.pdf', import.meta.url));
+const { small = false } = Astro.props;      // small: Contact already says the rest on the page
 const email = 'salma-riyad@outlook.com';
 ---
+{small ? (
+<footer class="footer-small footer-bottom">
+  <span>© 2026 Salma Riyad</span>
+  <SocialLinks />
+</footer>
+) : (
 <footer class="site-footer on-black" data-footer>
   <div class="footer-panel">
     <div class="footer-top">
@@ -29,6 +36,7 @@ const email = 'salma-riyad@outlook.com';
     </div>
   </div>
 </footer>
+)}
 <script>
   // The panel slides up once its place reaches the viewport, or as soon as something in it gets focus.
   const footer = document.querySelector('[data-footer]');

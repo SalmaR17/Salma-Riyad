@@ -105,6 +105,7 @@ button{font:inherit;letter-spacing:inherit;color:inherit}
 
 /* project media: the box and the video share one grey, so the edge disappears */
 .project-media{background:var(--project-bg);border-radius:var(--radius-block);overflow:hidden;aspect-ratio:16/10}
+.project-media.plain{background:none;border-radius:0}
 .project-media>video,.project-media>img{width:100%;height:100%;object-fit:cover}
 
 /* home: hero */

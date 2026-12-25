@@ -1,146 +1,137 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Stage from '../../components/Stage.astro';
-import ScreenGrid from '../../components/ScreenGrid.astro';
-import ScreenLightbox from '../../components/ScreenLightbox.astro';
-import {sketches,iteration,decisions,flow,edges,system} from '../../data/atlas';
-const description='Bringing API sales into an existing marketplace: the publisher flow for configuring, pricing and publishing API packages, with a live price preview and clear system status.';
-const social={title:'Atlas API Packages: making API pricing packages configurable without guesswork',url:'https://www.salmariyad.com/work/atlas',image:'https://www.salmariyad.com/framer-original/atlas-social.jpg',imageAlt:'Laptop showing the Atlas pricing step with a monthly price preview'};
+import Site from '../../layouts/Site.astro';
+import ProjectVideo from '../../components/ProjectVideo.astro';
+import CaseSection from '../../components/CaseSection.astro';
+import CaseGallery from '../../components/CaseGallery.astro';
+import DecisionViewer from '../../components/DecisionViewer.astro';
+import ShotDialog from '../../components/ShotDialog.astro';
+import NextProject from '../../components/NextProject.astro';
+import { sketches, iteration, decisions, flow, edges, system } from '../../data/atlas';
+const description = 'Bringing API sales into an existing marketplace: the publisher flow for configuring, pricing and publishing API packages, with a live price preview and clear system status.';
+const social = { title: 'Atlas API Packages: making API pricing packages configurable without guesswork', url: 'https://www.salmariyad.com/work/atlas', image: 'https://www.salmariyad.com/framer-original/atlas-social.jpg', imageAlt: 'Laptop showing the Atlas pricing step with a monthly price preview' };
+const facts = [
+  ['Role', 'UX/UI Designer. I joined to design the missing flows and plan the path to release.'],
+  ['Team', 'Product lead, product owner, 2 developers, DevOps, business stakeholders'],
+  ['Duration', '3 months, 2026. The project had started 6 months earlier.'],
+  ['Status', 'In development, release planned January 2027'],
+  ['Scope', 'Create, edit and publish packages, pricing-model library, error and edge states, light and dark themes'],
+  ['Tools', 'Figma, IBM Carbon v11, GitHub, VS Code, MCP with Claude and ChatGPT'],
+];
+const problems = [
+  ['A', 'Hidden cost', 'A price per API call didn’t show what a tier costs per month.'],
+  ['B', 'Unclear system status', 'New, edited and live packages looked the same, so unsaved work went unnoticed.'],
+  ['C', 'Late validation', 'Rules such as the 5-package limit only appeared as errors at the end.'],
+];
+const findings = [
+  ['Per-call rates are abstract', 'Live price preview next to the inputs'],
+  ['The API identifier changed between steps', 'One identifier carried through every step'],
+  ['Save states looked the same', 'A status tag for every package state'],
+  ['Rules appeared only as errors', 'Constraints stated up front, errors prevented early'],
+];
+const concepts = [
+  ['Rejected', 'One long form', 'Easy to scan, but tiers make it endless.'],
+  ['Chosen', 'Stepper with live preview', 'One task per step, cost always visible. Trade-off: an extra Review step.'],
+  ['Kept for editing', 'Summary with drawers', 'Fast for repeat edits, reused as edit links in Review.'],
+];
+const ai = [
+  ['Discovery', 'Synthesised notes and tickets, competitor analysis', 'Validated findings against sources'],
+  ['Architecture', 'Feasibility and complexity audits', 'Defined rules, states and naming'],
+  ['Ideation', 'Layout variations, prototype walkthroughs', 'Chose the concept and trade-offs'],
+  ['Reviews', 'Turned 21 stakeholder comments into a change list, mock-ups for reviews', 'Prioritised what to act on'],
+  ['Design QA', 'Audited ~50 screens against Carbon v11, bound ~260 colours to tokens, checked contrast', 'Reviewed every change in screenshots'],
+  ['Handoff', 'Drafted tickets, acceptance criteria and sub-issues', 'Edited and owned every ticket'],
+];
+const learned = [
+  ['Designing into an existing system', 'The marketplace wasn’t built for APIs, so consistent naming and states mattered more than any single screen.'],
+  ['Designing for change', 'A modular flow absorbed a major scope cut without a redesign.'],
+  ['Financial rules', 'Every number needs its consequence next to it, and publishing must be explicit.'],
+  ['Working with AI', 'It sped up audits across many screens, but reviewing its output was part of the job.'],
+];
 ---
-<Base title="Atlas API Packages case study — Salma Riyad" description={description} social={social}>
-<div class="shell case-config case-atlas">
-<header class="page-hero"><a class="back" href="/#work">← Selected work</a><div class="eyebrow">Fintech | B2B SaaS | Product design</div><h1>Atlas API Packages</h1><p class="sub">Making API pricing packages configurable without guesswork.</p><p class="note">Anonymised: “Atlas” is a fictional fintech. Product names, data, codes and visual identity are changed; the UI is rebuilt on IBM’s public Carbon design system.</p></header>
-<div id="prototype"><Stage large variant="atlas"/></div>
-<nav class="jump-links"><a href="#decisions">Key decisions ↓</a><a href="#ai">AI-assisted workflow ↓</a></nav>
+<Site title="Atlas API Packages case study — Salma Riyad" description={description} social={social}>
+  <header class="case-hero">
+    <a class="link" href="/#work">← Selected work</a>
+    <h1 class="t-display">Atlas API Packages</h1>
+    <div class="case-intro">
+      <ul><li>Fintech</li><li>B2B SaaS</li><li>Product design</li></ul>
+      <div>
+        <p class="t-intro">Making API pricing packages configurable without guesswork.</p>
+        <p class="t-small">Anonymised: “Atlas” is a fictional fintech. Product names, data, codes and visual identity are changed; the UI is rebuilt on IBM’s public Carbon design system.</p>
+      </div>
+    </div>
+    <ProjectVideo src="/media/atlas/hero.mp4" poster="/media/atlas/hero-poster.webp" alt="Laptop showing Atlas: creating a package, setting its price, switching from light to dark mode and publishing" />
+  </header>
 
-<section class="case-row"><div><div class="index">01</div><h2>Overview</h2><h3>The project at a glance</h3></div><div class="facts">
-<div class="fact"><span>Role</span><span>Product designer. Joined to design the missing flows and plan the path to release.</span></div>
-<div class="fact"><span>Team</span><span>Product owner, 2 developers, DevOps, business stakeholders</span></div>
-<div class="fact"><span>Duration</span><span>3 months, 2026. The project had started 6 months earlier.</span></div>
-<div class="fact"><span>Status</span><span>In development, release planned January 2027</span></div>
-<div class="fact"><span>Scope</span><span>Create, edit and publish packages, pricing-model library, error and edge states, light and dark themes</span></div>
-<div class="fact"><span>Tools</span><span>Figma, IBM Carbon v11, GitHub Copilot, ChatGPT, MCP</span></div>
-</div></section>
+  <CaseSection n="01" label="Overview" title="The project at a glance">
+    <p class="case-lead">APIs used to sit in a separate catalogue and were only offered for free. The business decided to sell them inside the main marketplace, which wasn’t built for them.</p>
+    <dl class="case-cols">{facts.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+  </CaseSection>
 
-<section class="case-row"><div><div class="index">02</div><h2>Context</h2><h3>API sales moved into a marketplace that wasn’t built for them</h3></div><div>
-<p>APIs used to sit in a separate catalogue and were only offered for free. The business decided to sell them inside the main marketplace. When I joined, the product team had been working on the integration for six months. I took over the design of the missing flows and planned the workflow from design to handoff and release.</p>
-<ol class="av-timeline" aria-label="Project timeline">
-<li class="is-past"><span class="av-label">Before I joined · 6 months</span><span>Product discovery and requirements</span></li>
-<li><span class="av-label">My part · 3 months</span><span>Audit and plan the design work</span></li>
-<li><span class="av-label">Design</span><span>Flows, UI and states</span></li>
-<li><span class="av-label">Handoff</span><span>Tickets and acceptance criteria</span></li>
-<li><span class="av-label">QA</span><span>Follow-up with developers</span></li>
-<li class="is-next"><span class="av-label">January 2027</span><span>Release (planned)</span></li>
-</ol>
-</div></section>
+  <CaseSection n="02" label="Problem" title="Three gaps made pricing error-prone">
+    <p class="case-lead">Publishers had to configure delivery, pricing and package details without any feedback on the result.</p>
+    <div class="case-cols">{problems.map(([k, t, d]) => <div><span class="case-kicker">{k}</span><h3>{t}</h3><p>{d}</p></div>)}</div>
+  </CaseSection>
 
-<section class="case-row"><div><div class="index">03</div><h2>Problem</h2><h3>Three gaps made pricing error-prone</h3></div><div>
-<p>Publishers had to configure delivery, pricing and package details without any feedback on the result.</p>
-<div class="av-cards">
-<div class="av-card"><span class="av-label">01</span><strong>Hidden cost</strong><span>A price per API call didn’t show what a tier costs per month.</span></div>
-<div class="av-card"><span class="av-label">02</span><strong>Unclear system status</strong><span>New, edited and live packages looked the same, so unsaved work went unnoticed.</span></div>
-<div class="av-card"><span class="av-label">03</span><strong>Late validation</strong><span>Rules such as the 5-package limit only appeared as errors at the end.</span></div>
-</div>
-</div></section>
+  <CaseSection n="03" label="Discovery" title="What research showed, and what it changed">
+    <p class="case-lead">I interviewed all stakeholders (product owner, developers, DevOps and business), reviewed support tickets, mapped every field through the flow and benchmarked Stripe and RapidAPI.</p>
+    <table class="case-table">
+      <thead><tr><th scope="col">Finding</th><th scope="col">Design decision</th></tr></thead>
+      <tbody>{findings.map(([a, b]) => <tr><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody>
+    </table>
+    <div class="case-text">
+      <h3>Mapping the rules and states before the screens</h3>
+      <p>Max 5 packages per product, 1 trial, 1 one-off, at least 1 package. Each subscription has 2 to 10 uniquely named tiers. Delivery and pricing model lock once a package is published. Only publishers create and publish packages, so there is no approval step.</p>
+      <p>A new or edited package goes through Review to the package list, where it stays New unsaved or Unsaved changes. Save and publish makes it Active. Discard changes removes a new package or restores the last published version.</p>
+    </div>
+  </CaseSection>
 
-<section class="case-row"><div><div class="index">04</div><h2>Discovery</h2><h3>What research showed, and what it changed</h3></div><div>
-<p>I interviewed all stakeholders (product owner, developers, DevOps and business), reviewed support tickets, mapped every field through the flow and benchmarked Stripe and RapidAPI.</p>
-<div class="av-table" role="table" aria-label="Findings and design decisions">
-<div class="av-tr av-th" role="row"><span role="columnheader">Finding</span><span role="columnheader">Design decision</span></div>
-<div class="av-tr" role="row"><span role="cell">Per-call rates are abstract</span><span role="cell">Live price preview next to the inputs</span></div>
-<div class="av-tr" role="row"><span role="cell">The API identifier changed between steps</span><span role="cell">One identifier carried through every step</span></div>
-<div class="av-tr" role="row"><span role="cell">Save states looked the same</span><span role="cell">A status tag for every package state</span></div>
-<div class="av-tr" role="row"><span role="cell">Rules appeared only as errors</span><span role="cell">Constraints stated up front, errors prevented early</span></div>
-</div>
-<p class="av-ai"><span class="av-label">AI support</span>Synthesising interview notes and tickets, competitor analysis. I checked every output against the source.</p>
-</div></section>
+  <CaseSection n="04" label="Ideation" title="Three concepts, one deliberate trade-off">
+    <p class="case-lead">I compared the concepts on learnability for first-time publishers, efficiency for repeat edits and build effort.</p>
+    <div class="case-cols">{concepts.map(([k, t, d]) => <div><span class:list={['case-kicker', { num: k === 'Chosen' }]}>{k}</span><h3>{t}</h3><p>{d}</p></div>)}</div>
+    <Fragment slot="after">
+      <CaseGallery items={sketches} label="Wireframe and sketches" />
+      <div class="case-grid case-part">
+        <h3>When the scope was cut, I simplified instead of restarting</h3>
+        <p>My first version supported many pricing models. Stakeholders found it confusing and senior management rejected the pitch. The business chose a monthly subscription plus a free option. Because the stepper kept delivery, pricing and details separate, I removed options without rebuilding the flow.</p>
+      </div>
+      <CaseGallery items={iteration} label="First iteration and final pricing step" />
+    </Fragment>
+  </CaseSection>
 
-<section class="case-row"><div><div class="index">05</div><h2>Information architecture</h2><h3>Mapping the rules and states before the screens</h3></div><div>
-<p>Max 5 packages per product, 1 trial, 1 one-off, at least 1 package. Each subscription has 2 to 10 uniquely named tiers. Delivery and pricing model lock once a package is published. Only publishers create and publish packages, so there is no approval step.</p>
-<div class="av-flow" aria-label="Package lifecycle">
-<div class="av-node">Create or edit package</div>
-<div class="av-node">Review</div>
-<div class="av-node">Package list<span class="av-tags"><span class="av-tag">New unsaved</span><span class="av-tag">Unsaved changes</span></span></div>
-<div class="av-node av-action">Save and publish package</div>
-<div class="av-node av-end"><span class="av-tag is-active">Active</span></div>
-</div>
-<p class="av-small">Discard changes removes a new package or restores the last published version.</p>
-<p class="av-ai"><span class="av-label">AI support</span>Feasibility checks and complexity audits of the flow.</p>
-</div></section>
+  <CaseSection n="05" label="Solution" title="Four design decisions that removed guesswork" id="decisions">
+    <p class="case-lead">Choose a decision to see the screen behind it.</p>
+    <Fragment slot="after">
+      <DecisionViewer items={decisions} />
+      <div class="case-grid case-part"><h3>End-to-end flow</h3><p>From the package list to a published package.</p></div>
+      <CaseGallery items={flow} label="End-to-end flow" />
+      <div class="case-grid case-part"><h3>Editing and edge cases</h3><p>Collapsed tiers open with Edit tier, locked fields explain why, and manual approval, pricing off and the package limit each have their own state.</p></div>
+      <CaseGallery items={edges} label="Editing and edge cases" />
+      <div class="case-grid case-part">
+        <h3>Design system and accessibility</h3>
+        <div class="case-text">
+          <p>Every control is an IBM Carbon v11 component and every colour a theme token, so light and dark come from one set. I added three components Carbon lacks: the expandable package card, the price preview and the collapsed tier row.</p>
+          <p>All text pairs meet 4.5:1 contrast in both themes, except the search placeholder, which I flagged with a fix. Touch targets are 32 to 40 px, above the 24 px minimum. Status is never shown by colour alone.</p>
+        </div>
+      </div>
+      <CaseGallery items={system} label="Components and dark theme" />
+      <div class="case-grid case-part"><h3>Handoff</h3><p>I wrote the GitHub tickets with requirements, acceptance criteria and linked references, split the work into issues and sub-issues for developers and DevOps, handed over specs, states and error copy, and followed up until QA.</p></div>
+    </Fragment>
+  </CaseSection>
 
-<section class="case-row"><div><div class="index">06</div><h2>Ideation</h2><h3>Three concepts, one deliberate trade-off</h3></div><div>
-<p>I compared the concepts on learnability for first-time publishers, efficiency for repeat edits and build effort.</p>
-<div class="av-compare">
-<div class="av-option"><span class="av-label">A · Rejected</span><strong>One long form</strong><span>Easy to scan, but tiers make it endless.</span></div>
-<div class="av-option is-chosen"><span class="av-label">B · Chosen</span><strong>Stepper with live preview</strong><span>One task per step, cost always visible. Trade-off: an extra Review step.</span></div>
-<div class="av-option"><span class="av-label">C · Kept for editing</span><strong>Summary with drawers</strong><span>Fast for repeat edits, reused as edit links in Review.</span></div>
-</div>
-<p class="av-ai"><span class="av-label">AI support</span>Layout variations, competitor comparison and prototype walkthroughs.</p>
-</div></section>
-<ScreenGrid items={sketches} perRow={2} label="Wireframe and sketches"/>
+  <CaseSection n="06" label="AI-assisted workflow" title="AI sped up the work; the design decisions stayed mine" id="ai">
+    <p class="case-lead">I set up a workflow with Claude, through GitHub Copilot in VS Code, and ChatGPT. Both are company-approved and connected to Figma, the design system and GitHub through MCP. I introduced it to the team for audits and requirements.</p>
+    <table class="case-table">
+      <thead><tr><th scope="col">Step</th><th scope="col">AI</th><th scope="col">My role</th></tr></thead>
+      <tbody>{ai.map(([a, b, c]) => <tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>)}</tbody>
+    </table>
+    <p class="case-note">What AI got wrong: inverted layer tokens, outdated dark-theme colours and a collapsed table. I caught each in review.</p>
+  </CaseSection>
 
-<section class="case-row"><div><div class="index">07</div><h2>Iteration</h2><h3>When the scope was cut, I simplified instead of restarting</h3></div><div>
-<p>My first version supported many pricing models. Stakeholders found it confusing and senior management rejected the pitch. The business chose a monthly subscription plus a free option. Because the stepper kept delivery, pricing and details separate, I removed options without rebuilding the flow. Tiers stayed as an optional extension.</p>
-</div></section>
-<ScreenGrid items={iteration} perRow={2} label="Iteration 1 and final"/>
+  <CaseSection n="07" label="Outcome" title="What happens next, and what I learned">
+    <p class="case-lead">In development, with release planned for January 2027. After launch I’ll track task completion, pricing errors and support requests about unsaved packages.</p>
+    <div class="case-cols case-cols-2">{learned.map(([t, d]) => <div><h3>{t}</h3><p>{d}</p></div>)}</div>
+  </CaseSection>
 
-<section class="case-row" id="decisions"><div><div class="index">08</div><h2>Solution</h2><h3>Four design decisions that removed guesswork</h3></div><div>
-<div class="av-cards av-cards-2">
-<div class="av-card"><span class="av-label">01</span><strong>Live price preview</strong><span>At €40 a month with 10,000 calls included, 12,000 calls show €44 before anything is saved.</span></div>
-<div class="av-card"><span class="av-label">02</span><strong>Expandable package cards</strong><span>Publishers compare packages in place. The 5-package limit keeps the list short, so no pagination.</span></div>
-<div class="av-card"><span class="av-label">03</span><strong>Visible system status</strong><span>New unsaved, Unsaved changes and Active combine colour, icon and text.</span></div>
-<div class="av-card"><span class="av-label">04</span><strong>Error prevention</strong><span>Limits are stated up front, and every inline error explains how to recover.</span></div>
-</div>
-</div></section>
-<ScreenGrid items={decisions} perRow={2} label="Four design decisions"/>
-<div class="case-decision"><h3>End-to-end flow</h3><p>From the package list to a published package.</p></div>
-<ScreenGrid items={flow} perRow={2} label="End-to-end flow"/>
-<div class="case-decision"><h3>Editing and edge cases</h3><p>Collapsed tiers open with Edit tier, locked fields explain why, and manual approval, pricing off and the package limit each have their own state.</p></div>
-<ScreenGrid items={edges} perRow={2} label="Editing and edge cases"/>
-
-<section class="case-row"><div><div class="index">09</div><h2>Design system and accessibility</h2><h3>Built on IBM Carbon v11, light and dark from one set of tokens</h3></div><div>
-<p>Every control is a Carbon component and every colour a theme token. I added three components Carbon lacks: the expandable package card, the price preview and the collapsed tier row.</p>
-<ul class="av-list">
-<li><strong>Contrast.</strong> All text pairs meet 4.5:1 in both themes, except the search placeholder, which I flagged with a fix.</li>
-<li><strong>Touch targets.</strong> 32 to 40 px, above the 24 px minimum.</li>
-<li><strong>Status.</strong> Never shown by colour alone.</li>
-</ul>
-</div></section>
-<ScreenGrid items={system} perRow={2} label="Components and dark theme"/>
-
-<section class="case-row"><div><div class="index">10</div><h2>Handoff</h2><h3>From design to QA</h3></div><div>
-<ul class="av-list">
-<li>Wrote the GitHub tickets with requirements, acceptance criteria and linked references.</li>
-<li>Split the work into issues and sub-issues for developers and DevOps.</li>
-<li>Handed over specs, states and error copy, and followed up until QA.</li>
-</ul>
-</div></section>
-
-<section class="case-row" id="ai"><div><div class="index">11</div><h2>AI-assisted workflow</h2><h3>AI sped up the work; the design decisions stayed mine</h3></div><div>
-<p>GitHub Copilot in VS Code (Claude Opus 5.5 agents) and ChatGPT, both company-approved and connected to Figma and GitHub through MCP. I granted each access and reviewed every step.</p>
-<div class="av-table av-table-3" role="table" aria-label="How AI was used in each step">
-<div class="av-tr av-th" role="row"><span role="columnheader">Step</span><span role="columnheader">AI</span><span role="columnheader">My role</span></div>
-<div class="av-tr" role="row"><span role="cell">Discovery</span><span role="cell">Synthesised notes and tickets, competitor analysis</span><span role="cell">Validated findings against sources</span></div>
-<div class="av-tr" role="row"><span role="cell">Architecture</span><span role="cell">Feasibility and complexity audits</span><span role="cell">Defined rules, states and naming</span></div>
-<div class="av-tr" role="row"><span role="cell">Ideation</span><span role="cell">Layout variations, prototype walkthroughs</span><span role="cell">Chose the concept and trade-offs</span></div>
-<div class="av-tr" role="row"><span role="cell">Reviews</span><span role="cell">Turned 21 stakeholder comments into a change list, mock-ups for reviews</span><span role="cell">Prioritised what to act on</span></div>
-<div class="av-tr" role="row"><span role="cell">Design QA</span><span role="cell">Audited ~50 screens against Carbon v11, bound ~260 colours to tokens, checked contrast</span><span role="cell">Reviewed every change in screenshots</span></div>
-<div class="av-tr" role="row"><span role="cell">Handoff</span><span role="cell">Drafted tickets, acceptance criteria and sub-issues</span><span role="cell">Edited and owned every ticket</span></div>
-</div>
-<p class="av-small">What AI got wrong: inverted layer tokens, outdated dark-theme colours and a collapsed table. I caught each in review.</p>
-</div></section>
-
-<section class="case-row"><div><div class="index">12</div><h2>Outcome</h2><h3>What happens next, and what I learned</h3></div><div>
-<p>In development, with release planned for January 2027. After launch I’ll track task completion, pricing errors and support requests about unsaved packages.</p>
-<ul class="av-list">
-<li><strong>Designing into an existing system.</strong> The marketplace wasn’t built for APIs, so consistent naming and states mattered more than any single screen.</li>
-<li><strong>Designing for change.</strong> A modular flow absorbed a major scope cut without a redesign.</li>
-<li><strong>Financial rules.</strong> Every number needs its consequence next to it, and publishing must be explicit.</li>
-<li><strong>Working with AI.</strong> It sped up audits across many screens, but reviewing its output was part of the job.</li>
-</ul>
-</div></section>
-
-<div class="case-next"><span>NEXT PROJECT</span><a href="/work/invos-configurator">InvOS Configurator →</a></div>
-</div>
-<ScreenLightbox/>
-</Base>
+  <NextProject n="02" title="InvOS Configurator" href="/work/invos-configurator" />
+  <ShotDialog />
+</Site>

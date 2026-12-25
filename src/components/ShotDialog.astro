@@ -1,0 +1,39 @@
+---
+// One enlarged view per page, shared by all [data-shot] images
+---
+<dialog class="shot-dialog" aria-label="Enlarged screen" data-shot-dialog>
+  <div class="shot-bar">
+    <span aria-live="polite" data-count></span>
+    <button type="button" data-prev>Previous</button>
+    <button type="button" data-next>Next</button>
+    <button type="button" data-close>Close</button>
+  </div>
+  <img alt="" />
+</dialog>
+<script>
+  const d = document.querySelector<HTMLDialogElement>('[data-shot-dialog]')!;
+  const img = d.querySelector('img')!;
+  const count = d.querySelector('[data-count]')!;
+  let group: HTMLElement[] = [], at = 0;
+  const show = (i: number) => {
+    at = (i + group.length) % group.length;
+    const from = group[at].querySelector('img')!;
+    img.src = group[at].dataset.shot!;
+    img.alt = from.alt;
+    count.textContent = `${at + 1} / ${group.length}`;
+    d.scrollTop = 0;
+  };
+  document.querySelectorAll<HTMLElement>('[data-shot]').forEach((b) => b.addEventListener('click', () => {
+    group = [...b.closest('[data-shots]')!.querySelectorAll<HTMLElement>('[data-shot]')];
+    show(group.indexOf(b));
+    d.showModal();
+  }));
+  d.querySelector('[data-prev]')!.addEventListener('click', () => show(at - 1));
+  d.querySelector('[data-next]')!.addEventListener('click', () => show(at + 1));
+  d.querySelector('[data-close]')!.addEventListener('click', () => d.close());
+  d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  d.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') show(at - 1);
+    if (e.key === 'ArrowRight') show(at + 1);
+  });
+</script>

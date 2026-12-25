@@ -1,0 +1,31 @@
+---
+// Decisions on the left, the matching screen on the right
+const { items } = Astro.props;
+---
+<div class="decisions" data-decisions>
+  <div class="decision-list">
+    {items.map((d: any, i: number) => (
+      <button type="button" aria-pressed={i === 0 ? 'true' : 'false'}>
+        <span class="decision-n">{String(i + 1).padStart(2, '0')}</span>
+        <span><strong>{d.title}</strong><span class="decision-text">{d.text}</span></span>
+      </button>
+    ))}
+  </div>
+  <div class="decision-screen" data-shots>
+    {items.map((d: any, i: number) => (
+      <button type="button" class:list={['case-shot', { on: i === 0 }]} data-shot={d.shot.src} aria-label={`Enlarge: ${d.title}`}>
+        <img src={d.shot.src} width={d.shot.w} height={d.shot.h} alt={d.shot.alt} loading="lazy" decoding="async" />
+      </button>
+    ))}
+  </div>
+</div>
+<script>
+  document.querySelectorAll('[data-decisions]').forEach((el) => {
+    const tabs = [...el.querySelectorAll('.decision-list button')];
+    const shots = [...el.querySelectorAll('.decision-screen button')];
+    tabs.forEach((b, i) => b.addEventListener('click', () => {
+      tabs.forEach((t, k) => t.setAttribute('aria-pressed', String(k === i)));
+      shots.forEach((s, k) => s.classList.toggle('on', k === i));
+    }));
+  });
+</script>

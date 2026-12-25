@@ -1,15 +1,15 @@
 ---
-// Sideways gallery: one large image with the next one peeking in. Every image opens larger.
+// Sideways gallery: one large image with the next one peeking in. Every image opens larger. Tall page screens show their top part here and the whole page when opened.
 import type { Item } from '../data/atlas';
 const { items, label } = Astro.props as { items: Item[]; label: string };
 ---
 <div class="case-gallery" role="group" aria-label={label} data-shots>
   {items.map((it) => (
-    <figure>
+    <figure class:list={[{ tall: it.h / it.w > 1.6 }]}>
       <button type="button" class="case-shot" data-shot={it.src} aria-label={`Enlarge: ${it.title}`}>
         <img src={it.src} width={it.w} height={it.h} alt={it.alt} loading="lazy" decoding="async" />
       </button>
-      <figcaption><span class="shot-label">{it.label}</span><strong>{it.title}</strong><span>{it.caption}</span></figcaption>
+      <figcaption>{it.label && <span class="shot-label">{it.label}</span>}<strong>{it.title}</strong>{it.caption && <span>{it.caption}</span>}</figcaption>
     </figure>
   ))}
 </div>

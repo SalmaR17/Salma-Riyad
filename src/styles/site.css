@@ -215,8 +215,15 @@ button{font:inherit;letter-spacing:inherit;color:inherit}
 .case-gallery figcaption strong{color:var(--ink);font-weight:600}
 /* a single image or video takes the full width */
 .case-gallery figure:only-child{flex-basis:100%}
+/* tall page screens: narrower box, top part readable, full page when opened */
+.case-gallery .tall{flex-basis:min(520px,78vw)}
+.case-gallery .tall .case-shot{align-items:flex-start;overflow:hidden}
+.case-gallery .tall img{width:84%;height:auto;margin-top:8%}
 .case-video{padding:48px var(--margin) 16px}
 .case-video figcaption{display:grid;padding-top:12px;color:var(--text-secondary)}
+.case-video-hero{padding:0;scroll-margin-top:0}
+.case-video .screen{width:100%;max-height:720px}
+.case-video .screen>video{width:min(88%,972px)}
 .case-video strong{color:var(--ink);font-weight:600}
 .case-gallery .case-shot:focus-visible,.decision-screen .case-shot:focus-visible{outline-offset:-2px}
 

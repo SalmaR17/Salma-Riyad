@@ -1,12 +1,97 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Stage from '../../components/Stage.astro';
-import FramerStoreMedia from '../../components/framer-original/StoreMedia.tsx';
-import Gallery from '../../components/Gallery.astro';
-import ScreenLightbox from '../../components/ScreenLightbox.astro';
-import {storeResearch,storeDesignSystem} from '../../data/media';
-import {storeDesignExplorations} from '../../data/storeDesignExplorations';
-import {storeVersion1} from '../../data/storeVersion1';
-import {storeVersion2} from '../../data/storeVersion2';
+import Site from '../../layouts/Site.astro';
+import ProjectVideo from '../../components/ProjectVideo.astro';
+import CaseSection from '../../components/CaseSection.astro';
+import CaseGallery from '../../components/CaseGallery.astro';
+import ShotDialog from '../../components/ShotDialog.astro';
+import NextProject from '../../components/NextProject.astro';
+import { gallery as pick } from '../../data/galleries';
+const gallery = (name: string) => pick('InvOS Store', name);
+const facts = [
+  ['Role', 'UX/UI Designer. I led UX and UI end to end.'],
+  ['Scope', 'End-to-end UX and UI design'],
+  ['Team', 'InvOS designers'],
+  ['Duration', '16 weeks'],
+  ['Tools', 'Figma, Miro, AI-assisted research synthesis'],
+];
+const decisions = [
+  ['01', 'Make product discovery easier', 'Improve the browsing experience through product cards, filters and clearer ways to scan available software.'],
+  ['02', 'Make product information actionable', 'Bring product details and relevant actions together, helping users understand their options before downloading or selecting a licence.'],
+  ['03', 'Create a coherent visual experience', 'Apply the requested dark-mode direction and refine components such as cards, tiles and buttons, adapting the company’s existing design-system foundations.'],
+];
+const results = [
+  ['32%', 'reduction in task completion time'],
+  ['23%', 'improvement in search success'],
+  ['45%', 'reduction in error rate'],
+];
 ---
-<Base title="InvOS Store case study — Salma Riyad" description="Industrial software marketplace redesign at Bosch Rexroth."><div class="shell case-store"><header class="page-hero"><a class="back" href="/#work">← Selected work</a><div class="eyebrow">Bosch Rexroth | Software marketplace redesign</div><h1>InvOS Store</h1><p class="sub">Redesigning the experience to make industrial software easier to discover.</p><p class="note">Content and brand details are anonymised for confidentiality.</p></header><div id="interface"><Stage large variant="store" /></div><nav class="jump-links"><a href="#interface">Store interface ↓</a><a href="#overview">Project context ↓</a></nav><section id="overview" class="case-row framer-inview-context"><div><div class="index">01</div><h2>Project overview</h2><h3>The project at a glance</h3></div><div><div class="facts"><div class="fact"><span>Role</span><span>UX/UI Designer. I led UX and UI end to end.</span></div><div class="fact"><span>Scope</span><span>End-to-end UX and UI design</span></div><div class="fact"><span>Team</span><span>InvOS designers</span></div><div class="fact"><span>Duration</span><span>16 weeks</span></div><div class="fact"><span>Tools</span><span>Figma, Miro, AI-assisted research synthesis</span></div></div></div></section><section class="case-row"><div><div class="index">02</div><h2>The challenge</h2><h3>Helping users move from finding software to choosing the right next step</h3></div><div><p>Industrial users need to find relevant software, understand product information and navigate different options for downloading, licensing or trying a product. The marketplace needed a clearer experience across these connected steps, and a fix for its low-contrast accessibility issues.</p></div></section><section class="case-row"><div><div class="index">03</div><h2>Research and approach</h2><h3>Understand the friction before redesigning the experience</h3></div><div><p>I conducted research and usability testing to understand how users navigated the marketplace, evaluated products and completed key tasks. I used AI to summarise the test transcripts and pull out the pains people mentioned, then checked every theme against the original quotes. I used these findings to guide improvements to discovery, product information and the actions available on each product page.</p></div></section><Gallery heading="Research board · six areas" items={storeResearch} mode="viewer"/><section class="case-row"><div><div class="index">04</div><h2>Design decisions</h2><h3>Three connected improvements</h3></div><div><div class="av-cards"><div class="av-card"><span class="av-label">01</span><strong>Make product discovery easier</strong><span>Improve the browsing experience through product cards, filters and clearer ways to scan available software.</span></div><div class="av-card"><span class="av-label">02</span><strong>Make product information actionable</strong><span>Bring product details and relevant actions together, helping users understand their options before downloading or selecting a licence.</span></div><div class="av-card"><span class="av-label">03</span><strong>Create a coherent visual experience</strong><span>Apply the requested dark-mode direction and refine components such as cards, tiles and buttons, adapting the company’s existing design-system foundations.</span></div></div></div></section><Gallery heading="Design explorations" items={storeDesignExplorations} mode="carousel"/><Gallery heading="Design system" items={storeDesignSystem} mode="carousel"/><section class="case-row"><div><div class="index">05</div><h2>From discovery to action</h2><h3>Version 1 &amp; 2</h3></div><div><p>Version 1 applies the current dark theme to the redesigned store flow, from browsing and filtering apps to reading product details, choosing a licence and downloading. I moved on from it after testing: users preferred Version 2, which needed fewer clicks and kept key information next to each action.</p></div></section><Gallery heading="Version 1 · screen gallery" items={storeVersion1} mode="viewer"/><div class="inline-film framer-store-walkthrough"><FramerStoreMedia client:visible items={JSON.stringify([{motion:true,src:"/framer-original/P20B9ScgaUoOysTTbht8tKki7s.mp4",title:"Dark-theme walkthrough · Version 1",caption:"Dark-theme walkthrough · Version 1"}])} animationFile="/framer-original/P20B9ScgaUoOysTTbht8tKki7s.mp4" mediaAlignment="flex-start" axisX={0} axisY={0} mediaWidth={100} mediaScale={1}/></div><Gallery heading="Version 2 · screen gallery" items={storeVersion2} mode="viewer"/><section class="case-row"><div><div class="index">06</div><h2>Testing and results</h2><h3>Version 2</h3></div><div><p>I conducted 15 usability tests to evaluate task completion, clarity and the overall marketplace experience. The redesigned experience was also assessed using internal test data and compared with previous results.</p><p>The internal comparison reported:</p><div class="case-result-grid"><div><b>32%</b><small>reduction in task completion time</small></div><div><b>23%</b><small>improvement in search success</small></div><div><b>45%</b><small>reduction in error rate</small></div></div><p>These results indicate improvements against the previous test baseline. Participant numbers and testing conditions for the comparison were not available.</p><p>Users preferred Version 2. It needs fewer clicks, and the product page lists important information where an action is needed, instead of highlighting everything with buttons. The card components also felt more appealing and seamless.</p></div></section><section class="case-row"><div><div class="index">07</div><h2>Reflection</h2><h3>Designing for complex products means designing for confident decisions.</h3></div><div><p>This project strengthened my ability to connect research, interaction design and visual systems across a complex enterprise product, while collaborating with a wider design team.</p></div></section><div class="case-next"><span>NEXT PROJECT</span><a href="/work/atlas">Atlas API Packages →</a></div></div><ScreenLightbox/></Base>
+<Site title="InvOS Store case study — Salma Riyad" description="Industrial software marketplace redesign at Bosch Rexroth.">
+  <header class="case-hero">
+    <a class="link" href="/#work">← Selected work</a>
+    <h1 class="t-display">InvOS Store</h1>
+    <div class="case-intro">
+      <ul><li>Bosch Rexroth</li><li>Software marketplace redesign</li></ul>
+      <div>
+        <p class="t-intro">Redesigning the experience to make industrial software easier to discover.</p>
+        <p class="t-small">Content and brand details are anonymised for confidentiality.</p>
+      </div>
+    </div>
+    <figure class="case-video case-video-hero" id="interface">
+      <ProjectVideo plain src="/media/store/intro-light.mp4" width={1600} height={900} preload="metadata" alt="Final prototype, version 2: a product page in the InvOS Store with its details, licences and downloads" />
+      <figcaption>Final prototype · Version 2</figcaption>
+    </figure>
+    <nav class="case-jump" aria-label="On this page"><a class="link" href="#interface">Store interface ↓</a><a class="link" href="#overview">Project context ↓</a></nav>
+  </header>
+
+  <CaseSection n="01" label="Project overview" title="The project at a glance" id="overview">
+    <dl class="case-cols">{facts.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+  </CaseSection>
+
+  <CaseSection n="02" label="The challenge" title="Helping users move from finding software to choosing the right next step">
+    <p class="case-lead">Industrial users need to find relevant software, understand product information and navigate different options for downloading, licensing or trying a product. The marketplace needed a clearer experience across these connected steps, and a fix for its low-contrast accessibility issues.</p>
+  </CaseSection>
+
+  <CaseSection n="03" label="Research and approach" title="Understand the friction before redesigning the experience">
+    <p class="case-lead">I conducted research and usability testing to understand how users navigated the marketplace, evaluated products and completed key tasks. I used AI to summarise the test transcripts and pull out the pains people mentioned, then checked every theme against the original quotes. I used these findings to guide improvements to discovery, product information and the actions available on each product page.</p>
+    <CaseGallery slot="after" items={gallery('Research board · six areas')} label="Research board, six areas" />
+  </CaseSection>
+
+  <CaseSection n="04" label="Design decisions" title="Three connected improvements">
+    <div class="case-cols">{decisions.map(([k, t, d]) => <div><span class="case-kicker">{k}</span><h3>{t}</h3><p>{d}</p></div>)}</div>
+    <Fragment slot="after">
+      <CaseGallery items={gallery('Design explorations')} label="Design explorations" />
+      <CaseGallery items={gallery('Design system')} label="Design system" />
+    </Fragment>
+  </CaseSection>
+
+  <CaseSection n="05" label="From discovery to action" title="Version 1 & 2">
+    <p class="case-lead">Version 1 applies the current dark theme to the redesigned store flow, from browsing and filtering apps to reading product details, choosing a licence and downloading. I moved on from it after testing: users preferred Version 2, which needed fewer clicks and kept key information next to each action.</p>
+    <Fragment slot="after">
+      <div class="case-grid case-part"><h3>Version 1</h3></div>
+      <CaseGallery items={gallery('Version 1 · screen gallery')} label="Version 1, screen gallery" />
+      <figure class="case-video">
+        <ProjectVideo screen src="/media/store/v1-walkthrough.mp4" width={972} height={606} preload="metadata" alt="Dark-theme walkthrough of version 1: browsing the store, filtering, a product page and the download pop-up" />
+        <figcaption>Dark-theme walkthrough · Version 1</figcaption>
+      </figure>
+      <div class="case-grid case-part"><h3>Version 2</h3></div>
+      <CaseGallery items={gallery('Version 2 · screen gallery')} label="Version 2, screen gallery" />
+    </Fragment>
+  </CaseSection>
+
+  <CaseSection n="06" label="Testing and results" title="Version 2">
+    <p class="case-lead">I conducted 15 usability tests to evaluate task completion, clarity and the overall marketplace experience. The redesigned experience was also assessed using internal test data and compared with previous results.</p>
+    <p class="case-note">The internal comparison reported:</p>
+    <dl class="case-cols">{results.map(([n, t]) => <div class="case-stat"><dt>{t}</dt><dd class="t-case">{n}</dd></div>)}</dl>
+    <div class="case-text">
+      <p>These results indicate improvements against the previous test baseline. Participant numbers and testing conditions for the comparison were not available.</p>
+      <p>Users preferred Version 2. It needs fewer clicks, and the product page lists important information where an action is needed, instead of highlighting everything with buttons. The card components also felt more appealing and seamless.</p>
+    </div>
+  </CaseSection>
+
+  <CaseSection n="07" label="Reflection" title="Designing for complex products means designing for confident decisions.">
+    <p class="case-lead">This project strengthened my ability to connect research, interaction design and visual systems across a complex enterprise product, while collaborating with a wider design team.</p>
+  </CaseSection>
+
+  <NextProject n="01" title="Atlas API Packages" href="/work/atlas" />
+  <ShotDialog />
+</Site>

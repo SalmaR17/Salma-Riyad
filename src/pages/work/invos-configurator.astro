@@ -5,7 +5,8 @@ import CaseSection from '../../components/CaseSection.astro';
 import CaseGallery from '../../components/CaseGallery.astro';
 import ShotDialog from '../../components/ShotDialog.astro';
 import NextProject from '../../components/NextProject.astro';
-import { gallery } from '../../data/configurator';
+import { gallery as pick } from '../../data/galleries';
+const gallery = (name: string) => pick('InvOS Configurator', name);
 const decisions = [
   ['01', 'Clearer toolbar', 'Actions grouped by task and frequency, with labels. Common actions now sit in one row.'],
   ['02', 'One way to build', 'Add, connect and configure products with the same pattern.'],
